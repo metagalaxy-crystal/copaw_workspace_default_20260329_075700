@@ -1,0 +1,884 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T16:24:21.972995
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "quantum computing journal rank Q1",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "A bibliometric analysis of quantum computing literature: mapping and evidences from scopus",
+            "authors": [
+                "J Wang",
+                "L Shen",
+                "W Zhou"
+            ],
+            "abstract": "\u2026 were detected using search query Q1 in Table 1. Data cleaning was then performed, firstly \u2026 The United States ranks first in scholarly output, with 7272, and has an FWCI of 1.84. China\u2019s \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Unlocking Quantum Information \u2026",
+            "id": "Locon5bvTTsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003510024-6/bibliometric-analysis-quantum-computing-literature-mapping-evidences-scopus-jiaxing-wang-lihua-shen-wuyuan-zhou",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 47,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4273335051638834990&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Wang, L Shen, W Zhou\u00a0- Unlocking Quantum Information\u00a0\u2026, 2024 - taylorfrancis.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4273335051638834990&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4273335051638834990"
+                },
+                "cited_by": {
+                    "total": "Cited by 47",
+                    "link": "https://scholar.google.com/scholar?cites=4273335051638834990&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Locon5bvTTsJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mapping the landscape of quantum computing and high performance computing research over the last decade",
+            "authors": [
+                "N Garcia-Buendia",
+                "AJ Mu\u00f1oz-Montoro",
+                "R Cortina\u2026"
+            ],
+            "abstract": "\u2026 journals on this topic is characterized by their high impact and influence, as they are categorized in Q1 \u2026 reported in the same position in the ranking. When examining the literature on QC\u2026",
+            "publication_year": "2024",
+            "publication_journal": "IEEE \u2026",
+            "id": "JwlfAir0BPYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10551808/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel8/6287639/6514899/10551808.pdf",
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17727562494502701351&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "N Garcia-Buendia, AJ Mu\u00f1oz-Montoro, R Cortina\u2026\u00a0- IEEE\u00a0\u2026, 2024 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel8/6287639/6514899/10551808.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17727562494502701351&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17727562494502701351"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=17727562494502701351&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JwlfAir0BPYJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum Computing Research Frontiers: A Bibliometric Study of Emerging Trends and Future Directions",
+            "authors": [
+                "R Watrianthos",
+                "B Bangun",
+                "Y Indarta"
+            ],
+            "abstract": "\u2026 These sources comprise diverse publication venues including specialised quantum computing journals\u2026 It can be observed that themes exhibiting stability and a high rating have a higher \u2026",
+            "publication_year": "2026",
+            "publication_journal": "\u2026 Journal of Library & \u2026",
+            "id": "VwGqMy1TKREJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "http://publicationsdrdo.in/index.php/djlit/article/view/20912",
+            "pdf_url": "http://publicationsdrdo.in/index.php/djlit/article/download/20912/8763",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:VwGqMy1TKREJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "R Watrianthos, B Bangun, Y Indarta\u00a0- \u2026\u00a0Journal of Library &\u00a0\u2026, 2026 - publicationsdrdo.in",
+            "resources": [
+                {
+                    "title": "publicationsdrdo.in",
+                    "type": "PDF",
+                    "link": "http://publicationsdrdo.in/index.php/djlit/article/download/20912/8763"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1236611026295325015&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1236611026295325015"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:VwGqMy1TKREJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=1236611026295325015&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mapping the quantum computing landscape: growth, collaboration, and thematic convergence",
+            "authors": [
+                "D Conde-Torres",
+                "A Seco-Gonz\u00e1lez",
+                "\u00c1 Pi\u00f1eiro\u2026"
+            ],
+            "abstract": "\u2026 as conference proceedings, while IEEE Access secures a Q1 ranking, underscoring the interdisciplinary expansion of quantum computing into engineering and applied sciences. \u2026",
+            "publication_year": "2026",
+            "publication_journal": "EPJ Quantum \u2026",
+            "id": "HiexrrA0wNAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1140/epjqt/s40507-026-00464-4",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1140/epjqt/s40507-026-00464-4.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:HiexrrA0wNAJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "D Conde-Torres, A Seco-Gonz\u00e1lez, \u00c1 Pi\u00f1eiro\u2026\u00a0- EPJ Quantum\u00a0\u2026, 2026 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1140/epjqt/s40507-026-00464-4.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15042080688867190558&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15042080688867190558"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:HiexrrA0wNAJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=15042080688867190558&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum Machine Learning vs. Classical Machine Learning: A Case Study on Predicting University Performance Using Scientometric Indicators.",
+            "authors": [
+                "L Anas",
+                "A Sofwan",
+                "I Setiawan"
+            ],
+            "abstract": "\u2026 is designed to classify, rank, and evaluate the performance of \u2026 approach that integrates quantum computing principles with \u2026 number of articles across quartiles (Q1 + Q2 + Q3 + Q4) did \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Mathematical Modelling of \u2026",
+            "id": "T6RJ1Q4w2kEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=23690739&AN=189041744&h=KY1qETMh0BVCGKXiyPHmAiJ5xv76Y8giQog0M8679oRhUtLRyQu4B%2B7chb6my1NwRAhR4vm3uh1LRxARP0lqsQ%3D%3D&crl=c",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:T6RJ1Q4w2kEJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "L Anas, A Sofwan, I Setiawan\u00a0- Mathematical Modelling of\u00a0\u2026, 2025 - search.ebscohost.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4745157997654287439&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4745157997654287439"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:T6RJ1Q4w2kEJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=4745157997654287439&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Systematic review on requirements engineering in quantum computing: Insights and future directions",
+            "authors": [
+                "S Sepulveda",
+                "A Cravero",
+                "G Fonseca",
+                "L Antonelli"
+            ],
+            "abstract": "\u2026 for quantum software and hybrid system requirements. In addition, we identified challenges related to the absence of standards for quantum \u2026 in quantum computing requirements \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Electronics",
+            "id": "LDnjXh9lfyYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2079-9292/13/15/2989",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2774047080893856044&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Sepulveda, A Cravero, G Fonseca, L Antonelli\u00a0- Electronics, 2024 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2079-9292/13/15/2989"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2774047080893856044&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2774047080893856044"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=2774047080893856044&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:LDnjXh9lfyYJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Higher rank numerical ranges and low rank perturbations of quantum channels",
+            "authors": [
+                "CK Li",
+                "YT Poon",
+                "NS Sze"
+            ],
+            "abstract": "\u2026 In quantum computing, this result implies that a quantum channel with a k-dimensional error correcting code under a perturbation of rank \u2026 A state of N-qubits Q1,..., Qn is represented by \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Journal of Mathematical Analysis and \u2026",
+            "id": "wYvf-cOkwG0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0022247X08008135",
+            "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0022247X08008135/pdf?md5=34f1e8a8acd9c606ac687efb3b6d9501&pid=1-s2.0-S0022247X08008135-main.pdf",
+            "categories": [],
+            "cited_by_count": 48,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7908502107280346049&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "CK Li, YT Poon, NS Sze\u00a0- Journal of Mathematical Analysis and\u00a0\u2026, 2008 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "PDF",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S0022247X08008135/pdf?md5=34f1e8a8acd9c606ac687efb3b6d9501&pid=1-s2.0-S0022247X08008135-main.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 17 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7908502107280346049&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7908502107280346049"
+                },
+                "cited_by": {
+                    "total": "Cited by 48",
+                    "link": "https://scholar.google.com/scholar?cites=7908502107280346049&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wYvf-cOkwG0J:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing in bioinformatics: a systematic review mapping",
+            "authors": [
+                "K Na\u0142\u0119cz-Charkiewicz",
+                "K Charkiewicz\u2026"
+            ],
+            "abstract": "\u2026 the results obtained with Q1. It was discovered that the results obtained for Q1 did not include \u2026 problem of classification and ranking of transcription factor binding affinities for a specific \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Briefings in \u2026",
+            "id": "384m0SZJYwAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://academic.oup.com/bib/article-abstract/25/5/bbae391/7733456",
+            "pdf_url": "https://academic.oup.com/bib/article-pdf/25/5/bbae391/58817554/bbae391.pdf",
+            "categories": [],
+            "cited_by_count": 44,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=27946453760921311&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "K Na\u0142\u0119cz-Charkiewicz, K Charkiewicz\u2026\u00a0- Briefings in\u00a0\u2026, 2024 - academic.oup.com",
+            "resources": [
+                {
+                    "title": "oup.com",
+                    "type": "PDF",
+                    "link": "https://academic.oup.com/bib/article-pdf/25/5/bbae391/58817554/bbae391.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=27946453760921311&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "27946453760921311"
+                },
+                "cited_by": {
+                    "total": "Cited by 44",
+                    "link": "https://scholar.google.com/scholar?cites=27946453760921311&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:384m0SZJYwAJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A review of quantum-inspired metaheuristics: Going from classical computers to real quantum computers",
+            "authors": [
+                "OHM Ross"
+            ],
+            "abstract": "\u2026 quantum computing to make more understandable quantum algorithms. In Section III, we present the pioneering work of all the quantum-\u2026 is p1; hence the queen is Q1. 5) P is divided in \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Ieee Access",
+            "id": "6w2lnue1ljYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/8943210/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/6287639/6514899/08943210.pdf",
+            "categories": [],
+            "cited_by_count": 151,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3933531330958396907&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "OHM Ross\u00a0- Ieee Access, 2019 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/6287639/6514899/08943210.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3933531330958396907&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3933531330958396907"
+                },
+                "cited_by": {
+                    "total": "Cited by 151",
+                    "link": "https://scholar.google.com/scholar?cites=3933531330958396907&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6w2lnue1ljYJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "QUANTUM LEADERSHIP: A BIBLIOMETRIC ANALYSIS FOR FUTURE RESEARCH AGENDA.",
+            "authors": [
+                "S Udchachone",
+                "U Udin",
+                "P Petrapoonsinchai\u2026"
+            ],
+            "abstract": "\u2026 Turkey\u2019s second place ranking, with eight publications and a respectable H \u2026 quantum leadership are situated more in the technical realm, for example leadership in quantum computing \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Scientific \u2026",
+            "id": "gT8CsNhEMQEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=24080071&AN=191995966&h=UQCLuKgIJbUwoYz1jnSP8HBYGV%2BByorLIIgkDFFunEplqnpF40eLQz7Cwb5mZBXa7joJwoAgPmkdG9qIfZ6EqA%3D%3D&crl=c",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:gT8CsNhEMQEJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "S Udchachone, U Udin, P Petrapoonsinchai\u2026\u00a0- Scientific\u00a0\u2026, 2026 - search.ebscohost.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:gT8CsNhEMQEJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum index report 2025",
+            "authors": [
+                "J Ruane",
+                "E Kiesow",
+                "J Galatsanos",
+                "C Dukatz\u2026"
+            ],
+            "abstract": "\u2026 on quantum computing and quantum communications based on \u2026 While ranking second in quantum communications with 12% \u2026 to reach 25 mentions in Q1 2024, demonstrating a six-fold \u2026",
+            "publication_year": "2025",
+            "publication_journal": "arXiv preprint arXiv \u2026",
+            "id": "6dASeqTzVa0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://arxiv.org/abs/2506.04259",
+            "pdf_url": "https://arxiv.org/pdf/2506.04259",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12490157029330178281&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Ruane, E Kiesow, J Galatsanos, C Dukatz\u2026\u00a0- arXiv preprint arXiv\u00a0\u2026, 2025 - arxiv.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2506.04259"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12490157029330178281&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12490157029330178281"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=12490157029330178281&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6dASeqTzVa0J:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "QURE: Qubit re-allocation in noisy intermediate-scale quantum computers",
+            "authors": [
+                "A Ash-Saki",
+                "M Alam",
+                "S Ghosh"
+            ],
+            "abstract": "\u2026 quantum computer [4]. Two-qubit CNOT gates are allowed in both directions between (Q0,Q1), and (Q1,Q2) for the quantum computer (\u2026 {q0 q1 q2 q3} has the following ranking {q2 q1 q3 \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Proceedings of the 56th Annual Design \u2026",
+            "id": "Kd9x-pMWxpwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dl.acm.org/doi/abs/10.1145/3316781.3317888",
+            "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3316781.3317888",
+            "categories": [],
+            "cited_by_count": 106,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11296741540123238185&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Ash-Saki, M Alam, S Ghosh\u00a0- Proceedings of the 56th Annual Design\u00a0\u2026, 2019 - dl.acm.org",
+            "resources": [
+                {
+                    "title": "acm.org",
+                    "type": "PDF",
+                    "link": "https://dl.acm.org/doi/pdf/10.1145/3316781.3317888"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11296741540123238185&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11296741540123238185"
+                },
+                "cited_by": {
+                    "total": "Cited by 106",
+                    "link": "https://scholar.google.com/scholar?cites=11296741540123238185&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Kd9x-pMWxpwJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Parallel quantum computation and quantum codes",
+            "authors": [
+                "C Moore",
+                "M Nilsson"
+            ],
+            "abstract": "\u2026 quantum computers, where decoherence makes it difficult to do more than a limited number of computation \u2026 A quantum operator on n qubits is a unitary rank-2n tensor U where Ub1b2...\u2026",
+            "publication_year": "2001",
+            "publication_journal": "SIAM journal on computing",
+            "id": "lb6xthp0_PkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://epubs.siam.org/doi/abs/10.1137/S0097539799355053",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/9808027",
+            "categories": [],
+            "cited_by_count": 238,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18013400267658215061&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Moore, M Nilsson\u00a0- SIAM journal on computing, 2001 - SIAM",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/9808027"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 15 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18013400267658215061&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18013400267658215061"
+                },
+                "cited_by": {
+                    "total": "Cited by 238",
+                    "link": "https://scholar.google.com/scholar?cites=18013400267658215061&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lb6xthp0_PkJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing: Computational excellence for society 5.0",
+            "authors": [
+                "PR Griffin",
+                "M Boguslavsky",
+                "J Huang\u2026"
+            ],
+            "abstract": "\u2026 quantum computing solution. Using this framework, Section 1.5 provides an example of its application for a quantum neural network (QNN) solution for the credit rating \u2026 Here, q0 and q1 \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Data Science and \u2026",
+            "id": "sKY33NUAYcoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003132080-1&type=chapterpdf",
+            "pdf_url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7854&context=sis_research",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14582937986925045424&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "PR Griffin, M Boguslavsky, J Huang\u2026\u00a0- Data Science and\u00a0\u2026, 2021 - api.taylorfrancis.com",
+            "resources": [
+                {
+                    "title": "smu.edu.sg",
+                    "type": "PDF",
+                    "link": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=7854&context=sis_research"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14582937986925045424&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14582937986925045424"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=14582937986925045424&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sKY33NUAYcoJ:scholar.google.com/&scioq=quantum+computing+journal+rank+Q1&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Error-tolerant mapping for quantum computing",
+            "authors": [
+                "AA Saki",
+                "M Alam",
+                "J Li",
+                "S Ghosh"
+            ],
+            "abstract": "\u2026 Considering the ranking, q1 is selected among these two logical neighbors and Q8 is selected among these 3 physical neighbors. Thus, the allocation in this iteration is \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Emerging Computing: From Devices to \u2026",
+            "id": "J-_pf7BXTHEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/chapter/10.1007/978-981-16-7487-7_12",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8163996640087764775&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "AA Saki, M Alam, J Li, S Ghosh\u00a0- Emerging Computing: From Devices to\u00a0\u2026, 2022 - Springer",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8163996640087764775&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8163996640087764775"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=8163996640087764775&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=RJ1JOgMAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

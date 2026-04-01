@@ -1,0 +1,127 @@
+# tool_name: read_file
+# created_at: 2026-03-27T15:27:36.684028
+# ---
+/home/junsheng/.copaw/workspaces/default/tool_result/0e15a651583e427d81b4d16802f642d9.txt  (lines 80-200 of 595)
+                "F Rothmayr\u2026"
+            ],
+            "abstract": "\u2026 approach for MIR RCLEDs that utilizes a single DBR as the \u2026 1 is the reflectivity of the bottom DBR and R 2 is the reflectivity of the \u2026 L D B R is the total length of the DBR, with the coupling \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Sensors",
+            "id": "wrSh6T0RSrwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/1424-8220/24/12/3843",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13567675785017406658&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "N Sch\u00e4fer, R Weih, J Scheuermann, F Rothmayr\u2026\u00a0- Sensors, 2024 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/1424-8220/24/12/3843"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13567675785017406658&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13567675785017406658"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=13567675785017406658&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wrSh6T0RSrwJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design, growth and characterisation of resonant cavity light emitting diodes (RCLEDs) for mid-infrared applications",
+            "authors": [
+                "F Al-Saymari"
+            ],
+            "abstract": "\u2026 (f) Our experimental results of the DBR stopband center \u2026 IV characteristics of the RCLED at three different mesa size. (e) \u2026 RCLEDs, consisting of a bottom high reflectivity (>98%) DBR \u2026",
+            "publication_year": "2020",
+            "publication_journal": "book",
+            "id": "tYnauOhGg0kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.proquest.com/openview/c3286d3cf4aec97a20dd96fec99f3d6b/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:tYnauOhGg0kJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "F Al-Saymari - 2020 - search.proquest.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5297155552065522101&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5297155552065522101"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:tYnauOhGg0kJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=5297155552065522101&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of Gallium Nitride Resonant Cavity Light\u2010Emitting Diodes on Si Substrates",
+            "authors": [
+                "MA Mastro",
+                "JD Caldwell",
+                "RT Holm",
+                "RL Henry\u2026"
+            ],
+            "abstract": "\u2026 A RCLED can overcome the inherent limitation of total \u2026 from an LED coupled to a DBR with a reflection band-width \u2026 -free III-nitride DBR can be grown on Si with a reflectivity over 97 % by \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Advanced \u2026",
+            "id": "nNKM9qHfLakJ",
+            "doi": null,
+            "mesh_terms": [],
+
+[395 more lines. Use start_line=201 to continue.]

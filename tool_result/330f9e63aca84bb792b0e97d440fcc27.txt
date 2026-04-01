@@ -1,0 +1,902 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:44:09.107062
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "holographic optical tweezers phase amplitude modulation complex amplitude SLM",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Full phase and amplitude control of holographic optical tweezers with high efficiency",
+            "authors": [
+                "A Jesacher",
+                "C Maurer",
+                "A Schwaighofer",
+                "S Bernet\u2026"
+            ],
+            "abstract": "\u2026 We use a specific method for shaping complex light fields [24, 25] the applicability of which to liquid crystal SLMs has been investigated recently by our group [26]. The technique is \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Optics express",
+            "id": "w_UpX3qaUJQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-16-7-4479",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-16-7-4479",
+            "categories": [],
+            "cited_by_count": 167,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10687211766123460035&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Jesacher, C Maurer, A Schwaighofer, S Bernet\u2026\u00a0- Optics express, 2008 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-16-7-4479"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10687211766123460035&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10687211766123460035"
+                },
+                "cited_by": {
+                    "total": "Cited by 167",
+                    "link": "https://scholar.google.com/scholar?cites=10687211766123460035&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:w_UpX3qaUJQJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic optical tweezers with real-time hologram calculation using a phase-only modulating LCOS-based SLM at 1064 nm",
+            "authors": [
+                "A Hermerschmidt",
+                "S Kr\u00fcger",
+                "T Haist\u2026"
+            ],
+            "abstract": "\u2026 a holographic 4\u03c0-microscope. We will also give a detailed analysis of the phase-modulating \u2026 diffraction efficiency of holograms reconstructed with the phase-only LCOS spatial light \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Complex Light and \u2026",
+            "id": "5Xx-2h-4fzEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6905/1/Holographic-optical-tweezers-with-real-time-hologram-calculation-using-a/10.1117/12.764649.short",
+            "pdf_url": "https://www.researchgate.net/profile/Michael-Warber/publication/228641403_Holographic_optical_tweezers_with_real-time_hologram_calculation_using_a_phase-only_modulating_LCOS-based_SLM_at_1064_nm/links/58088d7508aefaf02a2c6fad/Holographic-optical-tweezers-with-real-time-hologram-calculation-using-a-phase-only-modulating-LCOS-based-SLM-at-1064-nm.pdf",
+            "categories": [],
+            "cited_by_count": 35,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3566771876849941733&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Hermerschmidt, S Kr\u00fcger, T Haist\u2026\u00a0- Complex Light and\u00a0\u2026, 2008 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Michael-Warber/publication/228641403_Holographic_optical_tweezers_with_real-time_hologram_calculation_using_a_phase-only_modulating_LCOS-based_SLM_at_1064_nm/links/58088d7508aefaf02a2c6fad/Holographic-optical-tweezers-with-real-time-hologram-calculation-using-a-phase-only-modulating-LCOS-based-SLM-at-1064-nm.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3566771876849941733&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3566771876849941733"
+                },
+                "cited_by": {
+                    "total": "Cited by 35",
+                    "link": "https://scholar.google.com/scholar?cites=3566771876849941733&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:5Xx-2h-4fzEJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic optical tweezers",
+            "authors": [
+                "GC Spalding",
+                "J Courtial",
+                "R Di Leonardo"
+            ],
+            "abstract": "\u2026 In such a lattice, the magnitude of the optical forces is an \u2026 complex amplitude in the DOE/SLM plane and the complex \u2026 The required amplitude modulation would remove power from \u2026",
+            "publication_year": "2008",
+            "publication_journal": "book",
+            "id": "1AqQMBWwdocJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=BNdCkCXOXX4C&oi=fnd&pg=PA139&dq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&ots=2bFnvUQdRp&sig=YidWtrd286X5qH02Qmt40_8OdiM",
+            "pdf_url": "http://titan.iwu.edu/~gspaldin/HOTsReview.pdf",
+            "categories": [],
+            "cited_by_count": 64,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9761182847427676884&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "GC Spalding, J Courtial, R Di Leonardo - 2008 - books.google.com",
+            "resources": [
+                {
+                    "title": "iwu.edu",
+                    "type": "PDF",
+                    "link": "http://titan.iwu.edu/~gspaldin/HOTsReview.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9761182847427676884&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9761182847427676884"
+                },
+                "cited_by": {
+                    "total": "Cited by 64",
+                    "link": "https://scholar.google.com/scholar?cites=9761182847427676884&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1AqQMBWwdocJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Techniques for optical tweezers and SLM microscopy",
+            "authors": [
+                "MP Lee"
+            ],
+            "abstract": "\u2026 , namely holographic optical tweezers and SLM microscopy; \u2026 develop new techniques combining SLMs with microscopy. \u2026 pixel is treated as a complex number (with magnitude, An(u, v\u2026",
+            "publication_year": "2014",
+            "publication_journal": "book",
+            "id": "9VFTdCTT0XwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://theses.gla.ac.uk/5552/1/2014LeePhd.pdf",
+            "pdf_url": "https://theses.gla.ac.uk/5552/1/2014LeePhd.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:9VFTdCTT0XwJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "MP Lee - 2014 - theses.gla.ac.uk",
+            "resources": [
+                {
+                    "title": "gla.ac.uk",
+                    "type": "PDF",
+                    "link": "https://theses.gla.ac.uk/5552/1/2014LeePhd.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8994202084359492085&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8994202084359492085"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:9VFTdCTT0XwJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=8994202084359492085&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A closed-loop control SLM-based holographic optical tweezers system for manipulating multiple microparticles and cells on a microfluidic chip",
+            "authors": [
+                "S Lu",
+                "S Li",
+                "Z Liu",
+                "J Xiong",
+                "H Qi",
+                "S Pan\u2026"
+            ],
+            "abstract": "\u2026 a closed-loop control holographic optical tweezers (HOT) system for \u2026 of holographic patterns based on liquid crystal spatial light modulator (LC-SLM) for producing multiple optical traps \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics & Laser \u2026",
+            "id": "_L1NVC1R0LEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399225008485",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5214926",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12812830194998820348&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Lu, S Li, Z Liu, J Xiong, H Qi, S Pan\u2026\u00a0- Optics & Laser\u00a0\u2026, 2025 - Elsevier",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5214926"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12812830194998820348&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12812830194998820348"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=12812830194998820348&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:_L1NVC1R0LEJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Novel uses of spatial light modulators in optical tweezers",
+            "authors": [
+                "D Preece"
+            ],
+            "abstract": "\u2026 how SLMs are a resource which can benefit optical trapping in \u2026 can be used to create effective holographic optical tweezers \u2026 (SLMs) [3\u20135] these devices allow the complex interaction \u2026",
+            "publication_year": "2011",
+            "publication_journal": "book",
+            "id": "hSkFcUtUBnsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://theses.gla.ac.uk/id/eprint/2619",
+            "pdf_url": "https://theses.gla.ac.uk/2619/1/2011preecephd.pdf",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8864865599520844165&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "D Preece - 2011 - theses.gla.ac.uk",
+            "resources": [
+                {
+                    "title": "gla.ac.uk",
+                    "type": "PDF",
+                    "link": "https://theses.gla.ac.uk/2619/1/2011preecephd.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8864865599520844165&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8864865599520844165"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=8864865599520844165&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:hSkFcUtUBnsJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Calibration of dynamic holographic optical tweezers for force measurements on biomaterials",
+            "authors": [
+                "A Horst",
+                "NR Forde"
+            ],
+            "abstract": "\u2026 optical trap using a phase-only spatial light modulator, such as a reflective phase-only liquid-crystal SLM (LC-SLM\u2026 the complex sum of the kinoforms for each of the desired trap positions \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Optics express",
+            "id": "wF31tVyc1NMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-16-25-20987",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-16-25-20987&seq=0",
+            "categories": [],
+            "cited_by_count": 112,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15263996959069134272&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Horst, NR Forde\u00a0- Optics express, 2008 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-16-25-20987&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15263996959069134272&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15263996959069134272"
+                },
+                "cited_by": {
+                    "total": "Cited by 112",
+                    "link": "https://scholar.google.com/scholar?cites=15263996959069134272&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wF31tVyc1NMJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic optical tweezers for arrays of single atoms",
+            "authors": [
+                "ML Venderbosch"
+            ],
+            "abstract": "\u2026 We consider a radiation field with complex electric field \u2026 is necessary for the spatial light modulator (SLM). Should the polarization \u2026 beam splitter cube, such that the beam to the SLM will \u2026",
+            "publication_year": "2022",
+            "publication_journal": "book",
+            "id": "1YK4mRPa_0gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pure.tue.nl/ws/portalfiles/portal/210105764/1000934_Venderbosch_M.L._Msc_thesis_Thesis_MAP.pdf",
+            "pdf_url": "https://pure.tue.nl/ws/portalfiles/portal/210105764/1000934_Venderbosch_M.L._Msc_thesis_Thesis_MAP.pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5260162667510268629&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "ML Venderbosch - 2022 - pure.tue.nl",
+            "resources": [
+                {
+                    "title": "tue.nl",
+                    "type": "PDF",
+                    "link": "https://pure.tue.nl/ws/portalfiles/portal/210105764/1000934_Venderbosch_M.L._Msc_thesis_Thesis_MAP.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5260162667510268629&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5260162667510268629"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=5260162667510268629&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1YK4mRPa_0gJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Prediction of phase-mostly modulation for holographic optical tweezers",
+            "authors": [
+                "J Andilla",
+                "E Mart\u00edn-Badosa",
+                "S Vallmitjana"
+            ],
+            "abstract": "\u2026 the complex plane, normally coupling phase and amplitude [\u2026 amplitude modulation and, ideally, a maximum phase shift of \u2026 for parallel nematic liquid crystal SLMs having a cell thickness \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Optics communications",
+            "id": "LXW18XtDWu0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030401808002861",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 11,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17103056734508119341&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Andilla, E Mart\u00edn-Badosa, S Vallmitjana\u00a0- Optics communications, 2008 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17103056734508119341&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17103056734508119341"
+                },
+                "cited_by": {
+                    "total": "Cited by 11",
+                    "link": "https://scholar.google.com/scholar?cites=17103056734508119341&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:LXW18XtDWu0J:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "3D interferometric optical tweezers using a single spatial light modulator",
+            "authors": [
+                "E Schonbrun",
+                "R Piestun",
+                "P Jordan",
+                "J Cooper\u2026"
+            ],
+            "abstract": "\u2026 holographic optical tweezers set-ups place the trapping sample in the Fourier-plane of the SLM in such a way that a linear phase introduced at the SLM \u2026 of the optical trap. This Fourier-\u2026",
+            "publication_year": "2005",
+            "publication_journal": "Optics express",
+            "id": "A2-6NkuTv24J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=OE-13-10-3777",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-10-3777",
+            "categories": [],
+            "cited_by_count": 158,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7980259015973826307&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Schonbrun, R Piestun, P Jordan, J Cooper\u2026\u00a0- Optics express, 2005 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-10-3777"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7980259015973826307&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7980259015973826307"
+                },
+                "cited_by": {
+                    "total": "Cited by 158",
+                    "link": "https://scholar.google.com/scholar?cites=7980259015973826307&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:A2-6NkuTv24J:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Complex amplitude modulation in femtosecond vortex optical trapping systems",
+            "authors": [
+                "Y Wu",
+                "X Zhang",
+                "F Lu",
+                "C Yuan",
+                "G Feng"
+            ],
+            "abstract": "\u2026 optical tweezers, especially holographic optical tweezers [17\u201319] . As a prominent research focus, phase modulation \u2026 After completing the intensity modulation, we used the phase SLM \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Chinese Optics Letters",
+            "id": "IvGR4J_xBoIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=col-24-3-031202",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=col-24-3-031202&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:IvGR4J_xBoIJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "Y Wu, X Zhang, F Lu, C Yuan, G Feng\u00a0- Chinese Optics Letters, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=col-24-3-031202&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9369441743760650530&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9369441743760650530"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:IvGR4J_xBoIJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=9369441743760650530&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Complex light fields enter a new dimension: holographic modulation of polarization in addition to amplitude and phase",
+            "authors": [
+                "E Otte",
+                "C Schlickriede",
+                "C Alpmann\u2026"
+            ],
+            "abstract": "\u2026 Moreover, the effective amplitude modulation of higher order beams performed by a \u2026 application of SLMs in optical micromanipulation by optical tweezers, where the trapping stiffness \u2026",
+            "publication_year": "2015",
+            "publication_journal": "Complex Light and \u2026",
+            "id": "aw306QNIvdAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9379/937908/Complex-light-fields-enter-a-new-dimension--holographic-modulation/10.1117/12.2078724.short",
+            "pdf_url": "https://www.uni-muenster.de/imperia/md/content/physik_ap/denz/publikationen/2015/05otte.pdf",
+            "categories": [],
+            "cited_by_count": 37,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15041257512134511979&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Otte, C Schlickriede, C Alpmann\u2026\u00a0- Complex Light and\u00a0\u2026, 2015 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "uni-muenster.de",
+                    "type": "PDF",
+                    "link": "https://www.uni-muenster.de/imperia/md/content/physik_ap/denz/publikationen/2015/05otte.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15041257512134511979&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15041257512134511979"
+                },
+                "cited_by": {
+                    "total": "Cited by 37",
+                    "link": "https://scholar.google.com/scholar?cites=15041257512134511979&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aw306QNIvdAJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Applications of Holographic Optical Tweezers: Multiplexed Fluorescence Spectroscopy and the Micromechanics of Type-I Collagen",
+            "authors": [
+                "MA Cibula"
+            ],
+            "abstract": "\u2026 Our HOT system uses a spatial light modulator (SLM) to \u2026 43 3.8 (a) Phase and (b) normalized amplitude modulation of \u2026 phenomena that would otherwise be difficult or impossible to study\u2026",
+            "publication_year": "2015",
+            "publication_journal": "book",
+            "id": "L64alKcJ_VwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/6t053j54p",
+            "pdf_url": "https://ir.library.oregonstate.edu/downloads/kp78gj88n",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6700522435946130991&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MA Cibula - 2015 - ir.library.oregonstate.edu",
+            "resources": [
+                {
+                    "title": "oregonstate.edu",
+                    "type": "PDF",
+                    "link": "https://ir.library.oregonstate.edu/downloads/kp78gj88n"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=6700522435946130991&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:L64alKcJ_VwJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Combined holographic-mechanical optical tweezers: construction, optimization, and calibration",
+            "authors": [
+                "RDL Hanes",
+                "MC Jenkins",
+                "SU Egelhaaf"
+            ],
+            "abstract": "\u2026 less dependent on the magnitude of the phase shift. The traps \u2026 the SLM with respect to its amplitude and phase shift and \u2026 With an optimized setup we can create complex arrays of traps \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Review of Scientific \u2026",
+            "id": "37DgGTf8SOMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/rsi/article/80/8/083703/354565",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16377617358520365279&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "RDL Hanes, MC Jenkins, SU Egelhaaf\u00a0- Review of Scientific\u00a0\u2026, 2009 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/rsi/article/80/8/083703/354565"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16377617358520365279&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16377617358520365279"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=16377617358520365279&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:37DgGTf8SOMJ:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fast and versatile optical force measurement with digitally modulated stimulus in holographic optical tweezers",
+            "authors": [
+                "S Liu",
+                "Z Qu",
+                "X Zhao",
+                "JL Wang"
+            ],
+            "abstract": "\u2026 Optical tweezers have long emerged as a versatile tool in various fields of research. With \u2026 of holographic optical tweezers (HOTs), the aspect of application using optical trapping has \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Optics & Laser Technology",
+            "id": "tAB-eqki3y0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399223007028",
+            "pdf_url": "https://drive.google.com/file/d/1Ypz36iP0R7pahBqFBvxKEE291ItXHR_8/view",
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3305398762813128884&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Liu, Z Qu, X Zhao, JL Wang\u00a0- Optics & Laser Technology, 2023 - Elsevier",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/1Ypz36iP0R7pahBqFBvxKEE291ItXHR_8/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3305398762813128884&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3305398762813128884"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=3305398762813128884&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tAB-eqki3y0J:scholar.google.com/&scioq=holographic+optical+tweezers+phase+amplitude+modulation+complex+amplitude+SLM&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

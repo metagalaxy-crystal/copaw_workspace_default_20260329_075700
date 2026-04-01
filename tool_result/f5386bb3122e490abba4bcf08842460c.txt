@@ -1,0 +1,904 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:26.741571
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "quantum well position resonant cavity coupling efficiency extraction efficiency",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Strong coupling phenomena in quantum microcavity structures",
+            "authors": [
+                "MS Skolnick",
+                "TA Fisher\u2026"
+            ],
+            "abstract": "\u2026 with those in bulk materials or quantum wells. We explain the \u2026 with the cavity mode, and the next the on-resonance cavity \u2026 exciton position that is probably due to coupling of the cavity \u2026",
+            "publication_year": "1998",
+            "publication_journal": "\u2026 Science and Technology",
+            "id": "lk4_3036TawJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/0268-1242/13/7/003/meta",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 724,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12415854960095219350&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MS Skolnick, TA Fisher\u2026\u00a0- \u2026\u00a0Science and Technology, 1998 - iopscience.iop.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12415854960095219350&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12415854960095219350"
+                },
+                "cited_by": {
+                    "total": "Cited by 724",
+                    "link": "https://scholar.google.com/scholar?cites=12415854960095219350&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lk4_3036TawJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Large vacuum Rabi splitting in a multiple quantum well GaN-based microcavity in the strong-coupling regime",
+            "authors": [
+                "G Christmann",
+                "R Butt\u00e9",
+                "E Feltin",
+                "A Mouti\u2026"
+            ],
+            "abstract": "\u2026 to polariton linewidth ratio at the resonance, a well-known figure of merit to \u2026 wells are exactly positioned at a cavity light field antinode, as these are uniformly distributed across the cavity \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Physical Review B \u2026",
+            "id": "YNUGXomwiEoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.77.085310",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 124,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5370736659673830752&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Christmann, R Butt\u00e9, E Feltin, A Mouti\u2026\u00a0- Physical Review B\u00a0\u2026, 2008 - APS",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5370736659673830752&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5370736659673830752"
+                },
+                "cited_by": {
+                    "total": "Cited by 124",
+                    "link": "https://scholar.google.com/scholar?cites=5370736659673830752&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YNUGXomwiEoJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Strong coupling through optical positioning of a quantum dot in a photonic crystal cavity",
+            "authors": [
+                "SM Thon",
+                "MT Rakher",
+                "H Kim",
+                "J Gudat",
+                "W Irvine\u2026"
+            ],
+            "abstract": "\u2026 After the quantum dot positions are extracted, we fabricated \u2026 We aim to position the photonic crystal such that the quantum \u2026 resonance displayed clear evidence of strong coupling, \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "UW9LkNbmQkkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/94/11/111115/336549",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 181,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5279035522449895249&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "SM Thon, MT Rakher, H Kim, J Gudat, W Irvine\u2026\u00a0- Applied Physics\u00a0\u2026, 2009 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/94/11/111115/336549"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5279035522449895249&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5279035522449895249"
+                },
+                "cited_by": {
+                    "total": "Cited by 181",
+                    "link": "https://scholar.google.com/scholar?cites=5279035522449895249&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=MM3DHg0AAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum well excitons in semiconductor microcavities: Unified treatment of weak and strong coupling regimes",
+            "authors": [
+                "V Savona",
+                "LC Andreani",
+                "P Schwendimann\u2026"
+            ],
+            "abstract": "\u2026 Assuming t,hat the cavity length and DBR reflection coefficient are such that the QW lies at an antinode position, we can expand Eqs. (10) and (7) close to resonance, and obtain: \u2026",
+            "publication_year": "1995",
+            "publication_journal": "Solid State \u2026",
+            "id": "Bl6braDE0-EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/0038109894008655",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 782,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16272566073006185990&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "V Savona, LC Andreani, P Schwendimann\u2026\u00a0- Solid State\u00a0\u2026, 1995 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16272566073006185990&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16272566073006185990"
+                },
+                "cited_by": {
+                    "total": "Cited by 782",
+                    "link": "https://scholar.google.com/scholar?cites=16272566073006185990&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Bl6braDE0-EJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High extraction efficiency source of photon pairs based on a quantum dot embedded in a broadband micropillar cavity",
+            "authors": [
+                "L Gin\u00e9s",
+                "M Mocza\u0142a-Dusanowska",
+                "D Dlaka",
+                "R Ho\u0161\u00e1k\u2026"
+            ],
+            "abstract": "\u2026 relative position of the micropillar with respect to the quantum \u2026 the single-mode fiber coupling efficiency was measured to be \u2026 reduction of emitters resonant to the cavity compared to the \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Physical Review Letters",
+            "id": "OfgLXbjU9iUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.033601",
+            "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevLett.129.033601",
+            "categories": [],
+            "cited_by_count": 48,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2735607711974291513&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Gin\u00e9s, M Mocza\u0142a-Dusanowska, D Dlaka, R Ho\u0161\u00e1k\u2026\u00a0- Physical Review Letters, 2022 - APS",
+            "resources": [
+                {
+                    "title": "aps.org",
+                    "type": "PDF",
+                    "link": "https://link.aps.org/pdf/10.1103/PhysRevLett.129.033601"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2735607711974291513&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2735607711974291513"
+                },
+                "cited_by": {
+                    "total": "Cited by 48",
+                    "link": "https://scholar.google.com/scholar?cites=2735607711974291513&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:OfgLXbjU9iUJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Plasmonic cavities and individual quantum emitters in the strong coupling limit",
+            "authors": [
+                "O Bitton",
+                "G Haran"
+            ],
+            "abstract": "\u2026 Interactions between resonant optical cavities and quantum \u2026 A QE positioned within a cavity can be either weakly or \u2026 Fits to the coupled-oscillator model showed that the removal of \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Accounts of chemical research",
+            "id": "7QNPl73zwoQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acs.accounts.2c00028",
+            "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.accounts.2c00028",
+            "categories": [],
+            "cited_by_count": 70,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9566476554101261293&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "O Bitton, G Haran\u00a0- Accounts of chemical research, 2022 - ACS Publications",
+            "resources": [
+                {
+                    "title": "acs.org",
+                    "type": "PDF",
+                    "link": "https://pubs.acs.org/doi/pdf/10.1021/acs.accounts.2c00028"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9566476554101261293&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9566476554101261293"
+                },
+                "cited_by": {
+                    "total": "Cited by 70",
+                    "link": "https://scholar.google.com/scholar?cites=9566476554101261293&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7QNPl73zwoQJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum-state extraction from high- cavities",
+            "authors": [
+                "M Khanbekyan",
+                "L Kn\u00f6ll",
+                "AA Semenov",
+                "W Vogel\u2026"
+            ],
+            "abstract": "\u2026 cavity mode, we show that the crucial parameter for the efficiency of quantum state extraction is the ratio of absorption losses to transmission losses of the cavity mode. As we will see, a \u2026",
+            "publication_year": "2004",
+            "publication_journal": "Physical Review A \u2026",
+            "id": "cVsr9XUTQY0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.69.043807",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/0308121",
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10178438030179392369&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Khanbekyan, L Kn\u00f6ll, AA Semenov, W Vogel\u2026\u00a0- Physical Review A\u00a0\u2026, 2004 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/0308121"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10178438030179392369&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10178438030179392369"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=10178438030179392369&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:cVsr9XUTQY0J:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity enhanced photonic devices",
+            "authors": [
+                "MS \u00dcnl\u00fc",
+                "S Strite"
+            ],
+            "abstract": "\u2026 in a resonant cavity require fewer quantum wells to absorb \u2026 on the placement of the active layer within the cavity and the \u2026 band offsets hinder the extraction of photogenerated carriers. \u2026",
+            "publication_year": "1995",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "VyJksTq0hisJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article-abstract/78/2/607/491124",
+            "pdf_url": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 976,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MS \u00dcnl\u00fc, S Strite\u00a0- Journal of Applied Physics, 1995 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3136392354687361623&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3136392354687361623"
+                },
+                "cited_by": {
+                    "total": "Cited by 976",
+                    "link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:VyJksTq0hisJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum nature of a strongly coupled single quantum dot\u2013cavity system",
+            "authors": [
+                "K Hennessy",
+                "A Badolato",
+                "M Winger",
+                "D Gerace\u2026"
+            ],
+            "abstract": "\u2026 of QDs 10 , we were able to position with 30 nm accuracy a \u2026 off-resonant coupling by measuring the quantum correlations \u2026 measured peak positions extracted from photoluminescence \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Nature",
+            "id": "5D8uwgzsCjgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/nature05586",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/0610034",
+            "categories": [],
+            "cited_by_count": 2360,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4038299555432644580&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "K Hennessy, A Badolato, M Winger, D Gerace\u2026\u00a0- Nature, 2007 - nature.com",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/0610034"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 24 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4038299555432644580&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4038299555432644580"
+                },
+                "cited_by": {
+                    "total": "Cited by 2360",
+                    "link": "https://scholar.google.com/scholar?cites=4038299555432644580&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=B01-tc8AAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Emission spectra and quantum efficiency of single-photon sources in the cavity-QED strong-coupling regime",
+            "authors": [
+                "G Cui",
+                "MG Raymer"
+            ],
+            "abstract": "\u2026 For simplicity, we consider the case when the emitter and the cavity are in resonance, =0. The detuning can always be put back without difficulty. First, by making the substitutions \u2026",
+            "publication_year": "2006",
+            "publication_journal": "Physical Review A\u2014Atomic, Molecular, and Optical \u2026",
+            "id": "Az4NfUXmG8gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.73.053807",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/0601108",
+            "categories": [],
+            "cited_by_count": 125,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14419371818081926659&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Cui, MG Raymer\u00a0- Physical Review A\u2014Atomic, Molecular, and Optical\u00a0\u2026, 2006 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/0601108"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14419371818081926659&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14419371818081926659"
+                },
+                "cited_by": {
+                    "total": "Cited by 125",
+                    "link": "https://scholar.google.com/scholar?cites=14419371818081926659&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Az4NfUXmG8gJ:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Efficient photon extraction from a quantum dot in a broad-band planar cavity antenna",
+            "authors": [
+                "Y Ma",
+                "PE Kremer",
+                "BD Gerardot"
+            ],
+            "abstract": "\u2026 the light is extracted using a single resonance mode, \u2026 We also consider the use of out-coupling DBRs for mirror 1, as \u2026 cavity length d\u2032 = 2dn GaAs /\u03bb and reduced dipole position h\u2032 = \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "1DivkHp3Hj4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/115/2/023106/366835",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 43,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4476146447949969620&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "Y Ma, PE Kremer, BD Gerardot\u00a0- Journal of Applied Physics, 2014 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/115/2/023106/366835"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4476146447949969620&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4476146447949969620"
+                },
+                "cited_by": {
+                    "total": "Cited by 43",
+                    "link": "https://scholar.google.com/scholar?cites=4476146447949969620&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1DivkHp3Hj4J:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Strong coupling in a single quantum dot\u2013semiconductor microcavity system",
+            "authors": [
+                "JP Reithmaier",
+                "G S\u0119k",
+                "A L\u00f6ffler",
+                "C Hofmann",
+                "S Kuhn\u2026"
+            ],
+            "abstract": "\u2026 the electric field at the dot position. Assuming that the QD is \u2026 by growth fluctuations of quantum wells instead of small self-\u2026 FWHM of the cavity mode out of resonance and the observed \u2026",
+            "publication_year": "2004",
+            "publication_journal": "Nature",
+            "id": "19UC9vY2cQ0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/nature02969",
+            "pdf_url": "https://apps.dtic.mil/sti/tr/pdf/ADA606341.pdf",
+            "categories": [],
+            "cited_by_count": 2696,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=968615829178602967&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JP Reithmaier, G S\u0119k, A L\u00f6ffler, C Hofmann, S Kuhn\u2026\u00a0- Nature, 2004 - nature.com",
+            "resources": [
+                {
+                    "title": "dtic.mil",
+                    "type": "PDF",
+                    "link": "https://apps.dtic.mil/sti/tr/pdf/ADA606341.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 24 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=968615829178602967&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "968615829178602967"
+                },
+                "cited_by": {
+                    "total": "Cited by 2696",
+                    "link": "https://scholar.google.com/scholar?cites=968615829178602967&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:19UC9vY2cQ0J:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Powerful energy harvester based on resonant-tunneling quantum wells",
+            "authors": [
+                "B Sothmann",
+                "R S\u00e1nchez",
+                "AN Jordan\u2026"
+            ],
+            "abstract": "\u2026 We discuss the output power as well as the efficiency both in \u2026 can be extracted from a similar heat engine based on quantum dots\u2026 of the level positions inside the two quantum wells for a \u2026",
+            "publication_year": "2013",
+            "publication_journal": "New Journal of \u2026",
+            "id": "2K_dq7DqbN8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1367-2630/15/9/095021/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/1367-2630/15/9/095021/pdf",
+            "categories": [],
+            "cited_by_count": 114,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16099500812461256664&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "B Sothmann, R S\u00e1nchez, AN Jordan\u2026\u00a0- New Journal of\u00a0\u2026, 2013 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.orgFull View",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/1367-2630/15/9/095021/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16099500812461256664&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16099500812461256664"
+                },
+                "cited_by": {
+                    "total": "Cited by 114",
+                    "link": "https://scholar.google.com/scholar?cites=16099500812461256664&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2K_dq7DqbN8J:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced cavity optomechanics with quantum-well exciton polaritons",
+            "authors": [
+                "N Carlon Zambon",
+                "Z Denis",
+                "R De Oliveira",
+                "S Ravets\u2026"
+            ],
+            "abstract": "\u2026 couplings. We provide analytical derivations of the effective optomechanical coupling for three resonator \u2026 First, the sideband positions \u03b4+ depend on the polariton density as \u03b4+ \u2248 \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Physical Review Letters",
+            "id": "eSKtTVr79e0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.093603",
+            "pdf_url": "https://arxiv.org/pdf/2202.12094",
+            "categories": [],
+            "cited_by_count": 50,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17146887521551852153&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "N Carlon Zambon, Z Denis, R De Oliveira, S Ravets\u2026\u00a0- Physical Review Letters, 2022 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2202.12094"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17146887521551852153&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17146887521551852153"
+                },
+                "cited_by": {
+                    "total": "Cited by 50",
+                    "link": "https://scholar.google.com/scholar?cites=17146887521551852153&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:eSKtTVr79e0J:scholar.google.com/&scioq=quantum+well+position+resonant+cavity+coupling+efficiency+extraction+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Efficient out-coupling of high-purity single photons from a coherent quantum dot in a photonic-crystal cavity",
+            "authors": [
+                "KH Madsen",
+                "S Ates",
+                "J Liu",
+                "A Javadi",
+                "SM Albrecht",
+                "I Yeo\u2026"
+            ],
+            "abstract": "\u2026 , position 3 exhibits the broadband high collection efficiency and \u2026 increase the outcoupling efficiency significantly [25,26]. \u2026 by the cavity resonances, leading to the phenomenon of cavity-\u2026",
+            "publication_year": "2014",
+            "publication_journal": "Physical Review B",
+            "id": "BE26zTKw_8kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.90.155303",
+            "pdf_url": "https://arxiv.org/pdf/1402.6967",
+            "categories": [],
+            "cited_by_count": 135,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14555546252931124484&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "KH Madsen, S Ates, J Liu, A Javadi, SM Albrecht, I Yeo\u2026\u00a0- Physical Review B, 2014 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1402.6967"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14555546252931124484&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14555546252931124484"
+                },
+                "cited_by": {
+                    "total": "Cited by 135",
+                    "link": "https://scholar.google.com/scholar?cites=14555546252931124484&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=l9o_cL4AAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

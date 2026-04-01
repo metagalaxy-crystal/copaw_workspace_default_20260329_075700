@@ -1,0 +1,601 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:08.840507
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"Li\" microLED chip-to-chip \"Journal of Lightwave Technology\" 2024 2025",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Analysis and optimization of chip-to-fiber coupling interfaces for micro-LED-based optical communications",
+            "authors": [
+                "\u2026",
+                "Z Ge",
+                "X Zeng",
+                "Z Zhu",
+                "Z Yuan",
+                "J Kang"
+            ],
+            "abstract": "\u2026 practical design guidelines for micro-LED-based chip-to-chip optical communications. \u2026 are commonly employed in micro-LED displays to enhance light extraction efficiency (LEE) by \u2026",
+            "publication_year": "2026",
+            "publication_journal": "\u2026 and Packaging 2026",
+            "id": "B0_BWmxhigkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13903/139030T/Analysis-and-optimization-of-chip-to-fiber-coupling-interfaces-for/10.1117/12.3079631.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:B0_BWmxhigkJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1",
+            "displayed_link": "\u2026, Z Ge, X Zeng, Z Zhu, Z Yuan, J Kang\u00a0- \u2026\u00a0and Packaging 2026, 2026 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:B0_BWmxhigkJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical wireless communication\u2013recent progresses and future perspectives",
+            "authors": [
+                "CW Chow"
+            ],
+            "abstract": "\u2026 The company also plans to use this micro-LED based optical engine for co-packaged optics (CPO), and chip-to-chip interfaces in the Universal Chiplet Interconnect Express (UCIe). \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave Technology",
+            "id": "jq7SEYROgrMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-44-3-806",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "CW Chow\u00a0- Journal of Lightwave Technology, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12934987408903155342&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "12934987408903155342"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jq7SEYROgrMJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "How fast can a light-emitting diode be modulated?",
+            "authors": [
+                "\u2026",
+                "Z Li",
+                "Z Hao",
+                "C Sun",
+                "B Xiong",
+                "Y Han",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 Emerging applications such as in-vehicle optical communication and chip-to-chip optical \u2026 In this paper, two high-speed QD micro-LED samples with different chip sizes were \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Photonics \u2026",
+            "id": "RrMH44CJnh0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=prj-14-3-800",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=prj-14-3-800&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:RrMH44CJnh0J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1",
+            "displayed_link": "\u2026, Z Li, Z Hao, C Sun, B Xiong, Y Han, J Wang\u2026\u00a0- Photonics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=prj-14-3-800&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2134294460077945670&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "2134294460077945670"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:RrMH44CJnh0J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=2134294460077945670&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "How fast can a light-emitting diode be modulated?",
+            "authors": [
+                "\u2026",
+                "Z LI",
+                "Z HAO",
+                "C SUN",
+                "B XIONG",
+                "Y HAN",
+                "J WANG",
+                "H LI\u2026"
+            ],
+            "abstract": "\u2026 Emerging applications such as in-vehicle optical communication and chip-to-chip optical \u2026 In this paper, two high-speed QD micro-LED samples with different chip sizes were \u2026",
+            "publication_year": null,
+            "publication_journal": "researchgate.net",
+            "id": "aS9YM2Yrdu0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:aS9YM2Yrdu0J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1",
+            "displayed_link": "\u2026, Z LI, Z HAO, C SUN, B XIONG, Y HAN, J WANG, H LI\u2026 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17110911552188854121&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "17110911552188854121"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:aS9YM2Yrdu0J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=17110911552188854121&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ultra-low-defect homoepitaxial micro-LEDs with enhanced efficiency and monochromaticity for high-PPI AR/MR displays",
+            "authors": [
+                "Y Liu",
+                "G Wang",
+                "F Feng",
+                "M Zhanghu",
+                "Z Yuan",
+                "Z Li",
+                "K Xu\u2026"
+            ],
+            "abstract": "\u2026 chip-to-chip bonding mass transfer of micro-LED display chip and CMOS two-transistor one-capacitor (2T1C) driver; (c), (f) Cathodoluminescence (CL) characterization, (d), (g) \u2026",
+            "publication_year": "2024",
+            "publication_journal": "PhotoniX",
+            "id": "QPrSYlHEv3oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s43074-024-00137-4",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s43074-024-00137-4.pdf",
+            "categories": [],
+            "cited_by_count": 32,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8845004047008332352&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "Y Liu, G Wang, F Feng, M Zhanghu, Z Yuan, Z Li, K Xu\u2026\u00a0- PhotoniX, 2024 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s43074-024-00137-4.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8845004047008332352&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "8845004047008332352"
+                },
+                "cited_by": {
+                    "total": "Cited by 32",
+                    "link": "https://scholar.google.com/scholar?cites=8845004047008332352&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:QPrSYlHEv3oJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro-LED Data Interconnect for Scale-Up Networks with Record Energy Efficiency",
+            "authors": [
+                "\u2026",
+                "S Rangarajan",
+                "I Huang",
+                "J Pepper\u2026"
+            ],
+            "abstract": "\u2026 Photonic chip-to-chip interconnects have long been studied as a potential solution. Most \u2026 The LI and the spectrum taken at about 1mA of drive current is shown in Fig. 4. The LEDs \u2026",
+            "publication_year": "2025",
+            "publication_journal": "2025 IEEE \u2026",
+            "id": "f-ebudRIoO8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11244769/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:f-ebudRIoO8J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1",
+            "displayed_link": "\u2026, S Rangarajan, I Huang, J Pepper\u2026\u00a0- 2025 IEEE\u00a0\u2026, 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:f-ebudRIoO8J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro-LED for short distance optical links with low power consumption",
+            "authors": [
+                "F Xu",
+                "R Zhao",
+                "T Tao",
+                "T Zhi",
+                "P Tian",
+                "G Deng",
+                "Z Zhuang\u2026"
+            ],
+            "abstract": "\u2026 polarized Micro-LED \u2026 The Micro-LED chips can achieve 7.34 pJ/bit under NRZ modulation at 2.125 Gbps. It highlights the potential of Micro-LED as high-speed emitters for chip-to-chip \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Letters",
+            "id": "HqVVYyX65Z8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-50-10-3453",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-10-3453&seq=0",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11521890260184573214&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "F Xu, R Zhao, T Tao, T Zhi, P Tian, G Deng, Z Zhuang\u2026\u00a0- Optics Letters, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-10-3453&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11521890260184573214&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "11521890260184573214"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=11521890260184573214&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HqVVYyX65Z8J:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "10Gbps NRZ per lane data links with transferred Micro-LEDs with record BER and energy efficiency",
+            "authors": [
+                "\u2026",
+                "S Rangarajan",
+                "I Huang",
+                "J Pepper\u2026"
+            ],
+            "abstract": "\u2026 power consumption and density of chip-to-chip communications. \u2026 We show that arrays of microLEDs can be driven at 10Gb/s NRZ \u2026 2024, doi: 10.1109/LPT.2024.3451244. [8] \u201cAvicena \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 Technology Letters",
+            "id": "guBnB2B2RlwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10930898/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6649132054672302210&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "\u2026, S Rangarajan, I Huang, J Pepper\u2026\u00a0- \u2026\u00a0Technology Letters, 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6649132054672302210&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "6649132054672302210"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=6649132054672302210&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:guBnB2B2RlwJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mosaic: Breaking the Optics versus Copper Trade-off with a Wide-and-Slow Architecture and MicroLEDs",
+            "authors": [
+                "K Benyahya",
+                "AG Diaz",
+                "J Liu",
+                "V Lyutsarev\u2026"
+            ],
+            "abstract": "\u2026 it can take advantage of the low data rate of chip-to-chip interconnect to directly modulate microLEDs without requiring highspeed conversion as is the case for incumbent technology. \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 ACM SIGCOMM 2025 \u2026",
+            "id": "mBjzcBB_tcoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dl.acm.org/doi/abs/10.1145/3718958.3750510",
+            "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3718958.3750510",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14606720675037255832&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "K Benyahya, AG Diaz, J Liu, V Lyutsarev\u2026\u00a0- \u2026\u00a0ACM SIGCOMM 2025\u00a0\u2026, 2025 - dl.acm.org",
+            "resources": [
+                {
+                    "title": "acm.org",
+                    "type": "PDF",
+                    "link": "https://dl.acm.org/doi/pdf/10.1145/3718958.3750510"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14606720675037255832&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "14606720675037255832"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=14606720675037255832&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mBjzcBB_tcoJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Radiative Recombination Enhancement of Single-Contact Micro-LEDs Driven by AC Power via Varying Pairs of Multiple Quantum Wells",
+            "authors": [
+                "\u2026",
+                "L Wu",
+                "P Li",
+                "C Liu",
+                "J Yan",
+                "X Yang",
+                "Z Bi",
+                "J Li\u2026"
+            ],
+            "abstract": "\u2026 (25\u221227) However, such downscaling introduces substantial challenges in device fabrication and bonding alignment for Nano/Micro-LED pixels operated under conventional direct-\u2026",
+            "publication_year": "2025",
+            "publication_journal": "ACS Applied \u2026",
+            "id": "r4E1bZFJh8wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsaelm.5c02155",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:r4E1bZFJh8wJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1",
+            "displayed_link": "\u2026, L Wu, P Li, C Liu, J Yan, X Yang, Z Bi, J Li\u2026\u00a0- ACS Applied\u00a0\u2026, 2025 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:r4E1bZFJh8wJ:scholar.google.com/&scioq=Li+microLED+chip-to-chip+Journal+of+Lightwave+Technology+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

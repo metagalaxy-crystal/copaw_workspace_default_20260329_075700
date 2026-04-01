@@ -1,0 +1,615 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:33:37.265216
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "VCSEL mode control beam profile circular symmetric fiber coupling",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "VCSELs: Influence of Design on Performance and Data Transmission over Multi-Mode and Single-Mode Fibers",
+            "authors": [
+                "NN Ledentsov",
+                "N Ledentsov Jr",
+                "VA Shchukin\u2026"
+            ],
+            "abstract": "\u2026 Engineering the aperture shape to deviate from circular symmetry suppresses these modes. \u2026 Coherent coupling of optical modes in VCSEL arrays has long been studied for high beam \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "dccpsB6Z3s8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/10/1037",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14978577767764445045&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "NN Ledentsov, N Ledentsov Jr, VA Shchukin\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/10/1037"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14978577767764445045&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14978577767764445045"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=14978577767764445045&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:dccpsB6Z3s8J:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Study on supermode control of external cavity VCSEL array with parallel-coupled model",
+            "authors": [
+                "C Wen",
+                "W Li",
+                "J Dai",
+                "S Ma",
+                "Z Wang"
+            ],
+            "abstract": "\u2026 mode by supermode control through diffraction coupling. In this study, the parallel-coupled model for the 2-dimensional VCSEL \u2026 the supermode and obtain VCSEL coherent array beams \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Photonics",
+            "id": "CSZy98glQXwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/10/2/115",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8953479079264396809&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "C Wen, W Li, J Dai, S Ma, Z Wang\u00a0- Photonics, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/10/2/115"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8953479079264396809&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8953479079264396809"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=8953479079264396809&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:CSZy98glQXwJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Transverse coupled cavity VCSELs: Bridging ultrabroadband dynamics to optical supermodes",
+            "authors": [
+                "M D'Alessandro",
+                "V Torrelli",
+                "F Bertazzi\u2026"
+            ],
+            "abstract": "\u2026 coupling with optical fibers due to their circular symmetry [2]\u2026 refractive index profile, can calculate the VCSEL modes together \u2026 modulation of lateral coupling of dual VCSEL cavities using \u2026",
+            "publication_year": "2024",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "57P3Od77sp4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10460094/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/4563994/4814557/10460094.pdf",
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11435479335720956903&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "M D'Alessandro, V Torrelli, F Bertazzi\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2024 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/4563994/4814557/10460094.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11435479335720956903&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11435479335720956903"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=11435479335720956903&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:57P3Od77sp4J:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Coupled mode theory: a powerful tool for analyzing complex VCSELs and designing advanced device features",
+            "authors": [
+                "P Debernardi",
+                "GP Bava"
+            ],
+            "abstract": "\u2026 induce coupling between the different azimuthal modes as \u2026 on devices where the circular or square symmetry is broken by \u2026 etching or electron-beam writing. With the aim of a single-\u2026",
+            "publication_year": "2003",
+            "publication_journal": "IEEE Journal of selected topics in \u2026",
+            "id": "jOmtEX-r8-oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/1250493/",
+            "pdf_url": "https://www.academia.edu/download/51178451/jstqe.2003.81883920170104-22270-1cvold.pdf",
+            "categories": [],
+            "cited_by_count": 115,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16930063986461632908&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "P Debernardi, GP Bava\u00a0- IEEE Journal of selected topics in\u00a0\u2026, 2003 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/51178451/jstqe.2003.81883920170104-22270-1cvold.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16930063986461632908&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16930063986461632908"
+                },
+                "cited_by": {
+                    "total": "Cited by 115",
+                    "link": "https://scholar.google.com/scholar?cites=16930063986461632908&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jOmtEX-r8-oJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Passively mode-locked ytterbium-doped fiber laser with cylindrical vector beam generation based on mode selective coupler",
+            "authors": [
+                "H Wan",
+                "J Wang",
+                "Z Zhang",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 can be treated as two touching circular cylinders) and achieve \u2026 lobes of the LP11 mode are symmetrical and the intensity of \u2026 The output beam profiles are captured by the CCD camera \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "jRdlcbiHQjMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/8365769/",
+            "pdf_url": "https://publications.aston.ac.uk/id/eprint/33535/1/08365769.pdf",
+            "categories": [],
+            "cited_by_count": 37,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3693663870643410829&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "H Wan, J Wang, Z Zhang, J Wang\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2018 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "aston.ac.uk",
+                    "type": "PDF",
+                    "link": "https://publications.aston.ac.uk/id/eprint/33535/1/08365769.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3693663870643410829&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3693663870643410829"
+                },
+                "cited_by": {
+                    "total": "Cited by 37",
+                    "link": "https://scholar.google.com/scholar?cites=3693663870643410829&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jRdlcbiHQjMJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "VCSEL structures used to suppress higher-order transverse modes",
+            "authors": [
+                "W Nakwaski"
+            ],
+            "abstract": "\u2026 Its output beam is low\u2212divergent, circularly symmetric and \u2026 region, the asymmetric intracavity\u2212contacted VCSEL struc\u2212 \u2026 including optical storage, printing, fiber and free space optical \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Opto-Electronics Review",
+            "id": "3txzxOtiNOcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.2478/s11772-010-0075-y",
+            "pdf_url": "https://d-nb.info/137613795X/34",
+            "categories": [],
+            "cited_by_count": 29,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16660049686303071454&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "W Nakwaski\u00a0- Opto-Electronics Review, 2011 - Springer",
+            "resources": [
+                {
+                    "title": "d-nb.info",
+                    "type": "PDF",
+                    "link": "https://d-nb.info/137613795X/34"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16660049686303071454&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16660049686303071454"
+                },
+                "cited_by": {
+                    "total": "Cited by 29",
+                    "link": "https://scholar.google.com/scholar?cites=16660049686303071454&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3txzxOtiNOcJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High speed VCSEL technology and applications",
+            "authors": [
+                "NN Ledentsov",
+                "OY Makarov",
+                "VA Shchukin\u2026"
+            ],
+            "abstract": "\u2026 of oxide-confined VCSELs allow a high coupling efficiency to \u2026 on optical modes a cylindrically\u2013symmetric A\u2013VCSEL \u03bb/2 \u2026 However, the VCSEL beam excites in the MMF many \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "fI5iszPJUuYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-40-6-1749",
+            "pdf_url": "https://repo.pw.edu.pl/docstore/download.seam?entityType=article&entityId=WUT6473aedcf3704209b979766bdc9032c1&fileId=WUTb5a6d59cca214984a2f7762d4ca8ba57",
+            "categories": [],
+            "cited_by_count": 102,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16596548800703794812&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "NN Ledentsov, OY Makarov, VA Shchukin\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2022 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "pw.edu.pl",
+                    "type": "PDF",
+                    "link": "https://repo.pw.edu.pl/docstore/download.seam?entityType=article&entityId=WUT6473aedcf3704209b979766bdc9032c1&fileId=WUTb5a6d59cca214984a2f7762d4ca8ba57"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16596548800703794812&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16596548800703794812"
+                },
+                "cited_by": {
+                    "total": "Cited by 102",
+                    "link": "https://scholar.google.com/scholar?cites=16596548800703794812&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:fI5iszPJUuYJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Comparison of simulation and measurement of dynamic fiber-coupling effects for high-speed multimode VCSELs",
+            "authors": [
+                "G Sialm",
+                "D Lenz",
+                "D Erni",
+                "GL Bona",
+                "C Kromer\u2026"
+            ],
+            "abstract": "\u2026 VCSELs show eight lasing modes [13], [14], and their beams \u2026 is similar to that of a weakly guiding step-index circular \u2026 the current-injection profile, mode profiles, carrier diffusion, and IGC\u2026",
+            "publication_year": "2005",
+            "publication_journal": "Journal of lightwave \u2026",
+            "id": "di-dFLwgna0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=JLT-23-7-2318",
+            "pdf_url": "https://www.academia.edu/download/43695507/Comparison_of_simulation_and_measurement20160313-20029-cge127.pdf",
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12510191332076892022&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "G Sialm, D Lenz, D Erni, GL Bona, C Kromer\u2026\u00a0- Journal of lightwave\u00a0\u2026, 2005 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/43695507/Comparison_of_simulation_and_measurement20160313-20029-cge127.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12510191332076892022&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12510191332076892022"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=12510191332076892022&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:di-dFLwgna0J:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "External cavity mode structure of a two-mode VCSEL subject to optical feedback",
+            "authors": [
+                "K Green",
+                "B Krauskopf",
+                "D Lenstra"
+            ],
+            "abstract": "\u2026 modes that are subject to external optical feedback. We consider here the case that the VCSEL supports the two basic, rotationally symmetric, linearly polarized optical modes LP 01 \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Optics communications",
+            "id": "ZcLs09Y-1KYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030401807004932",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12021302397758128741&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "K Green, B Krauskopf, D Lenstra\u00a0- Optics communications, 2007 - Elsevier",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "HTML",
+                    "link": "https://www.academia.edu/download/53850240/gkl_vcsel.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12021302397758128741&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12021302397758128741"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=12021302397758128741&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ZcLs09Y-1KYJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Beam steering, beam shaping, and intensity modulation based on VCSEL photonics",
+            "authors": [
+                "F Koyama",
+                "X Gu"
+            ],
+            "abstract": "\u2026 light mode, we used a tilt-coupling scheme through a lensed fiber \u2026 Optical vortex beams, which have cylindrically symmetric \u2026 These circularly polarized vortex beams have various unique \u2026",
+            "publication_year": "2013",
+            "publication_journal": "IEEE Journal of Selected Topics in Quantum \u2026",
+            "id": "KT4auZ1e2DUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/6466352/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/2944/4481213/06466352.pdf",
+            "categories": [],
+            "cited_by_count": 33,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3879955110488063529&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "F Koyama, X Gu\u00a0- IEEE Journal of Selected Topics in Quantum\u00a0\u2026, 2013 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/2944/4481213/06466352.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3879955110488063529&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3879955110488063529"
+                },
+                "cited_by": {
+                    "total": "Cited by 33",
+                    "link": "https://scholar.google.com/scholar?cites=3879955110488063529&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:KT4auZ1e2DUJ:scholar.google.com/&scioq=VCSEL+mode+control+beam+profile+circular+symmetric+fiber+coupling&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

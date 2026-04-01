@@ -1,0 +1,899 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:21.185054
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "resonant cavity LED DBR mirror quantum well coupling efficiency",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "1.3 \u03bcm emitting GaInNAs/GaAs quantum well resonant cavity LEDs",
+            "authors": [
+                "M Montes",
+                "A Guzm\u00e1n",
+                "A Trampert",
+                "A Hierro"
+            ],
+            "abstract": "\u2026 the distributed Bragg reflector (DBR) and the contact alloying\u2026 AlAs/GaAs DBR and on the opposite side by a metallic mirror, with \u2026 the DBR growth temperature on the performance on our \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Solid-state electronics",
+            "id": "pz2g1p5EM3EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S003811010900327X",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8156938799094447527&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Montes, A Guzm\u00e1n, A Trampert, A Hierro\u00a0- Solid-state electronics, 2010 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8156938799094447527&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8156938799094447527"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=8156938799094447527&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:pz2g1p5EM3EJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced spectral power density and reduced linewidth at 1.3 \u03bcm in an InGaAsP quantum well resonant\u2010cavity light\u2010emitting diode",
+            "authors": [
+                "NEJ Hunt",
+                "EF Schubert",
+                "RA Logan",
+                "GJ Zydzik"
+            ],
+            "abstract": "\u2026 quantum well light-emitting diode (LED) emitting at 1.3 ,um has been placed in the antinode of a resonant cavity \u2026 of the DBR mirror, and the effective length of the resonant cavity L,, is \u2026",
+            "publication_year": "1992",
+            "publication_journal": "Applied physics letters",
+            "id": "ZW8iOPHLkbkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/61/19/2287/60839",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/61/19/2287/18491967/2287_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 156,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13371693005529050981&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "NEJ Hunt, EF Schubert, RA Logan, GJ Zydzik\u00a0- Applied physics letters, 1992 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/61/19/2287/18491967/2287_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13371693005529050981&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13371693005529050981"
+                },
+                "cited_by": {
+                    "total": "Cited by 156",
+                    "link": "https://scholar.google.com/scholar?cites=13371693005529050981&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ZW8iOPHLkbkJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant-cavity InGaN multiple-quantum-well green light-emitting diode grown by molecular-beam epitaxy",
+            "authors": [
+                "FB Naranjo",
+                "S Fernandez",
+                "MA S\u00e1nchez-Garc\u0131a\u2026"
+            ],
+            "abstract": "\u2026 active zone in a resonant cavity, using a moderate-reflectivity Bragg mirror at the bottom and \u2026 the use of DBRs yields a large enhancement of the optical efficiency of nitride-based LEDs. \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Applied physics \u2026",
+            "id": "OOXhr0uJfmkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/80/12/2198/114859",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/80/12/2198/18565328/2198_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 62,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7601664179214345528&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "FB Naranjo, S Fernandez, MA S\u00e1nchez-Garc\u0131a\u2026\u00a0- Applied physics\u00a0\u2026, 2002 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/80/12/2198/18565328/2198_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7601664179214345528&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7601664179214345528"
+                },
+                "cited_by": {
+                    "total": "Cited by 62",
+                    "link": "https://scholar.google.com/scholar?cites=7601664179214345528&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:OOXhr0uJfmkJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant-cavity light-emitting diodes: a review",
+            "authors": [
+                "RG Baets",
+                "DG Delbeke",
+                "R Bockstaele\u2026"
+            ],
+            "abstract": "\u2026 in 1992 of the Resonant-Cavity LED (RCLED) which uses \u2026 quantum wells for light generation, and a semi-transparent \u2026 with a cavity sandwiched in between two DBR mirrors and an \u2026",
+            "publication_year": "2003",
+            "publication_journal": "\u2026 , and Applications VII",
+            "id": "JpsGCejy8ugJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4996/0000/Resonant-cavity-light-emitting-diodes-a-review/10.1117/12.476588.short",
+            "pdf_url": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf",
+            "categories": [],
+            "cited_by_count": 60,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "RG Baets, DG Delbeke, R Bockstaele\u2026\u00a0- \u2026\u00a0, and Applications VII, 2003 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "ugent.be",
+                    "type": "PDF",
+                    "link": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16785745839561022246&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16785745839561022246"
+                },
+                "cited_by": {
+                    "total": "Cited by 60",
+                    "link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JpsGCejy8ugJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optoelectronic simulations of InGaN-based green micro-resonant cavity light-emitting diodes with staggered multiple quantum wells",
+            "authors": [
+                "TH Hsieh",
+                "WT Huang",
+                "KB Hong",
+                "TY Lee",
+                "YH Bai\u2026"
+            ],
+            "abstract": "\u2026 \u00b5-LED with a three-layer staggered quantum well structure \u2026 -layer staggered quantum well structure and a bottom NP DBR to \u2026 reflective mirror with different pairs of Ta 2 O 5 /SiO 2 DBRs. \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Crystals",
+            "id": "X92ebO72L1sJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2073-4352/13/4/572",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6570741885241843039&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TH Hsieh, WT Huang, KB Hong, TY Lee, YH Bai\u2026\u00a0- Crystals, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2073-4352/13/4/572"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6570741885241843039&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6570741885241843039"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=6570741885241843039&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:X92ebO72L1sJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Large vacuum Rabi splitting in a multiple quantum well GaN-based microcavity in the strong-coupling regime",
+            "authors": [
+                "G Christmann",
+                "R Butt\u00e9",
+                "E Feltin",
+                "A Mouti\u2026"
+            ],
+            "abstract": "\u2026 linewidth ratio at the resonance, a well-known figure of merit \u2026 The reflectivity spectrum from an aluminum mirror was taken \u2026 DBR with respect to the bottom nitride DBR and the cavity \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Physical Review B \u2026",
+            "id": "YNUGXomwiEoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.77.085310",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 124,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5370736659673830752&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Christmann, R Butt\u00e9, E Feltin, A Mouti\u2026\u00a0- Physical Review B\u00a0\u2026, 2008 - APS",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5370736659673830752&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5370736659673830752"
+                },
+                "cited_by": {
+                    "total": "Cited by 124",
+                    "link": "https://scholar.google.com/scholar?cites=5370736659673830752&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YNUGXomwiEoJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Effect of resonant cavity in wafer-bonded green InGaN LED with dielectric and silver mirrors",
+            "authors": [
+                "RH Horng",
+                "WK Wang",
+                "SY Huang\u2026"
+            ],
+            "abstract": "\u2026 coupling efficiency, and high light extraction efficiency. It is \u2026 quantum-well (MQW) active region sandwiched by two distributed Bragg reflector (DBR) mirrors that form a Fabry\u2013P\u00e9rot cavity\u2026",
+            "publication_year": "2006",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "56bD2r1SQW8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/1576837/",
+            "pdf_url": "https://www.researchgate.net/profile/Dong-Sing-Wuu/publication/3293977_Effect_of_resonant_cavity_in_wafer-bonded_Green_InGaN_LED_with_dielectric_and_silver_mirrors/links/5647e98508ae451880ac6aba/Effect-of-resonant-cavity-in-wafer-bonded-Green-InGaN-LED-with-dielectric-and-silver-mirrors.pdf",
+            "categories": [],
+            "cited_by_count": 59,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8016779787068745447&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "RH Horng, WK Wang, SY Huang\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2006 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Dong-Sing-Wuu/publication/3293977_Effect_of_resonant_cavity_in_wafer-bonded_Green_InGaN_LED_with_dielectric_and_silver_mirrors/links/5647e98508ae451880ac6aba/Effect-of-resonant-cavity-in-wafer-bonded-Green-InGaN-LED-with-dielectric-and-silver-mirrors.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8016779787068745447&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8016779787068745447"
+                },
+                "cited_by": {
+                    "total": "Cited by 59",
+                    "link": "https://scholar.google.com/scholar?cites=8016779787068745447&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:56bD2r1SQW8J:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of Gallium Nitride Resonant Cavity Light\u2010Emitting Diodes on Si Substrates",
+            "authors": [
+                "MA Mastro",
+                "JD Caldwell",
+                "RT Holm",
+                "RL Henry\u2026"
+            ],
+            "abstract": "\u2026 bottom metallic mirror and the lower absorbance of the top DBR mirror \u2026 quantum well (SQW) UV-LED on a 7x GaN/AlN DBR on a Si substrate were grown in a MOCVD system. The LED \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Advanced \u2026",
+            "id": "nNKM9qHfLakJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.200701683",
+            "pdf_url": "https://arxiv.org/pdf/2009.01768",
+            "categories": [],
+            "cited_by_count": 38,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12190645653080953500&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MA Mastro, JD Caldwell, RT Holm, RL Henry\u2026\u00a0- Advanced\u00a0\u2026, 2008 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2009.01768"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12190645653080953500&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12190645653080953500"
+                },
+                "cited_by": {
+                    "total": "Cited by 38",
+                    "link": "https://scholar.google.com/scholar?cites=12190645653080953500&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:nNKM9qHfLakJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-efficiency semiconductor resonant-cavity light-emitting diodes: a review",
+            "authors": [
+                "D Delbeke",
+                "R Bockstaele",
+                "P Bienstman\u2026"
+            ],
+            "abstract": "\u2026 the introduction of heterostructures and quantum wells (QWs). \u2026 cavity optics entered the world of LEDs with the resonant-\u2026 emitting with a cavity sandwiched in between two DBR mirrors \u2026",
+            "publication_year": "2002",
+            "publication_journal": "\u2026 Topics in Quantum \u2026",
+            "id": "j7WjzaG16IYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/999172/",
+            "pdf_url": "https://www.researchgate.net/profile/Roel-Baets/publication/3409407_High-efficiency_semiconductor_resonant-cavity_light-emitting_diodes_A_review/links/5768232508aef9750b0f9a45/High-efficiency-semiconductor-resonant-cavity-light-emitting-diodes-A-review.pdf",
+            "categories": [],
+            "cited_by_count": 218,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9721219502223635855&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "D Delbeke, R Bockstaele, P Bienstman\u2026\u00a0- \u2026\u00a0Topics in Quantum\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Roel-Baets/publication/3409407_High-efficiency_semiconductor_resonant-cavity_light-emitting_diodes_A_review/links/5768232508aef9750b0f9a45/High-efficiency-semiconductor-resonant-cavity-light-emitting-diodes-A-review.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 17 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9721219502223635855&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9721219502223635855"
+                },
+                "cited_by": {
+                    "total": "Cited by 218",
+                    "link": "https://scholar.google.com/scholar?cites=9721219502223635855&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:j7WjzaG16IYJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based green resonant cavity light emitting diodes with different notch-filter-film structure DBRs",
+            "authors": [
+                "S Yang",
+                "M Ma",
+                "L Ying",
+                "Y Bu",
+                "Y Mei\u2026"
+            ],
+            "abstract": "\u2026 to improved light directionality and coupling efficiency. The devices \u2026 multiple quantum wells (MQWs) exhibit a wide range of \u2026 pair of DBR as the top mirror on device performance, we \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "lH2gYwK_z1IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11429139/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "S Yang, M Ma, L Ying, Y Bu, Y Mei\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2026 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A vertical cavity light emitting InGaN quantum well heterostructure",
+            "authors": [
+                "YK Song",
+                "H Zhou",
+                "M Diagne",
+                "I Ozden",
+                "A Vertikov\u2026"
+            ],
+            "abstract": "\u2026 low loss dielectric mirrors to define the optical resonator. We \u2026 tric optical mirrors for the ZnSe-based quantum well QW \u2026 in this study somewhat thinner top DBR stacks were used for the \u2026",
+            "publication_year": "1999",
+            "publication_journal": "Applied physics \u2026",
+            "id": "7msNqlXvfCoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/74/23/3441/75435",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/74/23/3441/18542121/3441_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 107,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3061584997909359598&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "YK Song, H Zhou, M Diagne, I Ozden, A Vertikov\u2026\u00a0- Applied physics\u00a0\u2026, 1999 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/74/23/3441/18542121/3441_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3061584997909359598&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3061584997909359598"
+                },
+                "cited_by": {
+                    "total": "Cited by 107",
+                    "link": "https://scholar.google.com/scholar?cites=3061584997909359598&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7msNqlXvfCoJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity enhanced photonic devices",
+            "authors": [
+                "MS \u00dcnl\u00fc",
+                "S Strite"
+            ],
+            "abstract": "\u2026 spectrum of RCE light emitting diodes (LED) is drastically altered, \u2026 in a resonant cavity require fewer quantum wells to absorb \u2026 under the resonance condition with an ideal bottom mirror ( \u2026",
+            "publication_year": "1995",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "VyJksTq0hisJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article-abstract/78/2/607/491124",
+            "pdf_url": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 976,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MS \u00dcnl\u00fc, S Strite\u00a0- Journal of Applied Physics, 1995 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3136392354687361623&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3136392354687361623"
+                },
+                "cited_by": {
+                    "total": "Cited by 976",
+                    "link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:VyJksTq0hisJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-performance GaN-based green resonant cavity-light emitting diodes with an Ag bottom mirror",
+            "authors": [
+                "M Ma",
+                "S Yang",
+                "L Ying",
+                "Y Bu",
+                "Y Mei",
+                "B Zhang"
+            ],
+            "abstract": "\u2026 These issues collectively lead to a sharp decrease in the luminescence efficiency of InGaN \u2026 and gradient trapezoidal quantum wells. Using the dielectric DBRs and Ag mirrors as the top \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Letters",
+            "id": "QMETkVxY7bUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-50-8-2763",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-8-2763&seq=0",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13109231244939608384&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Ma, S Yang, L Ying, Y Bu, Y Mei, B Zhang\u00a0- Optics Letters, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-8-2763&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13109231244939608384&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13109231244939608384"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=13109231244939608384&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:QMETkVxY7bUJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN resonant-cavity light-emitting diodes with porous and dielectric reflectors",
+            "authors": [
+                "CJ Wang",
+                "Y Ke",
+                "GY Shiu",
+                "YY Chen",
+                "YS Lin",
+                "H Chen\u2026"
+            ],
+            "abstract": "\u2026 that are deposited on curved mirror of the sapphire substrate [\u2026 3 nm/9 nm) multiple-quantum wells (MQWs) structure, and a 50 \u2026 2 dielectric DBR were deposited on the LED epitaxial layer \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Applied Sciences",
+            "id": "_Dv2iBfS_-IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/11/1/8",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 25,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16357023370156850172&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "CJ Wang, Y Ke, GY Shiu, YY Chen, YS Lin, H Chen\u2026\u00a0- Applied Sciences, 2020 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/11/1/8"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16357023370156850172&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16357023370156850172"
+                },
+                "cited_by": {
+                    "total": "Cited by 25",
+                    "link": "https://scholar.google.com/scholar?cites=16357023370156850172&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:_Dv2iBfS_-IJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Strong coupling phenomena in quantum microcavity structures",
+            "authors": [
+                "MS Skolnick",
+                "TA Fisher\u2026"
+            ],
+            "abstract": "\u2026 those in bulk materials or quantum wells. We explain the factors \u2026 mirrors are formed from distributed Bragg reflectors (DBRs), \u2026 of cavity photons and vacuum Rabi splitting and lead on to \u2026",
+            "publication_year": "1998",
+            "publication_journal": "\u2026 Science and Technology",
+            "id": "lk4_3036TawJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/0268-1242/13/7/003/meta",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 724,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12415854960095219350&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MS Skolnick, TA Fisher\u2026\u00a0- \u2026\u00a0Science and Technology, 1998 - iopscience.iop.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12415854960095219350&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12415854960095219350"
+                },
+                "cited_by": {
+                    "total": "Cited by 724",
+                    "link": "https://scholar.google.com/scholar?cites=12415854960095219350&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lk4_3036TawJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+mirror+quantum+well+coupling+efficiency&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

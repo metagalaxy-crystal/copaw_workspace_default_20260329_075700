@@ -1,0 +1,131 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:08.840847
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "TY Lee resonant cavity microLED DBR angle optimization 2024 2025",
+    "results": {
+        "total": 2,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle in resonant cavity micro-light-emitting diode using multilayer DBR and microlens structures",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "CW Sher",
+                "GR Lin\u2026"
+            ],
+            "abstract": "In this paper, the fabrication and the corresponding performance characteristics of resonant cavity micro-light-emitting diodes (RC-\u03bc-LEDs) are examined, with particular emphasis placed on reducing the light emission angle to enhance their application efficiency. A stepped quantum well structure and a multilayer aperture distributed Bragg reflector (DBR) are used to reduce the light emission angle, and two different approaches are investigated: one is by adding a multilayer DBR structure, and the other is by incorporating a microlens\u00a0\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Discover Nano",
+            "id": "mCsjagF2KfkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-025-04219-5",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, CW Sher, GR Lin\u2026\u00a0- Discover Nano, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17954011137936927640&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17954011137936927640"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=QfFMP0cAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle of resonant cavity light-emitting diode based on multilayer DBR and microlens structure",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "KB Hong\u2026"
+            ],
+            "abstract": "The paper investigates methods to reduce the light emission divergence angle in resonant cavity light-emitting diodes (RCLEDs) using a multilayer distributed Bragg reflector (DBR) and a microlens (ML) structure. By integrating staggered multiple quantum wells (SMQWs) and nanoporous DBRs, the study explores the effects of adjusting DBR cycles and adding microlenses. The results show that these approaches significantly reduce the emission angle, enhancing wavelength stability and device performance. This optimization is valuable\u00a0\u2026",
+            "publication_year": "2025",
+            "publication_journal": "CLEO: Fundamental \u2026",
+            "id": "0x361B_AtM0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=CLEO_FS-2025-JPS100_113",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:0x361B_AtM0J:scholar.google.com/&scioq=TY+Lee+resonant+cavity+microLED+DBR+angle+optimization+2024+2025&hl=en&as_sdt=0,5&as_vis=1",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, KB Hong\u2026\u00a0- CLEO: Fundamental\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14822683516532825555&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14822683516532825555"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:0x361B_AtM0J:scholar.google.com/&scioq=TY+Lee+resonant+cavity+microLED+DBR+angle+optimization+2024+2025&hl=en&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=14822683516532825555&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

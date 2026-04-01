@@ -1,0 +1,16 @@
+# tool_name: browser_use
+# created_at: 2026-03-22T18:43:35.648288
+# ---
+{
+  "ok": true,
+  "snapshot": "- document:\n  - heading \"Sorry, you have been blocked\" [ref=e1] [level=1]\n  - heading \"You are unable to access www.wiley.com\" [ref=e2] [level=2]\n  - heading \"Why have I been blocked?\" [ref=e3] [level=2]\n  - paragraph: This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data.\n  - heading \"What can I do to resolve this?\" [ref=e4] [level=2]\n  - paragraph: You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page.\n  - paragraph:\n    - text: \"Cloudflare Ray ID:\"\n    - strong: 9e049859187a0f0c\n    - text: \"• Your IP:\"\n    - button \"Click to reveal\" [ref=e5]\n    - text: • Performance & security by\n    - link \"Cloudflare\" [ref=e6]:\n      - /url: https://www.cloudflare.com/5xx-error-landing",
+  "refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6"
+  ],
+  "url": "https://www.wiley.com/"
+}

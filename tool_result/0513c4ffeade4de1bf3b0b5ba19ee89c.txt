@@ -1,0 +1,72 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:46:39.033061
+# ---
+/home/junsheng
+total 128
+drwxr-x--- 25 junsheng junsheng 4096  3月 22 16:22 .
+drwxr-xr-x  3 root     root     4096  3月 20 17:18 ..
+drwxrwxr-x  2 junsheng junsheng 4096  3月 20 18:01 .agentscope-runtime
+-rw-------  1 junsheng junsheng 1735  3月 22 22:09 .bash_history
+-rw-r--r--  1 junsheng junsheng  220  3月 20 17:18 .bash_logout
+-rw-r--r--  1 junsheng junsheng 3903  3月 22 16:22 .bashrc
+drwx------ 13 junsheng junsheng 4096  3月 22 18:58 .cache
+drwx------ 19 junsheng junsheng 4096  3月 22 22:02 .config
+drwxrwxr-x  6 junsheng junsheng 4096  3月 21 22:04 .copaw
+drwxrwxr-x  3 junsheng junsheng 4096  3月 20 18:02 .copaw.secret
+drwx------  3 junsheng junsheng 4096  3月 20 17:34 .dbus
+drwxr-xr-x  7 junsheng junsheng 4096  3月 22 22:01 Desktop
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Documents
+drwxr-xr-x  3 junsheng junsheng 4096  3月 22 18:57 Downloads
+drwx------  2 junsheng junsheng 4096  3月 21 14:40 .gnupg
+drwx------  4 junsheng junsheng 4096  3月 20 17:50 .local
+drwxrwxr-x  2 junsheng junsheng 4096  3月 21 14:02 logs
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Music
+drwxrwxr-x  3 junsheng junsheng 4096  3月 22 15:23 .openclaw
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Pictures
+drwx------  3 junsheng junsheng 4096  3月 20 18:46 .pki
+drwx------  2 junsheng junsheng 4096  3月 20 17:34 .presage
+-rw-r--r--  1 junsheng junsheng  833  3月 20 17:50 .profile
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Public
+drwxrwxr-x  3 junsheng junsheng 4096  3月 22 15:25 .qinyan-skills
+drwx------  5 junsheng junsheng 4096  3月 20 17:35 snap
+drwx------  2 junsheng junsheng 4096  3月 21 14:39 .ssh
+-rw-r--r--  1 junsheng junsheng    0  3月 20 17:29 .sudo_as_admin_successful
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Templates
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Videos
+-rw-------  1 junsheng junsheng  709  3月 22 16:06 .viminfo
+-rw-rw-r--  1 junsheng junsheng  132  3月 20 17:33 .xinputrc
+-rw-rw-r--  1 junsheng junsheng   72  3月 20 17:55 .zshrc
+total 128
+drwxr-x--- 25 junsheng junsheng 4096  3月 22 16:22 .
+drwxr-xr-x  3 root     root     4096  3月 20 17:18 ..
+drwxrwxr-x  2 junsheng junsheng 4096  3月 20 18:01 .agentscope-runtime
+-rw-------  1 junsheng junsheng 1735  3月 22 22:09 .bash_history
+-rw-r--r--  1 junsheng junsheng  220  3月 20 17:18 .bash_logout
+-rw-r--r--  1 junsheng junsheng 3903  3月 22 16:22 .bashrc
+drwx------ 13 junsheng junsheng 4096  3月 22 18:58 .cache
+drwx------ 19 junsheng junsheng 4096  3月 22 22:02 .config
+drwxrwxr-x  6 junsheng junsheng 4096  3月 21 22:04 .copaw
+drwxrwxr-x  3 junsheng junsheng 4096  3月 20 18:02 .copaw.secret
+drwx------  3 junsheng junsheng 4096  3月 20 17:34 .dbus
+drwxr-xr-x  7 junsheng junsheng 4096  3月 22 22:01 Desktop
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Documents
+drwxr-xr-x  3 junsheng junsheng 4096  3月 22 18:57 Downloads
+drwx------  2 junsheng junsheng 4096  3月 21 14:40 .gnupg
+drwx------  4 junsheng junsheng 4096  3月 20 17:50 .local
+drwxrwxr-x  2 junsheng junsheng 4096  3月 21 14:02 logs
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Music
+drwxrwxr-x  3 junsheng junsheng 4096  3月 22 15:23 .openclaw
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Pictures
+drwx------  3 junsheng junsheng 4096  3月 20 18:46 .pki
+drwx------  2 junsheng junsheng 4096  3月 20 17:34 .presage
+-rw-r--r--  1 junsheng junsheng  833  3月 20 17:50 .profile
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Public
+drwxrwxr-x  3 junsheng junsheng 4096  3月 22 15:25 .qinyan-skills
+drwx------  5 junsheng junsheng 4096  3月 20 17:35 snap
+drwx------  2 junsheng junsheng 4096  3月 21 14:39 .ssh
+-rw-r--r--  1 junsheng junsheng    0  3月 20 17:29 .sudo_as_admin_successful
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Templates
+drwxr-xr-x  2 junsheng junsheng 4096  3月 20 17:25 Videos
+-rw-------  1 junsheng junsheng  709  3月 22 16:06 .viminfo
+-rw-rw-r--  1 junsheng junsheng  132  3月 20 17:33 .xinputrc
+-rw-rw-r--  1 junsheng junsheng   72  3月 20 17:55 .zshrc

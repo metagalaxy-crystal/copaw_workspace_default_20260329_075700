@@ -1,0 +1,57 @@
+# tool_name: read_file
+# created_at: 2026-03-22T15:56:10.782979
+# ---
+/home/junsheng/.copaw/workspaces/default/active_skills/perplexity-search/scripts/perplexity_search.py  (lines 100-150 of 278)
+                "role": "user",
+                "content": query
+            }],
+            max_tokens=max_tokens,
+            temperature=temperature
+        )
+
+        # Extract the response
+        result = {
+            "success": True,
+            "query": query,
+            "model": model,
+            "answer": response.choices[0].message.content,
+            "usage": {
+                "prompt_tokens": response.usage.prompt_tokens,
+                "completion_tokens": response.usage.completion_tokens,
+                "total_tokens": response.usage.total_tokens
+            }
+        }
+
+        # Check if citations are available in the response
+        if hasattr(response.choices[0].message, 'citations'):
+            result["citations"] = response.choices[0].message.citations
+
+        return result
+
+    except Exception as e:
+        return {
+            "success": False,
+            "error": str(e),
+            "query": query,
+            "model": model
+        }
+
+
+def main():
+    """Main entry point for the script."""
+    parser = argparse.ArgumentParser(
+        description="Perform AI-powered web searches using Perplexity via LiteLLM and OpenRouter",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog="""
+Examples:
+  # Basic search
+  python perplexity_search.py "What are the latest developments in CRISPR?"
+
+  # Use Sonar Pro Search for deeper analysis
+  python perplexity_search.py "Compare mRNA and viral vector vaccines" --model sonar-pro-search
+
+  # Use Sonar Reasoning for complex queries
+  python perplexity_search.py "Explain quantum entanglement" --model sonar-reasoning-pro
+
+
+[128 more lines. Use start_line=151 to continue.]

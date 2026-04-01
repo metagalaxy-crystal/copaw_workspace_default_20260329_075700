@@ -1,0 +1,820 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:44:03.366975
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "quantum well spatial light modulator MQW optical switching beam steering binary phase",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well (MQW) spatial light modulators (SLMs) for optical data processing and beam steering",
+            "authors": [
+                "JS Ahearn",
+                "MH Weiler",
+                "SB Adams\u2026"
+            ],
+            "abstract": "\u2026 valve as part of a digital optical switch network. In this section we summarize some of the recent \u2026 Figure 12 shows 2-D beam steering via a 128x128 binary amplitude SLM. The maximum \u2026",
+            "publication_year": "2001",
+            "publication_journal": "\u2026 Light Modulators \u2026",
+            "id": "a0TaWe7auH0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4457/0000/Multiple-quantum-well-MQW-spatial-light-modulators-SLMs-for-optical/10.1117/12.447759.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9059231367700300907&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JS Ahearn, MH Weiler, SB Adams\u2026\u00a0- \u2026\u00a0Light Modulators\u00a0\u2026, 2001 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9059231367700300907&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9059231367700300907"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=9059231367700300907&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:a0TaWe7auH0J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dynamic beam steering with all-dielectric electro-optic III\u2013V multiple-quantum-well metasurfaces",
+            "authors": [
+                "PC Wu",
+                "RA Pala",
+                "G Kafaie Shirmanesh\u2026"
+            ],
+            "abstract": "\u2026 Additionally, we demonstrate beam steering by applying an \u2026 metalenses, active polarizers, and flat spatial light modulators. \u2026 investigate the tunable optical response of the MQW layer. \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Nature \u2026",
+            "id": "BuPmLt1zObcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41467-019-11598-8",
+            "pdf_url": "https://www.nature.com/articles/s41467-019-11598-8.pdf",
+            "categories": [],
+            "cited_by_count": 340,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13202711176425169670&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "PC Wu, RA Pala, G Kafaie Shirmanesh\u2026\u00a0- Nature\u00a0\u2026, 2019 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41467-019-11598-8.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 15 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13202711176425169670&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13202711176425169670"
+                },
+                "cited_by": {
+                    "total": "Cited by 340",
+                    "link": "https://scholar.google.com/scholar?cites=13202711176425169670&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:BuPmLt1zObcJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fabrication of spatial light modulators for photonic switching",
+            "authors": [
+                "LF DePaulis"
+            ],
+            "abstract": "\u2026 multiple quantum (MQW) well spatial light modulators (SLMs\u2026 2-D beam steering using 128x128pixel binary amplitude SLM \u2026 modulator optical switch requires some more work. To create \u2026",
+            "publication_year": "2002",
+            "publication_journal": "book",
+            "id": "ARaCvLOcj8EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.proquest.com/openview/14e80d5b92e12b65cc785cd58989d375/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:ARaCvLOcj8EJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "LF DePaulis - 2002 - search.proquest.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:ARaCvLOcj8EJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well spatial light modulators for optical processing applications",
+            "authors": [
+                "TY Hsu",
+                "U Efron",
+                "WY Wu",
+                "JN Schulman\u2026"
+            ],
+            "abstract": "\u2026 In this paper recent theoretical and experimental work in the area of multiple quantum well (MQW) modulators for optical processing applications is presented. The theoretical work \u2026",
+            "publication_year": "1988",
+            "publication_journal": "Optical \u2026",
+            "id": "3SWs6SjMpekJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/optical-engineering/volume-27/issue-5/275372/Multiple-Quantum-Well-Spatial-Light-Modulators-For-Optical-Processing-Applications/10.1117/12.7976686.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16836087258085598685&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TY Hsu, U Efron, WY Wu, JN Schulman\u2026\u00a0- Optical\u00a0\u2026, 1988 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16836087258085598685&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16836087258085598685"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=16836087258085598685&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3SWs6SjMpekJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical switching based on high-speed phased array optical beam steering",
+            "authors": [
+                "M Jarrahi",
+                "RFW Pease",
+                "DAB Miller",
+                "TH Lee"
+            ],
+            "abstract": "\u2026 optical switching scheme based on phased array optical beam steering, and analyze the trade-off between the switch \u2026 In this work, the multiple quantum well layers are a part of the \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Applied Physics Letters",
+            "id": "PpDmsdRka4wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/92/1/014106/913981",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 58,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10118291852498473022&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Jarrahi, RFW Pease, DAB Miller, TH Lee\u00a0- Applied Physics Letters, 2008 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/92/1/014106/913981"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10118291852498473022&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10118291852498473022"
+                },
+                "cited_by": {
+                    "total": "Cited by 58",
+                    "link": "https://scholar.google.com/scholar?cites=10118291852498473022&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:PpDmsdRka4wJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well optical modulators and spatial light modulators",
+            "authors": [
+                "FC Jain",
+                "SK Cheung"
+            ],
+            "abstract": "\u2026 This paper describes multiple quantum well (MQW) modulators and spatial light modulators (SLMs) which utilize field \u2026 These optical parameters are changed either by band filling in \u2026",
+            "publication_year": "1996",
+            "publication_journal": "\u2026 Devices and Systems for Processing: A \u2026",
+            "id": "UIvYB_h1S9IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/10287/102870B/Multiple-quantum-well-optical-modulators-and-spatial-light-modulators/10.1117/12.259690.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15153335079362136912&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "FC Jain, SK Cheung\u00a0- \u2026\u00a0Devices and Systems for Processing: A\u00a0\u2026, 1996 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15153335079362136912&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15153335079362136912"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=15153335079362136912&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UIvYB_h1S9IJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fabrication and testing of a multiple quantum well binary phase modulator",
+            "authors": [
+                "LC Wilkinson",
+                "SM Prince",
+                "MPY Desmulliez\u2026"
+            ],
+            "abstract": "\u2026 an MQW device that modulates the phase profile of a beam \u2026 a Fabry-Perot cavity with an MQW section grown as part of the \u2026 Figure 3 Fabricated phase modulator array for beam steering \u2026",
+            "publication_year": "1997",
+            "publication_journal": "\u2026 Light Modulators",
+            "id": "xCyqk2kAcAoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=SLMO-1997-STuE.5",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=752101591219842244&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "LC Wilkinson, SM Prince, MPY Desmulliez\u2026\u00a0- \u2026\u00a0Light Modulators, 1997 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=752101591219842244&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:xCyqk2kAcAoJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Characterization of a liquid crystal spatial light modulator for beam steering",
+            "authors": [
+                "EJ Haellstig",
+                "L Sj\u00f6qvist\u2026"
+            ],
+            "abstract": "\u2026 Normalized deflection angle zero represents no deflection and one the beam steering achieved by a binary grating. The cartoons below the plot indicate the phase ramp at 0, 0.5 and 1. \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Laser and Beam Control \u2026",
+            "id": "3hFE18ERK98J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4632/0000/Characterization-of-a-liquid-crystal-spatial-light-modulator-for-beam/10.1117/12.469766.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16080966418694410718&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "EJ Haellstig, L Sj\u00f6qvist\u2026\u00a0- Laser and Beam Control\u00a0\u2026, 2002 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16080966418694410718&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16080966418694410718"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=16080966418694410718&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3hFE18ERK98J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Novel optical components for non-mechanical beam steering",
+            "authors": [
+                "KL Drain"
+            ],
+            "abstract": "\u2026 For a liquid crystal spatial light modulator, beam steering occurs when the incident beam is \u2026 Note that since the maximum steering angle case is for a binary phase grating, there are \u2026",
+            "publication_year": "2009",
+            "publication_journal": "book",
+            "id": "HDyptde5oJ4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ecommons.udayton.edu/context/graduate_theses/article/3421/viewcontent/r002594463.pdf",
+            "pdf_url": "https://ecommons.udayton.edu/context/graduate_theses/article/3421/viewcontent/r002594463.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:HDyptde5oJ4J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "KL Drain - 2009 - ecommons.udayton.edu",
+            "resources": [
+                {
+                    "title": "udayton.edu",
+                    "type": "PDF",
+                    "link": "https://ecommons.udayton.edu/context/graduate_theses/article/3421/viewcontent/r002594463.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11430340190383193116&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11430340190383193116"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:HDyptde5oJ4J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=11430340190383193116&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple-Quantum-Well Binary-Phase Modulators: Design and Tolerance Analysis.",
+            "authors": [
+                "E Serrano",
+                "MPY Desmulliez",
+                "SM Prince\u2026"
+            ],
+            "abstract": "\u2026 fast 2-D multiple quantum well (MQW) phase modulator arrays. Trezza and \u2026 phase modulators range from display, fibre-optics communications to beamsteering devices in switching \u2026",
+            "publication_year": "1997",
+            "publication_journal": "\u2026 Light Modulators",
+            "id": "YRBtFjTN2V8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=slmo-1997-STuE.9",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6906777127147606113&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Serrano, MPY Desmulliez, SM Prince\u2026\u00a0- \u2026\u00a0Light Modulators, 1997 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=6906777127147606113&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YRBtFjTN2V8J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Two-dimensional spatial light modulators: a tutorial",
+            "authors": [
+                "JA Neff",
+                "RA Athale",
+                "SH Lee"
+            ],
+            "abstract": "\u2026 (eg, Fourier transformation and diffractive beam steering). If the \u2026 to coherent optical correlators, the binary phase modulation \u2026 The quantum confined Stark effect in MQW materials has \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Proceedings of the IEEE",
+            "id": "Cf5WreZjki0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/53402/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 324,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3283796920708300297&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JA Neff, RA Athale, SH Lee\u00a0- Proceedings of the IEEE, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3283796920708300297&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3283796920708300297"
+                },
+                "cited_by": {
+                    "total": "Cited by 324",
+                    "link": "https://scholar.google.com/scholar?cites=3283796920708300297&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Cf5WreZjki0J:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical beam steering using tunable metasurfaces",
+            "authors": [
+                "P Berini"
+            ],
+            "abstract": "\u2026 (6) A spatial light modulator (SLM) implemented using liquid \u2026 Binary beam steering along two angles corresponding to two \u2026 III\u2013V materials formed into multiple quantum wells (MQWs) \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Acs Photonics",
+            "id": "6zRUfnOiRlEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.2c00439",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 121,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5856546982366295275&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "P Berini\u00a0- Acs Photonics, 2022 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5856546982366295275&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5856546982366295275"
+                },
+                "cited_by": {
+                    "total": "Cited by 121",
+                    "link": "https://scholar.google.com/scholar?cites=5856546982366295275&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6zRUfnOiRlEJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Large scale modulator arrays for beam steering and optical modulator applications",
+            "authors": [
+                "MH Weiler",
+                "JS Ahearn",
+                "SB Adams\u2026"
+            ],
+            "abstract": "\u2026 the spatial light modulators can be operated In beam steering \u2026 MQW SLMs were employed in optical correlators for optical \u2026 pixels containing multiple quantum wells (MQWs) formed by \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Proceedings, IEEE \u2026",
+            "id": "4Q938ciQmhsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/1035274/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1989061378156466145&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MH Weiler, JS Ahearn, SB Adams\u2026\u00a0- Proceedings, IEEE\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1989061378156466145&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1989061378156466145"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=1989061378156466145&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4Q938ciQmhsJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Large scale modulator arrays for beam steering and optical modulator applications",
+            "authors": [
+                "MH Weiler",
+                "JS Ahearn",
+                "SB Adams\u2026"
+            ],
+            "abstract": "\u2026 where MQW SLMs were employed in optical correlators for optical \u2026 valve as part of a digital optical switch network. \u2026 controlled GaAs quantum well spatial light modulators: device \u2026",
+            "publication_year": "2001",
+            "publication_journal": "\u2026 and Electro-Optics \u2026",
+            "id": "mviQl1H1ktEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/969061/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15101402231310710938&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MH Weiler, JS Ahearn, SB Adams\u2026\u00a0- \u2026\u00a0and Electro-Optics\u00a0\u2026, 2001 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=15101402231310710938&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mviQl1H1ktEJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Nematic liquid crystal spatial light modulators for laser beam steering",
+            "authors": [
+                "E H\u00e4llstig"
+            ],
+            "abstract": "\u2026 orders for both binary and blazed phase gratings. Simulations \u2026 spatial light modulators(SLMs). The communication link is comprised of a retromodulating arraywith four MQW modulators \u2026",
+            "publication_year": "2004",
+            "publication_journal": "book",
+            "id": "dYQA7lcUmPwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:165521",
+            "pdf_url": "https://www.diva-portal.org/smash/get/diva2:165521/FULLTEXT01.pdf",
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18201320261905581173&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E H\u00e4llstig - 2004 - diva-portal.org",
+            "resources": [
+                {
+                    "title": "diva-portal.org",
+                    "type": "PDF",
+                    "link": "https://www.diva-portal.org/smash/get/diva2:165521/FULLTEXT01.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18201320261905581173&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18201320261905581173"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=18201320261905581173&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:dYQA7lcUmPwJ:scholar.google.com/&scioq=quantum+well+spatial+light+modulator+MQW+optical+switching+beam+steering+binary+phase&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

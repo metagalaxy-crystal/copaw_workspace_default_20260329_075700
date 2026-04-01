@@ -1,0 +1,21 @@
+# tool_name: browser_use
+# created_at: 2026-03-22T18:54:19.094293
+# ---
+{
+  "ok": true,
+  "snapshot": "- document:\n  - banner:\n    - link \"ScienceDirect home page\" [ref=e1]:\n      - /url: /\n      - img \"Elsevier logo\"\n  - main:\n    - heading \"There was a problem providing the content you requested\" [ref=e2] [level=1]\n    - paragraph:\n      - text: Please\n      - link \"contact our support teamOpens in new window\" [ref=e3]:\n        - /url: https://service.elsevier.com/app/contact/supporthub/sciencedirect/\n        - text: contact our support team\n        - img \"Opens in new window\"\n      - text: for more information and provide the details below.\n    - list:\n      - listitem:\n        - strong: \"Reference number:\"\n        - text: 9e04a7e8fe07e9e3\n      - listitem:\n        - strong: \"IP Address:\"\n        - text: 153.3.60.56\n      - listitem:\n        - strong: \"User Agent:\"\n        - text: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36\n      - listitem:\n        - strong: \"Timestamp:\"\n        - text: 2026-03-22 10:54:02 UTC\n    - img \"problem providing content\"\n  - contentinfo:\n    - link \"Elsevier home page (opens in a new tab)\" [ref=e4]:\n      - /url: https://www.elsevier.com/\n      - img \"Elsevier logo with wordmark\"\n    - list:\n      - listitem:\n        - link \"About ScienceDirectOpens in new window\" [ref=e5]:\n          - /url: https://www.elsevier.com/solutions/sciencedirect\n          - text: About ScienceDirect\n          - img \"Opens in new window\"\n      - listitem:\n        - link \"Remote access\" [ref=e6]:\n          - /url: https://www.sciencedirect.com/user/institution/login?targetURL=%2F\n      - listitem:\n        - link \"Contact and supportOpens in new window\" [ref=e7]:\n          - /url: https://service.elsevier.com/app/contact/supporthub/sciencedirect/\n          - text: Contact and support\n          - img \"Opens in new window\"\n      - listitem:\n        - link \"Terms and conditionsOpens in new window\" [ref=e8]:\n          - /url: https://www.elsevier.com/legal/elsevier-website-terms-and-conditions\n          - text: Terms and conditions\n          - img \"Opens in new window\"\n      - listitem:\n        - link \"Privacy policyOpens in new window\" [ref=e9]:\n          - /url: https://www.elsevier.com/legal/privacy-policy\n          - text: Privacy policy\n          - img \"Opens in new window\"\n      - listitem:\n        - button \"Cookie settings\" [ref=e10]\n    - paragraph: \"All content on this site: Copyright © 2026 Elsevier B.V., its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply.\"\n    - link \"RELX home page (opens in a new tab)\" [ref=e11]:\n      - /url: https://www.relx.com/\n      - img \"RELX group home page\"",
+  "refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11"
+  ],
+  "url": "https://www.sciencedirect.com/search?qs=quantum%20computing"
+}

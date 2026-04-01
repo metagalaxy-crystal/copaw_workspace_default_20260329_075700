@@ -1,0 +1,78 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T19:27:26.522810
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "H Chen microLED fiber coupling theoretical analysis 2024 2025 2026",
+    "results": {
+        "total": 1,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Theoretical analysis of fiber coupling and image transmission for flexible micro-LED near-eye displays",
+            "authors": [
+                "H Chen",
+                "Y Xue",
+                "J Xie",
+                "J Wu",
+                "Y Ye",
+                "S Xu",
+                "T Guo\u2026"
+            ],
+            "abstract": "A fiber image bundle is a key component connecting a high-density micro-display panel and an imaging lens group in a near-eye display (NED) system. Its inherent flexibility, high resolution, and aperture confinement capabilities bring unique features to micro-LED NED applications. However, the coupling and image transmission processes of these systems are influenced by multiple factors, and existing theoretical models often fail to accurately capture the complex interactions between microscale light sources and the fiber interface. This study\u00a0\u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "nP4TaAQDoW0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-5-7555",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=H+Chen+microLED+fiber+coupling+theoretical+analysis+2024+2025+2026&hl=en&as_sdt=0,5&as_vis=1",
+            "displayed_link": "H Chen, Y Xue, J Xie, J Wu, Y Ye, S Xu, T Guo\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.orgH Chen, Y Xue, J Xie, J Wu, Y Ye, S Xu, T Guo, E ChenOptics Express, 2026\u2022opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7899598538845453980"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=H+Chen+microLED+fiber+coupling+theoretical+analysis+2024+2025+2026&hl=en&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

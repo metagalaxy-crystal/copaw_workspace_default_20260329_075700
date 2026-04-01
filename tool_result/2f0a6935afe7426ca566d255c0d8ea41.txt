@@ -1,0 +1,12 @@
+# tool_name: browser_use
+# created_at: 2026-03-22T18:31:39.884063
+# ---
+{
+  "ok": true,
+  "snapshot": "- document:\n  - img \"Captcha Page\"\n  - heading \"We apologize for the inconvenience...\" [ref=e1] [level=1]\n  - paragraph: ...but your activity and behavior on this site made us think that you are a bot.\n  - paragraph: \"Note: A number of things could be going on here.\"\n  - list:\n    - listitem: If you are attempting to access this site using an anonymous Private/Proxy network, please disable that and try accessing site again.\n    - listitem: Due to previously detected malicious behavior which originated from the network you're using, please request unblock to site.\n  - text: \"Incident ID: 75a45475-d3hy-8217-1add-32704299d924\"\n  - paragraph: Please solve this CAPTCHA to request unblock to the website\n  - iframe\n  - button \"Submit\" [ref=e2]\n  - paragraph: You reached this page when trying to access https://opg.optica.org from 153.3.60.56 on March 22 2026, 10:31:31 UTC",
+  "refs": [
+    "e1",
+    "e2"
+  ],
+  "url": "https://validate.perfdrive.com/?ssa=6a0d9b7f-55d1-f62d-b3f7-44ba0b6f58d8&ssb=63305222559&ssc=https%3A%2F%2Fopg.optica.org&ssi=75a45475-d3hy-8217-1add-32704299d924&ssk=botmanager_support@radware.com&ssm=99700997665981336103003769911168&ssn=33fabb304e43c70aaf5d7e673262ef2f26cea8018f5a-e254-f635-6957a3&sso=4f53435-6f08-caf10ece1fdfeec26f56be776a95cdb0bf61f48c901c10b3&ssp=99841778521774114401177418311542591&ssq=53016507548955493390675489050380693356949&ssr=MTUzLjMuNjAuNTY=&sst=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20HeadlessChrome%2F145.0.7632.6%20Safari%2F537.36&ssv=&ssw="
+}

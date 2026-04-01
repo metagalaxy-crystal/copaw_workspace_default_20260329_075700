@@ -1,0 +1,595 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:26:58.856168
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "RCLED resonant cavity length DBR reflectivity output coupling",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Resonant-cavity light-emitting diodes: a review",
+            "authors": [
+                "RG Baets",
+                "DG Delbeke",
+                "R Bockstaele\u2026"
+            ],
+            "abstract": "\u2026 Conceptually, a RCLED consists of a high reflective mirror, a cavity \u2026 of DBR pairs tunes as well the amplitude of the reflection \u2026 The optical power coupled to the leaky DBR modes, which \u2026",
+            "publication_year": "2003",
+            "publication_journal": "\u2026 , and Applications VII",
+            "id": "JpsGCejy8ugJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4996/0000/Resonant-cavity-light-emitting-diodes-a-review/10.1117/12.476588.short",
+            "pdf_url": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf",
+            "categories": [],
+            "cited_by_count": 60,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "RG Baets, DG Delbeke, R Bockstaele\u2026\u00a0- \u2026\u00a0, and Applications VII, 2003 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "ugent.be",
+                    "type": "PDF",
+                    "link": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16785745839561022246&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16785745839561022246"
+                },
+                "cited_by": {
+                    "total": "Cited by 60",
+                    "link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JpsGCejy8ugJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Wavelength tuning in resonant cavity interband cascade light emitting diodes (RCICLEDs) via post growth cavity length adjustment",
+            "authors": [
+                "N Sch\u00e4fer",
+                "R Weih",
+                "J Scheuermann",
+                "F Rothmayr\u2026"
+            ],
+            "abstract": "\u2026 approach for MIR RCLEDs that utilizes a single DBR as the \u2026 1 is the reflectivity of the bottom DBR and R 2 is the reflectivity of the \u2026 L D B R is the total length of the DBR, with the coupling \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Sensors",
+            "id": "wrSh6T0RSrwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/1424-8220/24/12/3843",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13567675785017406658&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "N Sch\u00e4fer, R Weih, J Scheuermann, F Rothmayr\u2026\u00a0- Sensors, 2024 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/1424-8220/24/12/3843"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13567675785017406658&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13567675785017406658"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=13567675785017406658&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wrSh6T0RSrwJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design, growth and characterisation of resonant cavity light emitting diodes (RCLEDs) for mid-infrared applications",
+            "authors": [
+                "F Al-Saymari"
+            ],
+            "abstract": "\u2026 (f) Our experimental results of the DBR stopband center \u2026 IV characteristics of the RCLED at three different mesa size. (e) \u2026 RCLEDs, consisting of a bottom high reflectivity (>98%) DBR \u2026",
+            "publication_year": "2020",
+            "publication_journal": "book",
+            "id": "tYnauOhGg0kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.proquest.com/openview/c3286d3cf4aec97a20dd96fec99f3d6b/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:tYnauOhGg0kJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "F Al-Saymari - 2020 - search.proquest.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5297155552065522101&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5297155552065522101"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:tYnauOhGg0kJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=5297155552065522101&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of Gallium Nitride Resonant Cavity Light\u2010Emitting Diodes on Si Substrates",
+            "authors": [
+                "MA Mastro",
+                "JD Caldwell",
+                "RT Holm",
+                "RL Henry\u2026"
+            ],
+            "abstract": "\u2026 A RCLED can overcome the inherent limitation of total \u2026 from an LED coupled to a DBR with a reflection band-width \u2026 -free III-nitride DBR can be grown on Si with a reflectivity over 97 % by \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Advanced \u2026",
+            "id": "nNKM9qHfLakJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.200701683",
+            "pdf_url": "https://arxiv.org/pdf/2009.01768",
+            "categories": [],
+            "cited_by_count": 38,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12190645653080953500&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "MA Mastro, JD Caldwell, RT Holm, RL Henry\u2026\u00a0- Advanced\u00a0\u2026, 2008 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2009.01768"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12190645653080953500&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "12190645653080953500"
+                },
+                "cited_by": {
+                    "total": "Cited by 38",
+                    "link": "https://scholar.google.com/scholar?cites=12190645653080953500&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:nNKM9qHfLakJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and Characterization of Resonant Cavity Light-Emitting Diodes.",
+            "authors": [
+                "TM Fitzgerald"
+            ],
+            "abstract": "\u2026 components of the Resonant Cavity LED (RCLED). \u2022 design \u2026 the effective coupling between the energy in the cavity and the \u2026 that the RCLED will l\u00e4se only if the upper DBR reflectance is \u2026",
+            "publication_year": "1994",
+            "publication_journal": "book",
+            "id": "tziWm5DEZwIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://apps.dtic.mil/sti/html/tr/ADA289307/",
+            "pdf_url": "https://apps.dtic.mil/sti/pdfs/ADA289307.pdf",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=173323236041701559&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "TM Fitzgerald - 1994 - apps.dtic.mil",
+            "resources": [
+                {
+                    "title": "dtic.mil",
+                    "type": "PDF",
+                    "link": "https://apps.dtic.mil/sti/pdfs/ADA289307.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=173323236041701559&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "173323236041701559"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=173323236041701559&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tziWm5DEZwIJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing deflection efficiency of resonant cavity light-emitting diodes integrating with metagrating via the internal absorption effect",
+            "authors": [
+                "Y Wu",
+                "D Zhai",
+                "Z Liu",
+                "W Li",
+                "C Chu",
+                "K Tian",
+                "H Liu\u2026"
+            ],
+            "abstract": "\u2026 To satisfy the resonance condition, the cavity length needs to \u2026 coupling [23] between the dipole emitter and the cavity mode\u2026 -RCLED is due to the high reflectivity of the upper DBR for the \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics \u2026",
+            "id": "4CzQccheZOIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-13-28022",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Y Wu, D Zhai, Z Liu, W Li, C Chu, K Tian, H Liu\u2026\u00a0- Optics\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16313267965238717664&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16313267965238717664"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4CzQccheZOIJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based green resonant cavity light emitting diodes with different notch-filter-film structure DBRs",
+            "authors": [
+                "S Yang",
+                "M Ma",
+                "L Ying",
+                "Y Bu",
+                "Y Mei\u2026"
+            ],
+            "abstract": "\u2026 Nevertheless, plasmonic coupling and photonic crystal-\u2026 of NFFS DBR, we simulate the reflectivity spectra of different \u2026 green RCLEDs were fabricated with Ag metal and NFFS DBR as the \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "lH2gYwK_z1IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11429139/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "S Yang, M Ma, L Ying, Y Bu, Y Mei\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2026 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "650 nm Resonant-cavity light-emitting diodes with dielectric distributed Bragg reflectors",
+            "authors": [
+                "PH Lei",
+                "CD Yang"
+            ],
+            "abstract": "\u2026 the 650 nm resonant-cavity light-emitting diodes (RCLEDs) with/\u2026 to the coupling of the quantum wells with Fabry\u2013Perot cavity \u2026 and discrete method to analyze the reflectivity of DBRs. The \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Solid-state electronics",
+            "id": "u-9qNqMr6x0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0038110107002778",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2155864826619555771&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "PH Lei, CD Yang\u00a0- Solid-state electronics, 2008 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2155864826619555771&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "2155864826619555771"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=2155864826619555771&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:u-9qNqMr6x0J:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mid-infrared resonant cavity light emitting diodes operating at 4.5 \u00b5m",
+            "authors": [
+                "FA Al-Saymari",
+                "AP Craig",
+                "Q Lu",
+                "ARJ Marshall\u2026"
+            ],
+            "abstract": "\u2026 LED without a resonant cavity, our RCLED exhibits (85x) \u2026 (c) The peak DBR reflectivity as a function of the number of \u2026 and R out is the reflectivity of the out-coupling mirror. This ensures \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Optics \u2026",
+            "id": "KD70pzIBgHUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-28-16-23338",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-28-16-23338",
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8466768616534326824&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "FA Al-Saymari, AP Craig, Q Lu, ARJ Marshall\u2026\u00a0- Optics\u00a0\u2026, 2020 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-28-16-23338"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8466768616534326824&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8466768616534326824"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=8466768616534326824&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:KD70pzIBgHUJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Modeling and optimization of resonant cavity light-emitting diodes grown by solid source molecular beam epitaxy",
+            "authors": [
+                "M Dumitrescu",
+                "L Toikkanen",
+                "P Sipil\u00e4\u2026"
+            ],
+            "abstract": "\u2026 RCLED structure that we investigated consisted of a cos-type 1\u00b7\u03bb-thick cavity delimited by AlGaAs DBR \u2026 mirrors of an 880 nm RCLED together with the calculated spectral reflectivity of \u2026",
+            "publication_year": "2000",
+            "publication_journal": "Microelectronic \u2026",
+            "id": "do4PjkNVVLwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0167931799004967",
+            "pdf_url": "https://www.academia.edu/download/75169504/s0167-9317_2899_2900496-720211125-11134-1nhbsaw.pdf",
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13570565325808701046&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "M Dumitrescu, L Toikkanen, P Sipil\u00e4\u2026\u00a0- Microelectronic\u00a0\u2026, 2000 - Elsevier",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/75169504/s0167-9317_2899_2900496-720211125-11134-1nhbsaw.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13570565325808701046&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13570565325808701046"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=13570565325808701046&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:do4PjkNVVLwJ:scholar.google.com/&scioq=RCLED+resonant+cavity+length+DBR+reflectivity+output+coupling&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

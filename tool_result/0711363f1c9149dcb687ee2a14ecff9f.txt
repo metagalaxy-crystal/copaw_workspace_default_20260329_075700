@@ -1,0 +1,891 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:26.741940
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "RCLED quantum well cavity mode spontaneous emission enhancement Purcell",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Experimental observation of Purcell-enhanced spontaneous emission in a single-mode plasmonic nanocavity",
+            "authors": [
+                "X Li",
+                "J Li",
+                "J Moon",
+                "RL Wilmington",
+                "D Lin\u2026"
+            ],
+            "abstract": "\u2026 spontaneous emission enabled by the Purcell enhancement in an asymmetric coaxial plasmonic nanocavity, utilizing InGaAsP multiple quantum wells \u2026 of the cavity, we break the cavity\u2019s \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "FPO1iqeXG-IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.4c00847",
+            "pdf_url": "https://drive.google.com/file/d/1p9QtNyd7IcndzVV_3wl9ozxZYc-4IhQS/view",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16292782822785413908&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "X Li, J Li, J Moon, RL Wilmington, D Lin\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/1p9QtNyd7IcndzVV_3wl9ozxZYc-4IhQS/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16292782822785413908&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "16292782822785413908"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=16292782822785413908&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=Uqy_lUcAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Modeling highly efficient RCLED-type quantum-dot-based single photon emitters",
+            "authors": [
+                "MC Munnix",
+                "A Lochmann",
+                "D Bimberg\u2026"
+            ],
+            "abstract": "\u2026 Cavity-induced enhancement of spontaneous emission can \u2026 their spontaneous emission probability through the Purcell-\u2026 of the cavity such as the quality factor and the effective mode \u2026",
+            "publication_year": "2009",
+            "publication_journal": "\u2026 journal of quantum \u2026",
+            "id": "A3d9B7e2wk0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/5191277/",
+            "pdf_url": "https://www.researchgate.net/profile/Michael-Muennix/publication/224571147_Modeling_Highly_Efficient_RCLED-Type_Quantum-Dot-Based_Single_Photon_Emitters/links/560a591708ae1396914bb948/Modeling-Highly-Efficient-RCLED-Type-Quantum-Dot-Based-Single-Photon-Emitters.pdf",
+            "categories": [],
+            "cited_by_count": 19,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5603241783623251715&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "MC Munnix, A Lochmann, D Bimberg\u2026\u00a0- \u2026\u00a0journal of quantum\u00a0\u2026, 2009 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Michael-Muennix/publication/224571147_Modeling_Highly_Efficient_RCLED-Type_Quantum-Dot-Based_Single_Photon_Emitters/links/560a591708ae1396914bb948/Modeling-Highly-Efficient-RCLED-Type-Quantum-Dot-Based-Single-Photon-Emitters.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5603241783623251715&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "5603241783623251715"
+                },
+                "cited_by": {
+                    "total": "Cited by 19",
+                    "link": "https://scholar.google.com/scholar?cites=5603241783623251715&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:A3d9B7e2wk0J:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Purcell effect in the stimulated and spontaneous emission rates of nanoscale semiconductor lasers",
+            "authors": [
+                "B Romeira",
+                "A Fiore"
+            ],
+            "abstract": "\u2026 is the spontaneous emission rate into the cavity mode per \u2026 the literature on Purcell-enhanced spontaneous emission, we \u2026 bulk or quantum well active layers and in quantum dots where a \u2026",
+            "publication_year": "2018",
+            "publication_journal": "IEEE Journal of Quantum Electronics",
+            "id": "PdquVtI6WXAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/8281504/",
+            "pdf_url": "https://arxiv.org/pdf/1801.08879",
+            "categories": [],
+            "cited_by_count": 166,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8095566480247020093&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "B Romeira, A Fiore\u00a0- IEEE Journal of Quantum Electronics, 2018 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1801.08879"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8095566480247020093&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "8095566480247020093"
+                },
+                "cited_by": {
+                    "total": "Cited by 166",
+                    "link": "https://scholar.google.com/scholar?cites=8095566480247020093&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:PdquVtI6WXAJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spontaneous emission extraction and Purcell enhancement from thin-film 2-D photonic crystals",
+            "authors": [
+                "M Boroditsky",
+                "R Vrijen",
+                "TF Krauss\u2026"
+            ],
+            "abstract": "\u2026 Purcell enhancement ratio , of the quantum well spontaneous emission rate in a small cavity \u2026 paper we will show that enhancement can occur in a band mode with a large mode volume \u2026",
+            "publication_year": "1999",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "0o1ef8GLzgAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=JLT-17-11-2096",
+            "pdf_url": "https://optoelectronics.eecs.berkeley.edu/ey1999jlt1711.pdf",
+            "categories": [],
+            "cited_by_count": 411,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=58137508384247250&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "M Boroditsky, R Vrijen, TF Krauss\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 1999 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "berkeley.edu",
+                    "type": "PDF",
+                    "link": "https://optoelectronics.eecs.berkeley.edu/ey1999jlt1711.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 16 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=58137508384247250&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "58137508384247250"
+                },
+                "cited_by": {
+                    "total": "Cited by 411",
+                    "link": "https://scholar.google.com/scholar?cites=58137508384247250&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:0o1ef8GLzgAJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant-cavity light-emitting diodes: a review",
+            "authors": [
+                "RG Baets",
+                "DG Delbeke",
+                "R Bockstaele\u2026"
+            ],
+            "abstract": "\u2026 layer with several quantum wells for light \u2026 the cavity mirror(s) in practical applications, the Purcell-factor is close to one, resulting in a negligible spontaneous emission rate enhancement \u2026",
+            "publication_year": "2003",
+            "publication_journal": "Light-Emitting \u2026",
+            "id": "JpsGCejy8ugJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4996/0000/Resonant-cavity-light-emitting-diodes-a-review/10.1117/12.476588.short",
+            "pdf_url": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf",
+            "categories": [],
+            "cited_by_count": 60,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "RG Baets, DG Delbeke, R Bockstaele\u2026\u00a0- Light-Emitting\u00a0\u2026, 2003 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "ugent.be",
+                    "type": "PDF",
+                    "link": "https://www.photonics.intec.ugent.be/download/pub_1708.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16785745839561022246&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "16785745839561022246"
+                },
+                "cited_by": {
+                    "total": "Cited by 60",
+                    "link": "https://scholar.google.com/scholar?cites=16785745839561022246&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JpsGCejy8ugJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Cavity-enhanced emission in electrically driven quantum dot single-photon-emitters",
+            "authors": [
+                "A Lochmann",
+                "E Stock",
+                "MC M\u00fcnnix\u2026"
+            ],
+            "abstract": "\u2026 cavity-induced enhancement of spontaneous emission and \u2026 the height of the potential well changes. Different shapes of the \u2026 modification of spontaneous emission, ie the Purcell-factor P \u2026",
+            "publication_year": "2009",
+            "publication_journal": "\u2026 , and Applications III",
+            "id": "0THfI70TBXoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7366/736604/Cavity-enhanced-emission-in-electrically-driven-quantum-dot-single-photon/10.1117/12.822769.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:0THfI70TBXoJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1",
+            "displayed_link": "A Lochmann, E Stock, MC M\u00fcnnix\u2026\u00a0- \u2026\u00a0, and Applications III, 2009 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8792455550582338001&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "8792455550582338001"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:0THfI70TBXoJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=8792455550582338001&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fast Purcell-enhanced single photon source in 1,550-nm telecom band from a resonant quantum dot-cavity coupling",
+            "authors": [
+                "MD Birowosuto",
+                "H Sumikura",
+                "S Matsuo",
+                "H Taniyama\u2026"
+            ],
+            "abstract": "\u2026 by the cavity enhancement of the spontaneous emission rate. \u2026 result is the fastest photon emission from QDs in the telecom \u2026 the cavity and the polarization orientation of the cavity mode. \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Scientific reports",
+            "id": "OXXP3WiwPtAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/srep00321",
+            "pdf_url": "https://www.nature.com/articles/srep00321.pdf",
+            "categories": [],
+            "cited_by_count": 182,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15005624972889519417&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "MD Birowosuto, H Sumikura, S Matsuo, H Taniyama\u2026\u00a0- Scientific reports, 2012 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/srep00321.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 17 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15005624972889519417&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "15005624972889519417"
+                },
+                "cited_by": {
+                    "total": "Cited by 182",
+                    "link": "https://scholar.google.com/scholar?cites=15005624972889519417&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=MXVXu1kAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Interplay of Purcell effect, stimulated emission, and leaky modes in the photoluminescence spectra of microsphere cavities",
+            "authors": [
+                "CH Chien",
+                "SH Wu",
+                "THB Ngo",
+                "YC Chang"
+            ],
+            "abstract": "\u2026 the spontaneous emission spectrum calculated according to Mie theory (without the Purcell effect) \u2026 It is found that the stimulated emission peaks are doubly enhanced by their respective \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Physical Review Applied",
+            "id": "364LzC-X79sJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.11.051001",
+            "pdf_url": "https://arxiv.org/pdf/1901.06313",
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15848051845282639583&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "CH Chien, SH Wu, THB Ngo, YC Chang\u00a0- Physical Review Applied, 2019 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1901.06313"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15848051845282639583&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "15848051845282639583"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=15848051845282639583&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=xSo-7YAAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Temperature and modulation characteristics of resonant-cavity light-emitting diodes",
+            "authors": [
+                "EF Schubert",
+                "NEJ Hunt",
+                "RJ Malik\u2026"
+            ],
+            "abstract": "\u2026 the changes of the spontaneous emission from an optically active \u2026 on RCLED\u2019s reveal that the rise time is determined by the spontaneous emission lifetime of carriers in the quantum well\u2026",
+            "publication_year": "2002",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "TmnBABSgdhUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/507950/",
+            "pdf_url": "https://www.researchgate.net/profile/Miro-Micovic/publication/3239206_Temperature_and_modulation_characteristics_of_resonant-cavity_light-emitting_diodes/links/5528324d0cf2e089a3a51d35/Temperature-and-modulation-characteristics-of-resonant-cavity-light-emitting-diodes.pdf",
+            "categories": [],
+            "cited_by_count": 213,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1546599529820809550&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "EF Schubert, NEJ Hunt, RJ Malik\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Miro-Micovic/publication/3239206_Temperature_and_modulation_characteristics_of_resonant-cavity_light-emitting_diodes/links/5528324d0cf2e089a3a51d35/Temperature-and-modulation-characteristics-of-resonant-cavity-light-emitting-diodes.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1546599529820809550&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "1546599529820809550"
+                },
+                "cited_by": {
+                    "total": "Cited by 213",
+                    "link": "https://scholar.google.com/scholar?cites=1546599529820809550&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TmnBABSgdhUJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancement of Spontaneous Emission",
+            "authors": [
+                "EF Schubert",
+                "NEJ Hunt"
+            ],
+            "abstract": "\u2026 was proposed by Purcell [5] for emission frequencies in the radio \u2026 The properties of RCLEDs will be discussed later in this chapter. \u2026 For our 4-quantumwell semiconductor structures, the \u2026",
+            "publication_year": "2001",
+            "publication_journal": "Vertical-Cavity Surface-Emitting Lasers \u2026",
+            "id": "ez3wOR80TMsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=lysu4Ov0E1YC&oi=fnd&pg=PA68&dq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&ots=JQ5K3Q3b6B&sig=aiCnoLHYnN8A1hXrSXBYXbArivk",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:ez3wOR80TMsJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1",
+            "displayed_link": "EF Schubert, NEJ Hunt\u00a0- Vertical-Cavity Surface-Emitting Lasers\u00a0\u2026, 2001 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:ez3wOR80TMsJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced spectral power density and reduced linewidth at 1.3 \u03bcm in an InGaAsP quantum well resonant\u2010cavity light\u2010emitting diode",
+            "authors": [
+                "NEJ Hunt",
+                "EF Schubert",
+                "RA Logan",
+                "GJ Zydzik"
+            ],
+            "abstract": "\u2026 modes, a microcavity can affect the spontaneous emission rate into different optical modes \u2026 In conclusion, an InGaAsP r resonant-cavity lightemitting diode (RCLED) operating at a \u2026",
+            "publication_year": "1992",
+            "publication_journal": "Applied physics letters",
+            "id": "ZW8iOPHLkbkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/61/19/2287/60839",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/61/19/2287/18491967/2287_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 156,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13371693005529050981&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "NEJ Hunt, EF Schubert, RA Logan, GJ Zydzik\u00a0- Applied physics letters, 1992 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/61/19/2287/18491967/2287_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13371693005529050981&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "13371693005529050981"
+                },
+                "cited_by": {
+                    "total": "Cited by 156",
+                    "link": "https://scholar.google.com/scholar?cites=13371693005529050981&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ZW8iOPHLkbkJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro-cavity light emitting diodes",
+            "authors": [
+                "R Baets"
+            ],
+            "abstract": "\u2026 The problem of spontaneous emission in a cavity can, in the \u2026 due to the presence of a cavity is known as the Purcell-factor, \u2026 Various devices based on InGaAs quantum wells have been \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Semiconductor Quantum Optoelectronics",
+            "id": "wuhJnQSZoiYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003072829-7&type=chapterpdf",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2783955764766173378&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "R Baets\u00a0- Semiconductor Quantum Optoelectronics, 2020 - api.taylorfrancis.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2783955764766173378&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "2783955764766173378"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=2783955764766173378&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wuhJnQSZoiYJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and Characterization of Resonant Cavity Light-Emitting Diodes.",
+            "authors": [
+                "TM Fitzgerald"
+            ],
+            "abstract": "\u2026 calculates the Spontaneous Emission Enhancement Factor (E) \u2026 -sell) in that it consists of a quantum well active region in a Fabry-\u2026 Purcell predicted that the spontaneous emission from a \u2026",
+            "publication_year": "1994",
+            "publication_journal": "book",
+            "id": "tziWm5DEZwIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://apps.dtic.mil/sti/html/tr/ADA289307/",
+            "pdf_url": "https://apps.dtic.mil/sti/pdfs/ADA289307.pdf",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=173323236041701559&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "TM Fitzgerald - 1994 - apps.dtic.mil",
+            "resources": [
+                {
+                    "title": "dtic.mil",
+                    "type": "PDF",
+                    "link": "https://apps.dtic.mil/sti/pdfs/ADA289307.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=173323236041701559&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "173323236041701559"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=173323236041701559&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tziWm5DEZwIJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity light\u2010emitting diode",
+            "authors": [
+                "EF Schubert",
+                "YH Wang",
+                "AY Cho",
+                "LW Tu\u2026"
+            ],
+            "abstract": "\u2026 optical cavity mode is in resonance with the spontaneous emission of \u2026 clear advantages of the RCLED over conventional LEDs\u2019 \u2026 a quantum well by an optical cavity. As stated above, the \u2026",
+            "publication_year": "1992",
+            "publication_journal": "Applied physics \u2026",
+            "id": "Nwuwg62YK4IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/60/8/921/60190",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/60/8/921/18487447/921_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 494,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9379758519935306551&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "EF Schubert, YH Wang, AY Cho, LW Tu\u2026\u00a0- Applied physics\u00a0\u2026, 1992 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/60/8/921/18487447/921_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9379758519935306551&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "9379758519935306551"
+                },
+                "cited_by": {
+                    "total": "Cited by 494",
+                    "link": "https://scholar.google.com/scholar?cites=9379758519935306551&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Nwuwg62YK4IJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Microcavity enhancement vs Auger recombination in variable thickness type-II superlattices in resonant cavity mid-infrared light emitting diodes",
+            "authors": [
+                "KN Schrock",
+                "DA Montealegre",
+                "W Dai\u2026"
+            ],
+            "abstract": "\u2026 Both type-II superlattices and quantum wells \u2026 spontaneous emission lifetime of a dipole when placed at the antinodes of the electric field standing wave in a cavity, known as the Purcell \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Journal of Applied \u2026",
+            "id": "6UPJTAUXghAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/135/18/183101/3290593",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1189538563109766121&as_sdt=400005&sciodt=0,14&hl=en&num=15",
+            "displayed_link": "KN Schrock, DA Montealegre, W Dai\u2026\u00a0- Journal of Applied\u00a0\u2026, 2024 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/135/18/183101/3290593"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1189538563109766121&hl=en&num=15&as_sdt=0,14&as_vis=1",
+                    "cluster_id": "1189538563109766121"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=1189538563109766121&as_sdt=400005&sciodt=0,14&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6UPJTAUXghAJ:scholar.google.com/&scioq=RCLED+quantum+well+cavity+mode+spontaneous+emission+enhancement+Purcell&hl=en&num=15&as_sdt=0,14&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

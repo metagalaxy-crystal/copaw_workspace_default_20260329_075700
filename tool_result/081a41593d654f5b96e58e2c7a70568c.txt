@@ -1,0 +1,447 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T21:45:02.146262
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "optical imaging fraud misconduct case scientific",
+    "results": {
+        "total": 8,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "The application of photography in investigating fraud",
+            "authors": [
+                "PM Gilmour"
+            ],
+            "abstract": "\u2026 in photography and how imaging-science techniques can apply to a fraud investigation. \u2026 of optical aberrations in hyperspectral cameras is even more pronounced because optical \u2026",
+            "publication_year": "2019",
+            "publication_journal": "The Imaging Science Journal",
+            "id": "9C9-tSku5qQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.tandfonline.com/doi/abs/10.1080/13682199.2019.1600254",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11882235423537115124&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "PM Gilmour\u00a0- The Imaging Science Journal, 2019 - Taylor & Francis",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11882235423537115124&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11882235423537115124"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=11882235423537115124&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9C9-tSku5qQJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fraud and the Structure of Science: Is fraud a trivial excrescence on the process of science or do the recent cases have deeper roots?",
+            "authors": [
+                "WJ Broad"
+            ],
+            "abstract": "\u2026 sions of scientific fraud were seldom aired in public. Most scientists, conscious of their image and \u2026 An informal group of scientists could hold court and decide to ban an offender from the \u2026",
+            "publication_year": "1981",
+            "publication_journal": "Science",
+            "id": "GrlBkneybOAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.science.org/doi/abs/10.1126/science.7209527",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 166,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16171496588605241626&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "WJ Broad\u00a0- Science, 1981 - science.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16171496588605241626&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16171496588605241626"
+                },
+                "cited_by": {
+                    "total": "Cited by 166",
+                    "link": "https://scholar.google.com/scholar?cites=16171496588605241626&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:GrlBkneybOAJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Image processing and scientific misconduct",
+            "authors": [
+                "WR Oliver"
+            ],
+            "abstract": "\u2026 , and a computer scientist with training in image processing and computer vision. \u2026 quite a miflstone, Of course, real scientific fraud and misconduct does happen. However, most folk \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Microscopy Today",
+            "id": "CAr2pDeSiOAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5A6D5BA9ED6401EFFD051B8BACCC70EE/S1551929500067213a.pdf/image_processing_and_scientific_misconduct.pdf",
+            "pdf_url": "https://scholar.archive.org/work/jggl4vndybgrpm2wklacfk2rwe/access/wayback/https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5A6D5BA9ED6401EFFD051B8BACCC70EE/S1551929500067213a.pdf/div-class-title-image-processing-and-scientific-misconduct-div.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16179342429016951304&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "WR Oliver\u00a0- Microscopy Today, 1998 - cambridge.org",
+            "resources": [
+                {
+                    "title": "archive.org",
+                    "type": "PDF",
+                    "link": "https://scholar.archive.org/work/jggl4vndybgrpm2wklacfk2rwe/access/wayback/https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5A6D5BA9ED6401EFFD051B8BACCC70EE/S1551929500067213a.pdf/div-class-title-image-processing-and-scientific-misconduct-div.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16179342429016951304&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16179342429016951304"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=16179342429016951304&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:CAr2pDeSiOAJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Scientific misconduct (fraud) in medical writing",
+            "authors": [
+                "AF Mavrogenis",
+                "GN Panagopoulos\u2026"
+            ],
+            "abstract": "\u2026 fraud may also have a legal point of view: \u201cScientific fraud is a deliberate misrepresentation by someone who knows the truth.\u201d Fraud \u2026 Fraud in publishing is not the subject of this article. \u2026",
+            "publication_year": "2018",
+            "publication_journal": "\u2026",
+            "id": "9ZI0Kjbhfq8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.healio.com/doi/abs/10.3928/01477447-20180123-06",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12645792426455503605&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "AF Mavrogenis, GN Panagopoulos\u2026\u00a0- \u2026, 2018 - journals.healio.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12645792426455503605&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12645792426455503605"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=12645792426455503605&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9ZI0Kjbhfq8J:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ethics and fraud in science: a review of scientific misconduct and applications to craniofacial research.",
+            "authors": [
+                "T Eliades",
+                "AE Athanasiou\u2026"
+            ],
+            "abstract": "\u2026 The purpose of this article is to review and discuss the occurrence of fraud in biomedical research and analyze the definition, origin, and various forms of scientific misconduct. Fraud in \u2026",
+            "publication_year": "2005",
+            "publication_journal": "World Journal of \u2026",
+            "id": "UJ3045gAyU8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Athanasios-Athanasiou-2/publication/7599131_Ethics_and_fraud_in_science_a_review_of_scientific_misconduct_and_applications_to_craniofacial_research/links/5fbe085b299bf104cf74bd3b/Ethics-and-fraud-in-science-a-review-of-scientific-misconduct-and-applications-to-craniofacial-research.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Athanasios-Athanasiou-2/publication/7599131_Ethics_and_fraud_in_science_a_review_of_scientific_misconduct_and_applications_to_craniofacial_research/links/5fbe085b299bf104cf74bd3b/Ethics-and-fraud-in-science-a-review-of-scientific-misconduct-and-applications-to-craniofacial-research.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5749127055974636880&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "T Eliades, AE Athanasiou\u2026\u00a0- World Journal of\u00a0\u2026, 2005 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Athanasios-Athanasiou-2/publication/7599131_Ethics_and_fraud_in_science_a_review_of_scientific_misconduct_and_applications_to_craniofacial_research/links/5fbe085b299bf104cf74bd3b/Ethics-and-fraud-in-science-a-review-of-scientific-misconduct-and-applications-to-craniofacial-research.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5749127055974636880&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5749127055974636880"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=5749127055974636880&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UJ3045gAyU8J:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Perspective: Innocence and due diligence: managing unfounded allegations of scientific misconduct",
+            "authors": [
+                "JR Goldenring"
+            ],
+            "abstract": "\u2026 fraud in science is well documented, issues related to the establishment of innocence in cases \u2026 investigators are falsely accused of scientific fraud. Investigators must understand the \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Academic Medicine",
+            "id": "8O3kTduKUVYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://academic.oup.com/academicmedicine/article-abstract/85/3/527/8353317",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 13,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6219905234884685296&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "JR Goldenring\u00a0- Academic Medicine, 2010 - academic.oup.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6219905234884685296&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6219905234884685296"
+                },
+                "cited_by": {
+                    "total": "Cited by 13",
+                    "link": "https://scholar.google.com/scholar?cites=6219905234884685296&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8O3kTduKUVYJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Towards a systematic screening tool for quality assurance and semiautomatic fraud detection for images in the life sciences",
+            "authors": [
+                "L Koppers",
+                "H Wormer",
+                "K Ickstadt"
+            ],
+            "abstract": "\u2026 We chose this example because of the rising relevance of blogs reporting on suspicions of scientific misconduct. A screening instrument to verify such allegations would also be useful \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Science and engineering ethics",
+            "id": "7oFKShsRrkQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s11948-016-9841-7",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11948-016-9841-7.pdf",
+            "categories": [],
+            "cited_by_count": 43,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4948911849434939886&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "L Koppers, H Wormer, K Ickstadt\u00a0- Science and engineering ethics, 2017 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1007/s11948-016-9841-7.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4948911849434939886&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4948911849434939886"
+                },
+                "cited_by": {
+                    "total": "Cited by 43",
+                    "link": "https://scholar.google.com/scholar?cites=4948911849434939886&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7oFKShsRrkQJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Authority: Spurious Execution of Experiments, Analysis of Data, and Interpretation of Data, that Leads to Spurious Conclusions as Barriers to Invention, Discovery, and\u00a0\u2026",
+            "authors": [
+                "BR Masters"
+            ],
+            "abstract": "\u2026 , Plagiarism, and Fraud. I selected several examples of scientific misconduct from the field of physics. I show that egregious examples of image manipulation and fraud can occur any \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 Transfer and Innovation in Ophthalmic Imaging",
+            "id": "Vqule6tOcLUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-87711-7_4",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:Vqule6tOcLUJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1",
+            "displayed_link": "BR Masters\u00a0- \u2026\u00a0Transfer and Innovation in Ophthalmic Imaging, 2025 - Springer",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:Vqule6tOcLUJ:scholar.google.com/&scioq=optical+imaging+fraud+misconduct+case+scientific&hl=en&num=8&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

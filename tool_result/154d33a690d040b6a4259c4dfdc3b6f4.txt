@@ -1,0 +1,13 @@
+# tool_name: browser_use
+# created_at: 2026-03-22T18:44:53.076237
+# ---
+{
+  "ok": true,
+  "snapshot": "- document:\n  - img \"Captcha Page\"\n  - heading \"We apologize for the inconvenience...\" [ref=e1] [level=2]\n  - paragraph: To ensure we keep this website safe, please can you confirm you are a human by ticking the box below.\n  - paragraph: If you are unable to complete the above request please contact us using the below link, providing a screenshot of your experience.\n  - paragraph:\n    - link \"https://ioppublishing.org/contacts/\" [ref=e2]:\n      - /url: https://ioppublishing.org/contacts/\n  - strong: \"Incident ID: 71339d3b-cnvj-439c-8a07-30d6256a36ac\"\n  - iframe\n  - button \"Submit\" [ref=e3]",
+  "refs": [
+    "e1",
+    "e2",
+    "e3"
+  ],
+  "url": "https://validate.perfdrive.com/fb803c746e9148689b3984a31fccd902/?ssa=a1eea5f2-0bc7-41cd-8a7a-5598f8ff10ae&ssb=83191228880&ssc=https%3A%2F%2Fiopscience.iop.org%2F&ssi=71339d3b-cnvj-439c-8a07-30d6256a36ac&ssk=botmanager_support@radware.com&ssm=70800658585231156109583716992007&ssn=90a0e9d471aef004b201bf4d6ba8918efd94a6274a39-9f46-4053-9569b1&sso=3bf4048f-68de4da08e6b3aaf3fecb007d7170b24ba0570bc73f02650&ssp=44393142181774170578177416100727164&ssq=83957197627567952082376275286955612015932&ssr=MTUzLjMuNjAuNTY=&sst=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20HeadlessChrome/145.0.7632.6%20Safari/537.36&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImlvcC5vcmciLCJfX3V6bWYiOiI3ZjkwMDBhNjI3NGEzOS05ZjQ2LTQwNTMtOTQ4Zi02OGRlNGRhMDhlNmIxLTE3NzQxNzYyNzU2MjYwLTAwMmVlMDEwMWE1ZTliZTJlYmUxMCIsInV6bXgiOiI3ZjkwMDA5ODkyNzRlMS0yNzYwLTQ3NWItODJkYi0xZTQyZjBlNGQ5ODcxLTE3NzQxNzYyNzU2MjYwLTFkMmM1OGJmNGUwNzQyMjAxMCJ9"
+}

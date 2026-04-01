@@ -1,0 +1,875 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:42:02.647531
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "spatial light modulator quantum optics quantum well beam shaping phase modulation",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well (MQW) spatial light modulators (SLMs) for optical data processing and beam steering",
+            "authors": [
+                "JS Ahearn",
+                "MH Weiler",
+                "SB Adams\u2026"
+            ],
+            "abstract": "\u2026 modulation of a coherent optical source is of interest. Such applications include optical correlators where spatial light modulators \u2026 pitch of the modulation; with binary phase modulation \u2026",
+            "publication_year": "2001",
+            "publication_journal": "\u2026 Light Modulators \u2026",
+            "id": "a0TaWe7auH0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4457/0000/Multiple-quantum-well-MQW-spatial-light-modulators-SLMs-for-optical/10.1117/12.447759.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9059231367700300907&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JS Ahearn, MH Weiler, SB Adams\u2026\u00a0- \u2026\u00a0Light Modulators\u00a0\u2026, 2001 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9059231367700300907&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9059231367700300907"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=9059231367700300907&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:a0TaWe7auH0J:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well spatial light modulators for optical processing applications",
+            "authors": [
+                "TY Hsu",
+                "U Efron",
+                "WY Wu",
+                "JN Schulman\u2026"
+            ],
+            "abstract": "\u2026 for a F- valley electron (and hole) in a finite potential well V(z) with an applied electric field F \u2026 made to minimize the amplitude modulation while maximizing phase modulation in a MQW \u2026",
+            "publication_year": "1988",
+            "publication_journal": "Optical \u2026",
+            "id": "3SWs6SjMpekJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/optical-engineering/volume-27/issue-5/275372/Multiple-Quantum-Well-Spatial-Light-Modulators-For-Optical-Processing-Applications/10.1117/12.7976686.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16836087258085598685&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TY Hsu, U Efron, WY Wu, JN Schulman\u2026\u00a0- Optical\u00a0\u2026, 1988 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16836087258085598685&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16836087258085598685"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=16836087258085598685&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3SWs6SjMpekJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Characterization of a spatial light modulator as a polarization quantum channel",
+            "authors": [
+                "GB Lemos",
+                "JO De Almeida",
+                "SP Walborn",
+                "PHS Ribeiro\u2026"
+            ],
+            "abstract": "\u2026 Spatial light modulators (SLM) are ever more popular devices that have \u2026 phase modulation of a light beam in a vast variety of classical and quantum optics [1\u20134], atom optics [5], optical \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Physical Review A",
+            "id": "lrl1at2N_YQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.89.042119",
+            "pdf_url": "https://arxiv.org/pdf/1405.0529",
+            "categories": [],
+            "cited_by_count": 24,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9582971564227672470&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "GB Lemos, JO De Almeida, SP Walborn, PHS Ribeiro\u2026\u00a0- Physical Review A, 2014 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1405.0529"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9582971564227672470&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9582971564227672470"
+                },
+                "cited_by": {
+                    "total": "Cited by 24",
+                    "link": "https://scholar.google.com/scholar?cites=9582971564227672470&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=vpJk5SQAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-precision laser beam shaping using a binary-amplitude spatial light modulator",
+            "authors": [
+                "J Liang",
+                "RN Kohn Jr",
+                "MF Becker",
+                "DJ Heinzen"
+            ],
+            "abstract": "\u2026 beams can lessen the undesirable effects of spatial inhomogeneities by creating an optical lattice in which the potential wells \u2026 the DMD, the spatially modulated beam passed through an \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Applied optics",
+            "id": "RJDNv1ym3hEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-49-8-1323",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0",
+            "categories": [],
+            "cited_by_count": 102,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Liang, RN Kohn Jr, MF Becker, DJ Heinzen\u00a0- Applied optics, 2010 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1287649460759662660&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1287649460759662660"
+                },
+                "cited_by": {
+                    "total": "Cited by 102",
+                    "link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RJDNv1ym3hEJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping using spatial light modulators",
+            "authors": [
+                "AM Weiner"
+            ],
+            "abstract": "\u2026 phase function, where the period of the phase modulation is \u2026 a phase filter originally designed for spatial beam forming ap\u2026 between time domain and space domain Fourier optics. It is \u2026",
+            "publication_year": "2000",
+            "publication_journal": "Review of scientific instruments",
+            "id": "UBVAqZ1GlZgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/rsi/article-abstract/71/5/1929/436146",
+            "pdf_url": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 3165,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "AM Weiner\u00a0- Review of scientific instruments, 2000 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10994771708258293072&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10994771708258293072"
+                },
+                "cited_by": {
+                    "total": "Cited by 3165",
+                    "link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UBVAqZ1GlZgJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of high-speed phase-only spatial light modulators with two-dimensional tunable microcavity arrays",
+            "authors": [
+                "C Peng",
+                "R Hamerly",
+                "M Soltani",
+                "DR Englund"
+            ],
+            "abstract": "\u2026 beam steering as well as beam forming. The outlined design methodology could also benefit future design of spatial light modulators \u2026 would yield a phase modulation change of only $\\\u2026",
+            "publication_year": "2019",
+            "publication_journal": "Optics express",
+            "id": "-hXml0E82LQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-27-21-30669",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-27-21-30669",
+            "categories": [],
+            "cited_by_count": 51,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13031231774215509498&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Peng, R Hamerly, M Soltani, DR Englund\u00a0- Optics express, 2019 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-27-21-30669"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13031231774215509498&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13031231774215509498"
+                },
+                "cited_by": {
+                    "total": "Cited by 51",
+                    "link": "https://scholar.google.com/scholar?cites=13031231774215509498&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:-hXml0E82LQJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Structured light with spatial light modulators",
+            "authors": [
+                "C Rosales-Guzm\u00e1n",
+                "A Forbes"
+            ],
+            "abstract": "\u2026 shaping light with computer-generated holograms (digital holograms) using spatial light modulators (SLMs\u2026 amplitude modulation as tools to create structured light fields in the laboratory. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "EdoDtmh33dkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://spie.org/samples/SL74.pdf",
+            "pdf_url": "https://spie.org/samples/SL74.pdf",
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15698835167697426961&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Rosales-Guzm\u00e1n, A Forbes - 2024 - spie.org",
+            "resources": [
+                {
+                    "title": "spie.org",
+                    "type": "PDF",
+                    "link": "https://spie.org/samples/SL74.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15698835167697426961&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15698835167697426961"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=15698835167697426961&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:EdoDtmh33dkJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well spatial light modulators",
+            "authors": [
+                "TY Hsu",
+                "U Efron"
+            ],
+            "abstract": "\u2026 for a F-valley electron (and hole) in a finite potential well V(z) with an applied electric field F \u2026 level (Turin) sustained for obtaining a 2n phase modulation. It is observed that the figure of \u2026",
+            "publication_year": "1990",
+            "publication_journal": "Spatial Light Modulators and Applications III",
+            "id": "HvWOWXe9168J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/1150/0000/Multiple-Quantum-Well-Spatial-Light-Modulators/10.1117/12.962187.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12670804396931478814&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TY Hsu, U Efron\u00a0- Spatial Light Modulators and Applications III, 1990 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12670804396931478814&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12670804396931478814"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=12670804396931478814&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HvWOWXe9168J:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Creation and detection of optical modes with spatial light modulators",
+            "authors": [
+                "A Forbes",
+                "A Dudley",
+                "M McLaren"
+            ],
+            "abstract": "\u2026 tool in optical communication, and for quantum information processing with \u2026 and a phase modulation. It is possible to encode this into \u2026 Laser beam shaping and characterization are well-\u2026",
+            "publication_year": "2016",
+            "publication_journal": "Advances in optics and photonics",
+            "id": "FGWU0_PyOuAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=aop-8-2-200",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=aop-8-2-200&",
+            "categories": [],
+            "cited_by_count": 871,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16157493742185768212&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Forbes, A Dudley, M McLaren\u00a0- Advances in optics and photonics, 2016 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=aop-8-2-200&"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16157493742185768212&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16157493742185768212"
+                },
+                "cited_by": {
+                    "total": "Cited by 871",
+                    "link": "https://scholar.google.com/scholar?cites=16157493742185768212&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FGWU0_PyOuAJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic generation of complex fields with spatial light modulators: application to quantum key distribution",
+            "authors": [
+                "MT Gruneisen",
+                "WA Miller",
+                "RC Dymale",
+                "AM Sweiti"
+            ],
+            "abstract": "\u2026 of phase modulation holography described above, these can include optical aberrations \u2026 In this section, we evaluate the effects of phase modulation holography artifacts on the fidelity of \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Applied Optics",
+            "id": "dIONR1w5ZL8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-47-4-A32",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-47-4-A32&seq=0",
+            "categories": [],
+            "cited_by_count": 103,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13791211027415532404&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MT Gruneisen, WA Miller, RC Dymale, AM Sweiti\u00a0- Applied Optics, 2007 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-47-4-A32&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13791211027415532404&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13791211027415532404"
+                },
+                "cited_by": {
+                    "total": "Cited by 103",
+                    "link": "https://scholar.google.com/scholar?cites=13791211027415532404&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:dIONR1w5ZL8J:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multiple quantum well-based spatial light modulators",
+            "authors": [
+                "U Efron",
+                "TY Hsu",
+                "JN Schulman",
+                "WY Wu\u2026"
+            ],
+            "abstract": "\u2026 and their potential use in spatial light modulators is discussed. \u2026 The capability of fast optical beam modulation at low applied field is attractive for the application of spatial light moduIators\u2026",
+            "publication_year": "1987",
+            "publication_journal": "Quantum Well and \u2026",
+            "id": "l6E0AQ8CnWQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/0792/0000/Multiple-Quantum-Well-Based-Spatial-Light-Modulators/10.1117/12.940841.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 11,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7249953238604358039&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "U Efron, TY Hsu, JN Schulman, WY Wu\u2026\u00a0- Quantum Well and\u00a0\u2026, 1987 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7249953238604358039&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7249953238604358039"
+                },
+                "cited_by": {
+                    "total": "Cited by 11",
+                    "link": "https://scholar.google.com/scholar?cites=7249953238604358039&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:l6E0AQ8CnWQJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum well modulators for optical beam steering applications",
+            "authors": [
+                "B Pezeshki",
+                "RB Apte",
+                "SM Lord\u2026"
+            ],
+            "abstract": "\u2026 control of optical beams. Spatial light modulators, devices in which optical properties of the \u2026 Two-tone testing has demonstrated that, for an optical modulation depth of 30% per channel,\u2026",
+            "publication_year": "1991",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "lFkhVfLCsa0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/84494/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12515999185505442196&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "B Pezeshki, RB Apte, SM Lord\u2026\u00a0- IEEE Photonics\u00a0\u2026, 1991 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12515999185505442196&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12515999185505442196"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=12515999185505442196&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lFkhVfLCsa0J:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Two-dimensional spatial light modulators: a tutorial",
+            "authors": [
+                "JA Neff",
+                "RA Athale",
+                "SH Lee"
+            ],
+            "abstract": "\u2026 of tasks such as radar beam forming (including sidelobe \u2026 mechanical modulation mechanism with phase modulation \u2026 with polarization modulation is the basis of a well-developed \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Proceedings of the IEEE",
+            "id": "Cf5WreZjki0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/53402/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 324,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3283796920708300297&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JA Neff, RA Athale, SH Lee\u00a0- Proceedings of the IEEE, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3283796920708300297&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3283796920708300297"
+                },
+                "cited_by": {
+                    "total": "Cited by 324",
+                    "link": "https://scholar.google.com/scholar?cites=3283796920708300297&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Cf5WreZjki0J:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Comparison of beam generation techniques using a phase only spatial light modulator",
+            "authors": [
+                "TW Clark",
+                "RF Offer",
+                "S Franke-Arnold",
+                "AS Arnold\u2026"
+            ],
+            "abstract": "\u2026 beam generation, allowing flexible beam shaping in a wide range of applications including optical tweezers [3], quantum information [\u2026 Whereas other beam shaping techniques explicitly \u2026",
+            "publication_year": "2016",
+            "publication_journal": "Optics express",
+            "id": "W2Wf6ECpBDYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-24-6-6249",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-24-6-6249&seq=0",
+            "categories": [],
+            "cited_by_count": 200,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3892422074200712539&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TW Clark, RF Offer, S Franke-Arnold, AS Arnold\u2026\u00a0- Optics express, 2016 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-24-6-6249&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 15 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3892422074200712539&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3892422074200712539"
+                },
+                "cited_by": {
+                    "total": "Cited by 200",
+                    "link": "https://scholar.google.com/scholar?cites=3892422074200712539&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=wxTxskwAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "What spatial light modulators can do for optical microscopy",
+            "authors": [
+                "C Maurer",
+                "A Jesacher",
+                "S Bernet\u2026"
+            ],
+            "abstract": "\u2026 that can modulate the phase and/or amplitude of an optical \u2026 and shape the sample illumination, or they can act as spatial \u2026 illumination beam shaping and a second SLM used as a spatial \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "49MZY00mYqAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.200900047",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 689,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Maurer, A Jesacher, S Bernet\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2011 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11556841707603088355&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11556841707603088355"
+                },
+                "cited_by": {
+                    "total": "Cited by 689",
+                    "link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:49MZY00mYqAJ:scholar.google.com/&scioq=spatial+light+modulator+quantum+optics+quantum+well+beam+shaping+phase+modulation&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

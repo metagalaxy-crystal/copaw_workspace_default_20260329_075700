@@ -1,0 +1,1215 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:03.146480
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED resonant cavity light emitting diode fiber coupling",
+    "results": {
+        "total": 20,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "High efficiency deep ultraviolet micro-LED and optical fiber coupling for low power charge management applications",
+            "authors": [
+                "Y Ruan",
+                "H Li",
+                "J Jia",
+                "Y Gu",
+                "Z Zhang",
+                "D Shen\u2026"
+            ],
+            "abstract": "\u2026 of ratio of micro-LED size to fiber size on the coupling efficiency. The UV multimode optical fiber was \u2026 We employed a custom direct coupling module to direct the light emitted by a DUV \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics & Laser \u2026",
+            "id": "sCM12sd6DwEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399224013604",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=76414717466583984&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Ruan, H Li, J Jia, Y Gu, Z Zhang, D Shen\u2026\u00a0- Optics & Laser\u00a0\u2026, 2025 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=76414717466583984&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "76414717466583984"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=76414717466583984&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sCM12sd6DwEJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High coupling efficiency of microcavity organic light-emitting diode with optical fiber for as light source for optical interconnects",
+            "authors": [
+                "T Fukuda",
+                "B Wei",
+                "M Ohashi",
+                "M Ichikawa\u2026"
+            ],
+            "abstract": "\u2026 (MOLEDs) to examine applicability of these diodes as a light source for optical interconnects. \u2026 emission, we estimated the coupling efficiency between a MOLED and an optical fiber. The \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Japanese Journal of \u2026",
+            "id": "7fKd-IClPbQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1143/JJAP.46.642/meta",
+            "pdf_url": "https://sucra.repo.nii.ac.jp/record/13418/files/A1002872.pdf",
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12987718873751876333&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "T Fukuda, B Wei, M Ohashi, M Ichikawa\u2026\u00a0- Japanese Journal of\u00a0\u2026, 2007 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "nii.ac.jp",
+                    "type": "PDF",
+                    "link": "https://sucra.repo.nii.ac.jp/record/13418/files/A1002872.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12987718873751876333&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12987718873751876333"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=12987718873751876333&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7fKd-IClPbQJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based resonant cavity micro-LEDs for AR application",
+            "authors": [
+                "J Huang",
+                "M Tang",
+                "B Zhou",
+                "Z Liu",
+                "X Yi",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 Although micro-LED is regarded as the most promising light \u2026 broader emission spectrum result in low optical coupling \u2026 LED to screen the blue light emitting from the blue LED chip. \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "TRLW700qaAEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/121/20/201104/2834500",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 51,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=101377505840468557&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "J Huang, M Tang, B Zhou, Z Liu, X Yi, J Wang\u2026\u00a0- Applied Physics\u00a0\u2026, 2022 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/121/20/201104/2834500"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=101377505840468557&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "101377505840468557"
+                },
+                "cited_by": {
+                    "total": "Cited by 51",
+                    "link": "https://scholar.google.com/scholar?cites=101377505840468557&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TRLW700qaAEJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fiber-coupled quantum light sources based on solid-state quantum emitters",
+            "authors": [
+                "L Bremer",
+                "S Rodt",
+                "S Reitzenstein"
+            ],
+            "abstract": "\u2026 define the fiber coupling efficiency as the ratio of photons guided into the fiber to those emitted into \u2026 Here, light emitted from a source is sent through a 50:50 beam splitter, and photons \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Materials for Quantum \u2026",
+            "id": "eep6yeyyA7gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2633-4356/aca3f3/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/2633-4356/aca3f3/pdf",
+            "categories": [],
+            "cited_by_count": 22,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13259638457971174009&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "L Bremer, S Rodt, S Reitzenstein\u00a0- Materials for Quantum\u00a0\u2026, 2022 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.orgFull View",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/2633-4356/aca3f3/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13259638457971174009&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13259638457971174009"
+                },
+                "cited_by": {
+                    "total": "Cited by 22",
+                    "link": "https://scholar.google.com/scholar?cites=13259638457971174009&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:eep6yeyyA7gJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity light emitting diode for a polymer optical fibre system",
+            "authors": [
+                "M Pessa",
+                "M Guina",
+                "M Dumitrescu\u2026"
+            ],
+            "abstract": "\u2026 of resonant cavity light emitting diodes (RC-LEDs), intended for short-haul polymer optical fibre \u2026 length begins to slow down after 20 m of fibre (figure 12), indicating the mode coupling at \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Semiconductor \u2026",
+            "id": "sbydMAk2hdIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/0268-1242/17/6/201/meta",
+            "pdf_url": "https://www.researchgate.net/profile/Mika-Saarinen/publication/230979896_Resonant_cavity_light_emitting_diode_for_a_polymer_optical_fibre_system/links/56e90c7a08ae166360e542de/Resonant-cavity-light-emitting-diode-for-a-polymer-optical-fibre-system.pdf",
+            "categories": [],
+            "cited_by_count": 34,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15169590332965633201&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "M Pessa, M Guina, M Dumitrescu\u2026\u00a0- Semiconductor\u00a0\u2026, 2002 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Mika-Saarinen/publication/230979896_Resonant_cavity_light_emitting_diode_for_a_polymer_optical_fibre_system/links/56e90c7a08ae166360e542de/Resonant-cavity-light-emitting-diode-for-a-polymer-optical-fibre-system.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15169590332965633201&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15169590332965633201"
+                },
+                "cited_by": {
+                    "total": "Cited by 34",
+                    "link": "https://scholar.google.com/scholar?cites=15169590332965633201&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sbydMAk2hdIJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Theoretical analysis of fiber coupling and image transmission for flexible micro-LED near-eye displays",
+            "authors": [
+                "H Chen",
+                "Y Xue",
+                "J Xie",
+                "J Wu",
+                "Y Ye",
+                "S Xu",
+                "T Guo\u2026"
+            ],
+            "abstract": "\u2026 Crosstalk arises when light emitted from adjacent micro-LED pixels strikes the fiber end face at an incident angle less than or equal to the fiber\u2019s maximum coupling angle. Specifically, \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "nP4TaAQDoW0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-5-7555",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1",
+            "displayed_link": "H Chen, Y Xue, J Xie, J Wu, Y Ye, S Xu, T Guo\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7899598538845453980"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Waveguide coupled full-color quantum dot light-emitting diodes modulated by microcavities",
+            "authors": [
+                "Y Zhang",
+                "W Wang",
+                "F Zheng",
+                "J Zhu",
+                "G Mei",
+                "Y Ye",
+                "J Tan\u2026"
+            ],
+            "abstract": "\u2026 Current research has primarily focused on external light coupling [10,11,12], with limited attention given to the role of microcavity effects in optimizing emission properties after coupling \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "YNaytGOzdT0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/5/427",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Zhang, W Wang, F Zheng, J Zhu, G Mei, Y Ye, J Tan\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/5/427"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4428643049403504224&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4428643049403504224"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YNaytGOzdT0J:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based orange-red resonant cavity light-emitting diodes",
+            "authors": [
+                "W Ou",
+                "Y Mei",
+                "D Iida",
+                "H Xu",
+                "M Xie\u2026"
+            ],
+            "abstract": "\u2026 power matrix micro-LED for visible light communication,\u201d \u2026 microlight emitting diode displays,\u201d ACS Appl. Mater. Inter., vol. \u2026 resonant-cavity light-emitting diodes for plastic optical fiber \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "8xD7hnWarCoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/9740450/",
+            "pdf_url": "https://repository.kaust.edu.sa/bitstreams/b0b0be21-330a-4bc9-9aa9-82f556e2a637/download",
+            "categories": [],
+            "cited_by_count": 11,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3075002475153658099&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "W Ou, Y Mei, D Iida, H Xu, M Xie\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2022 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "kaust.edu.sa",
+                    "type": "PDF",
+                    "link": "https://repository.kaust.edu.sa/bitstreams/b0b0be21-330a-4bc9-9aa9-82f556e2a637/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3075002475153658099&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3075002475153658099"
+                },
+                "cited_by": {
+                    "total": "Cited by 11",
+                    "link": "https://scholar.google.com/scholar?cites=3075002475153658099&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8xD7hnWarCoJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle in resonant cavity micro-light-emitting diode using multilayer DBR and microlens structures",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "CW Sher",
+                "GR Lin\u2026"
+            ],
+            "abstract": "\u2026 directed light ensures better coupling into optical fibers or waveguides, leading to reduced transmission losses and increased data rates [4]. In display applications, such as Micro-LED \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Discover Nano",
+            "id": "mCsjagF2KfkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-025-04219-5",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, CW Sher, GR Lin\u2026\u00a0- Discover Nano, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17954011137936927640&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17954011137936927640"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mCsjagF2KfkJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-on-Si micro resonant-cavity light-emitting diodes with dielectric and metal mirrors",
+            "authors": [
+                "T Wang",
+                "X Zhang",
+                "Y Liu",
+                "W Chong",
+                "Z Huang",
+                "Z Lu\u2026"
+            ],
+            "abstract": "\u2026 light emitted by RCLED has stable peak wavelength, narrow spectral width, superior directionality, and high output-coupling \u2026 blue light silicon-based Micro LED with resonator structures. \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Optical Materials",
+            "id": "GTtDsldQp5MJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0925346723006687",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10639560982269213465&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "T Wang, X Zhang, Y Liu, W Chong, Z Huang, Z Lu\u2026\u00a0- Optical Materials, 2023 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10639560982269213465&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10639560982269213465"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=10639560982269213465&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:GTtDsldQp5MJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based green resonant cavity light emitting diodes with different notch-filter-film structure DBRs",
+            "authors": [
+                "S Yang",
+                "M Ma",
+                "L Ying",
+                "Y Bu",
+                "Y Mei\u2026"
+            ],
+            "abstract": "\u2026 peak, narrow linewidth, and small divergence angle, markedly meet the requirements of fiber coupling. These RCLEDs can effectively reduce noise, enhance modulation bandwidth, \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "lH2gYwK_z1IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11429139/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1",
+            "displayed_link": "S Yang, M Ma, L Ying, Y Bu, Y Mei\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2026 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing deflection efficiency of resonant cavity light-emitting diodes integrating with metagrating via the internal absorption effect",
+            "authors": [
+                "Y Wu",
+                "D Zhai",
+                "Z Liu",
+                "W Li",
+                "C Chu",
+                "K Tian",
+                "H Liu\u2026"
+            ],
+            "abstract": "\u2026 Micro-display screens made from micro-LED arrays are \u2026 However, micro-LED display technology encounters challenges \u2026 efficient coupling [23] between the dipole emitter and the cavity \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics \u2026",
+            "id": "4CzQccheZOIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-13-28022",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Wu, D Zhai, Z Liu, W Li, C Chu, K Tian, H Liu\u2026\u00a0- Optics\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16313267965238717664&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16313267965238717664"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4CzQccheZOIJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-speed visible light communications using individual pixels in a micro light-emitting diode array",
+            "authors": [
+                "JJD McKendry",
+                "RP Green",
+                "AE Kelly\u2026"
+            ],
+            "abstract": "\u2026 potentially allows convenient coupling into POF arrays, so that a single micro-LED array device \u2026 Lunney, \u201cGaN resonant cavity light-emitting diodes for plastic optical fiber applications,\u201d \u2026",
+            "publication_year": "2010",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "ss2PNXcibgsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/5504118/",
+            "pdf_url": "https://www.academia.edu/download/51792330/lpt.2010.205636020170214-31265-t7sk1z.pdf",
+            "categories": [],
+            "cited_by_count": 296,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=823633677250448818&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "JJD McKendry, RP Green, AE Kelly\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2010 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/51792330/lpt.2010.205636020170214-31265-t7sk1z.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=823633677250448818&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "823633677250448818"
+                },
+                "cited_by": {
+                    "total": "Cited by 296",
+                    "link": "https://scholar.google.com/scholar?cites=823633677250448818&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ss2PNXcibgsJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Improving the modulation bandwidth of GaN\u2010based light\u2010emitting diodes for high\u2010speed visible light communication: countermeasures and challenges",
+            "authors": [
+                "R Wan",
+                "L Wang",
+                "J Huang",
+                "X Yi\u2026"
+            ],
+            "abstract": "\u2026 Martin Dawson also reported a 400 nm emitted violet micro-LED with an \u2026 fiber-based VLC, where the enhanced directionality and spectral purity, respectively, enhance coupling to fibers \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Advanced Photonics \u2026",
+            "id": "EX-IHD5QTEMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adpr.202100093",
+            "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.202100093",
+            "categories": [],
+            "cited_by_count": 46,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4849339126468083473&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "R Wan, L Wang, J Huang, X Yi\u2026\u00a0- Advanced Photonics\u00a0\u2026, 2021 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.comFull View",
+                    "type": "PDF",
+                    "link": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.202100093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4849339126468083473&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4849339126468083473"
+                },
+                "cited_by": {
+                    "total": "Cited by 46",
+                    "link": "https://scholar.google.com/scholar?cites=4849339126468083473&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:EX-IHD5QTEMJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity light\u2013emitting diodes based on dielectric passive cavity structures",
+            "authors": [
+                "N Ledentsov Jr",
+                "VA Shchukin",
+                "JR Kropp\u2026"
+            ],
+            "abstract": "\u2026 micro\u2013LED arrays for high\u2013speed visible light communication and other applications such as single photon high speed emitters with a high coupling efficiency to single mode fibers. \u2026",
+            "publication_year": "2017",
+            "publication_journal": "\u2026 -Emitting Diodes \u2026",
+            "id": "dI4_zXyKbMYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/10124/101240O/Resonant-cavity-lightemitting-diodes-based-on-dielectric-passive-cavity-structures/10.1117/12.2253089.short",
+            "pdf_url": "https://www.researchgate.net/profile/N-Ledentsov/publication/313808734_Resonant_cavity_light-emitting_diodes_based_on_dielectric_passive_cavity_structures/links/5c35c89da6fdccd6b59de149/Resonant-cavity-light-emitting-diodes-based-on-dielectric-passive-cavity-structures.pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14297955185618554484&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "N Ledentsov Jr, VA Shchukin, JR Kropp\u2026\u00a0- \u2026\u00a0-Emitting Diodes\u00a0\u2026, 2017 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/N-Ledentsov/publication/313808734_Resonant_cavity_light-emitting_diodes_based_on_dielectric_passive_cavity_structures/links/5c35c89da6fdccd6b59de149/Resonant-cavity-light-emitting-diodes-based-on-dielectric-passive-cavity-structures.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14297955185618554484&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14297955185618554484"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=14297955185618554484&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:dI4_zXyKbMYJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro\u2010light emitting diode: from chips to applications",
+            "authors": [
+                "PJ Parbrook",
+                "B Corbett",
+                "J Han\u2026"
+            ],
+            "abstract": "\u2026 of an InGaN micro-LED array showing micro-LED pixels and \u2026 ), or to give improved POF coupling is needed. Micro-LEDs \u2026 of light in tissue means power densities from the fiber of 10\u2013\u2026",
+            "publication_year": "2021",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "1NokIicK2WAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202000133",
+            "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202000133",
+            "categories": [],
+            "cited_by_count": 281,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6978620260780137172&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "PJ Parbrook, B Corbett, J Han\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2021 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.com",
+                    "type": "PDF",
+                    "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202000133"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6978620260780137172&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6978620260780137172"
+                },
+                "cited_by": {
+                    "total": "Cited by 281",
+                    "link": "https://scholar.google.com/scholar?cites=6978620260780137172&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1NokIicK2WAJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Applications of lasers: A promising route toward low-cost fabrication of high-efficiency full-color micro-LED displays",
+            "authors": [
+                "S Lai",
+                "S Liu",
+                "Z Li",
+                "Z Zhang",
+                "Z Chen",
+                "R Zhang\u2026"
+            ],
+            "abstract": "\u2026 light LED, which used dipole coupling to enhance the nonradiative-energy transfer mechanism to achieve white light emission\u2026 In addition, because the size of the lightemitting surface of \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Opto-Electronic \u2026",
+            "id": "TRqkce1idnUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.oejournal.org/oes/en/article/doi/10.29026/oes.2023.230028?viewType=HTML",
+            "pdf_url": "https://www.oejournal.org/oes/en/article/pdf/preview/10.29026/oes.2023.230028.pdf",
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8464061321642777165&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "S Lai, S Liu, Z Li, Z Zhang, Z Chen, R Zhang\u2026\u00a0- Opto-Electronic\u00a0\u2026, 2025 - oejournal.org",
+            "resources": [
+                {
+                    "title": "oejournal.org",
+                    "type": "PDF",
+                    "link": "https://www.oejournal.org/oes/en/article/pdf/preview/10.29026/oes.2023.230028.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8464061321642777165&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8464061321642777165"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=8464061321642777165&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TRqkce1idnUJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Nanoporous Nitrogen-Ion-Implanted InGaN Resonant-Cavity Light-Emitting Diodes for Vertical-Cavity Surface-Emitting Lasers",
+            "authors": [
+                "GY Shiu",
+                "CJ Wang",
+                "Y Ke",
+                "KT Chen\u2026"
+            ],
+            "abstract": "\u2026 in the RC-LED structure due to the strong resonant-cavity effect. The SiO 2 thin layer and N + \u2026 light source that has potential for light fidelity (LiFi) communication, plastic fiber coupling, \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS Applied Nano \u2026",
+            "id": "t2CMTmzIK0gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsanm.4c00678",
+            "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsanm.4c00678",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5200470562229215415&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "GY Shiu, CJ Wang, Y Ke, KT Chen\u2026\u00a0- ACS Applied Nano\u00a0\u2026, 2024 - ACS Publications",
+            "resources": [
+                {
+                    "title": "acs.org",
+                    "type": "PDF",
+                    "link": "https://pubs.acs.org/doi/pdf/10.1021/acsanm.4c00678"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5200470562229215415&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5200470562229215415"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=5200470562229215415&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:t2CMTmzIK0gJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN: Eu, O-based resonant-cavity light emitting diodes with conductive AlInN/GaN distributed Bragg reflectors",
+            "authors": [
+                "T Inaba",
+                "J Tatebayashi",
+                "K Shiomi\u2026"
+            ],
+            "abstract": "\u2026 for ultrasmall and high-resolution micro-LED (\u03bc-LED) displays, \u2026 the light output from the devices using a multimode fiber bundles \u2026 This is a result of the stronger coupling between Eu \u2026",
+            "publication_year": "2020",
+            "publication_journal": "ACS Applied \u2026",
+            "id": "oOI_XhXAnTQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsaelm.9b00806",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3791397659323916960&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "T Inaba, J Tatebayashi, K Shiomi\u2026\u00a0- ACS Applied\u00a0\u2026, 2020 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3791397659323916960&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3791397659323916960"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=3791397659323916960&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:oOI_XhXAnTQJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced Emission and Polarization Control of Green GaN-Based Resonant Cavity LEDs with Porous Distributed Bragg Reflectors",
+            "authors": [
+                "YS Cheng",
+                "SH Rather",
+                "KC Yu",
+                "CH Wang",
+                "CY Chen\u2026"
+            ],
+            "abstract": "\u2026 Green InGaN-based resonant-cavity light-emitting diodes (RC-LEDs) with integrated \u2026 for high light coupling in fiber interconnection and high-color-purity micro-LED display applications. \u2026",
+            "publication_year": "2026",
+            "publication_journal": "ACS \u2026",
+            "id": "oQbcFeNuqIUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsomega.5c12314",
+            "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsomega.5c12314",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:oQbcFeNuqIUJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1",
+            "displayed_link": "YS Cheng, SH Rather, KC Yu, CH Wang, CY Chen\u2026\u00a0- ACS\u00a0\u2026, 2026 - ACS Publications",
+            "resources": [
+                {
+                    "title": "acs.orgFull View",
+                    "type": "PDF",
+                    "link": "https://pubs.acs.org/doi/pdf/10.1021/acsomega.5c12314"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:oQbcFeNuqIUJ:scholar.google.com/&scioq=microLED+resonant+cavity+light+emitting+diode+fiber+coupling&hl=en&num=20&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

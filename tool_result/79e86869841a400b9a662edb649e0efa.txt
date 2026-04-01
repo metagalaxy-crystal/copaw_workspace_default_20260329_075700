@@ -1,0 +1,606 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T00:05:32.704088
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"cavity mode\" \"gain peak\" alignment resonant cavity LED wavelength matching",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Alignment of resonant optical cavities",
+            "authors": [
+                "DZ Anderson"
+            ],
+            "abstract": "\u2026 to align and mode-match a resonant optical cavity in real time. \u2026 Examples are cavity stabilized lasers, gravitational wave \u2026 consider the alignment of a two-mirrored optical cavity having \u2026",
+            "publication_year": "1984",
+            "publication_journal": "Applied Optics",
+            "id": "Qv8OLjSVW_kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?%5C&id=27768",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-23-17-2944",
+            "categories": [],
+            "cited_by_count": 352,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17968119189668298562&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "DZ Anderson\u00a0- Applied Optics, 1984 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-23-17-2944"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17968119189668298562&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17968119189668298562"
+                },
+                "cited_by": {
+                    "total": "Cited by 352",
+                    "link": "https://scholar.google.com/scholar?cites=17968119189668298562&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Qv8OLjSVW_kJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A method to tune the cavity-mode wavelength of resonant cavity-enhanced photodetectors for bidirectional optical interconnects",
+            "authors": [
+                "IS Chung",
+                "YT Lee"
+            ],
+            "abstract": "\u2026 tuned cavity-mode wavelengths remain effectively aligned \u2026 Thus, assuming a gain\u2013offset VCSEL epiwafer, if we can tune \u2026 This value is the maximum withinatemperaturerangeof 10 C \u2026",
+            "publication_year": "2006",
+            "publication_journal": "IEEE Photonics Technology Letters",
+            "id": "ePV6hMrxQQcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/1546032/",
+            "pdf_url": "https://www.researchgate.net/profile/Il-Sug-Chung-2/publication/3293801_A_method_to_tune_the_cavity-mode_wavelength_of_resonant_cavity-enhanced_photodetectors_for_bidirectional_optical_interconnects/links/00463533059322eef7000000/A-method-to-tune-the-cavity-mode-wavelength-of-resonant-cavity-enhanced-photodetectors-for-bidirectional-optical-interconnects.pdf",
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=522964883860026744&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "IS Chung, YT Lee\u00a0- IEEE Photonics Technology Letters, 2006 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Il-Sug-Chung-2/publication/3293801_A_method_to_tune_the_cavity-mode_wavelength_of_resonant_cavity-enhanced_photodetectors_for_bidirectional_optical_interconnects/links/00463533059322eef7000000/A-method-to-tune-the-cavity-mode-wavelength-of-resonant-cavity-enhanced-photodetectors-for-bidirectional-optical-interconnects.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=522964883860026744&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "522964883860026744"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=522964883860026744&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ePV6hMrxQQcJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity enhanced photonic devices",
+            "authors": [
+                "MS \u00dcnl\u00fc",
+                "S Strite"
+            ],
+            "abstract": "\u2026 Off-resonance wavelengths are rejected by the cavity making \u2026 large that it presents significant alignment difficulties (Fig. 14)\u2026 matched InGaAs is very close to the desired 1.55 pm~wave\u2026",
+            "publication_year": "1995",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "VyJksTq0hisJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article-abstract/78/2/607/491124",
+            "pdf_url": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 976,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "MS \u00dcnl\u00fc, S Strite\u00a0- Journal of Applied Physics, 1995 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3136392354687361623&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3136392354687361623"
+                },
+                "cited_by": {
+                    "total": "Cited by 976",
+                    "link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:VyJksTq0hisJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-speed resonant cavity light-emitting diodes at 650 nm",
+            "authors": [
+                "MM Dumitrescu",
+                "MJ Saarinen\u2026"
+            ],
+            "abstract": "\u2026 nm are close to lattice-matching the substrate. While lattice \u2026 nm/ C) from the peak emission wavelength shift rate we got an \u2026 to alignment. Figs. 26 and 27 show, respectively, the bare RC-\u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE Journal of \u2026",
+            "id": "MKi73dDVjdYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/999174/",
+            "pdf_url": "https://www.academia.edu/download/75169513/2944.99917420211125-1062-femrvf.pdf",
+            "categories": [],
+            "cited_by_count": 66,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15460248188882757680&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "MM Dumitrescu, MJ Saarinen\u2026\u00a0- IEEE Journal of\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/75169513/2944.99917420211125-1062-femrvf.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15460248188882757680&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15460248188882757680"
+                },
+                "cited_by": {
+                    "total": "Cited by 66",
+                    "link": "https://scholar.google.com/scholar?cites=15460248188882757680&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:MKi73dDVjdYJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Cavity mode gain alignment in GaAsSb-based near-infrared vertical cavity lasers studied by spectroscopy and device measurements",
+            "authors": [
+                "G Blume",
+                "K Hild",
+                "IP Marko",
+                "TJC Hosea",
+                "SQ Yu\u2026"
+            ],
+            "abstract": "\u2026 GST energies should be more closely matched and both designed to a \u2026 alignment of the wavelengths of the cavity mode (CM) dip of the VCSEL reflectivity spectrum and the gain peak \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Journal of Applied \u2026",
+            "id": "cNIU3XlbSwgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/112/3/033108/914055",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 13,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=597671954515022448&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "G Blume, K Hild, IP Marko, TJC Hosea, SQ Yu\u2026\u00a0- Journal of Applied\u00a0\u2026, 2012 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/112/3/033108/914055"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=597671954515022448&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "597671954515022448"
+                },
+                "cited_by": {
+                    "total": "Cited by 13",
+                    "link": "https://scholar.google.com/scholar?cites=597671954515022448&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:cNIU3XlbSwgJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity light\u2010emitting diode",
+            "authors": [
+                "EF Schubert",
+                "YH Wang",
+                "AY Cho",
+                "LW Tu\u2026"
+            ],
+            "abstract": "\u2026 peaks at /z = 862 nm and has a full width at half-maximum of \u2026 Electroluminescence spectrum of a resonant cavity light-\u2026 ) were measured in conventional GaInPAs LEDs emitting at 1.3 prn.\u2026",
+            "publication_year": "1992",
+            "publication_journal": "Applied physics \u2026",
+            "id": "Nwuwg62YK4IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/60/8/921/60190",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/60/8/921/18487447/921_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 494,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9379758519935306551&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "EF Schubert, YH Wang, AY Cho, LW Tu\u2026\u00a0- Applied physics\u00a0\u2026, 1992 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/60/8/921/18487447/921_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9379758519935306551&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9379758519935306551"
+                },
+                "cited_by": {
+                    "total": "Cited by 494",
+                    "link": "https://scholar.google.com/scholar?cites=9379758519935306551&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Nwuwg62YK4IJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-efficiency resonant-cavity LEDs emitting at 650 nm",
+            "authors": [
+                "R Wirth",
+                "C Karnutsch",
+                "S Kugler\u2026"
+            ],
+            "abstract": "\u2026 -wavelength optical resonator\u2026 maximum wall-plug efficiency of 10.2% and maximum output power of 12.2 mW at 100 mA. The small area LEDs yielded 2.9 mW at 20 mA and a maximum \u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "nEmjwdfNRYsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/920737/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 78,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10035653671215384988&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "R Wirth, C Karnutsch, S Kugler\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10035653671215384988&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10035653671215384988"
+                },
+                "cited_by": {
+                    "total": "Cited by 78",
+                    "link": "https://scholar.google.com/scholar?cites=10035653671215384988&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:nEmjwdfNRYsJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Sensing optical cavity mismatch with a mode-converter and quadrant photodiode",
+            "authors": [
+                "F Magana-Sandoval",
+                "T Vo",
+                "D Vander-Hyde\u2026"
+            ],
+            "abstract": "\u2026 The second and third path lead to a Gouy phase telescope that also shapes the \u2026 alignment and mode-matching. This simulation is a direct comparison between known methods of wave \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Physical Review D",
+            "id": "-hIwx3u3u1oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.100.102001",
+            "pdf_url": "https://link.aps.org/accepted/10.1103/PhysRevD.100.102001",
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6538021026309083898&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "F Magana-Sandoval, T Vo, D Vander-Hyde\u2026\u00a0- Physical Review D, 2019 - APS",
+            "resources": [
+                {
+                    "title": "aps.org",
+                    "type": "PDF",
+                    "link": "https://link.aps.org/accepted/10.1103/PhysRevD.100.102001"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6538021026309083898&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6538021026309083898"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=6538021026309083898&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:-hIwx3u3u1oJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity light emitting diode for a polymer optical fibre system",
+            "authors": [
+                "M Pessa",
+                "M Guina",
+                "M Dumitrescu\u2026"
+            ],
+            "abstract": "\u2026 The alignment tolerance of the coupling efficiency is found to \u2026 heterostructure, lattice-matched to a GaAs substrate, with the \u2026 wavelengths shorter than normalincidence cavity resonance \u2026",
+            "publication_year": "2002",
+            "publication_journal": "Semiconductor \u2026",
+            "id": "sbydMAk2hdIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/0268-1242/17/6/201/meta",
+            "pdf_url": "https://www.researchgate.net/profile/Mika-Saarinen/publication/230979896_Resonant_cavity_light_emitting_diode_for_a_polymer_optical_fibre_system/links/56e90c7a08ae166360e542de/Resonant-cavity-light-emitting-diode-for-a-polymer-optical-fibre-system.pdf",
+            "categories": [],
+            "cited_by_count": 34,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15169590332965633201&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "M Pessa, M Guina, M Dumitrescu\u2026\u00a0- Semiconductor\u00a0\u2026, 2002 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Mika-Saarinen/publication/230979896_Resonant_cavity_light_emitting_diode_for_a_polymer_optical_fibre_system/links/56e90c7a08ae166360e542de/Resonant-cavity-light-emitting-diode-for-a-polymer-optical-fibre-system.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15169590332965633201&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15169590332965633201"
+                },
+                "cited_by": {
+                    "total": "Cited by 34",
+                    "link": "https://scholar.google.com/scholar?cites=15169590332965633201&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sbydMAk2hdIJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Antenna\u2013cavity hybrids: matching polar opposites for Purcell enhancements at any linewidth",
+            "authors": [
+                "HM Doeleman",
+                "E Verhagen",
+                "AF Koenderink"
+            ],
+            "abstract": "\u2026 the drive dipole orientation to be aligned with this axis). Dividing P \u2026 be 10 cubic wavelengths (\u03bb), leading to a cavity Purcell factor \u2026 Both cases lead to the antenna decay channels being \u2026",
+            "publication_year": "2016",
+            "publication_journal": "ACS Photonics",
+            "id": "slOeGFYtFUoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.6b00453",
+            "pdf_url": "https://arxiv.org/pdf/1605.04181",
+            "categories": [],
+            "cited_by_count": 153,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5338222781121057714&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "HM Doeleman, E Verhagen, AF Koenderink\u00a0- ACS Photonics, 2016 - ACS Publications",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1605.04181"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5338222781121057714&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5338222781121057714"
+                },
+                "cited_by": {
+                    "total": "Cited by 153",
+                    "link": "https://scholar.google.com/scholar?cites=5338222781121057714&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:slOeGFYtFUoJ:scholar.google.com/&scioq=cavity+mode+gain+peak+alignment+resonant+cavity+LED+wavelength+matching&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

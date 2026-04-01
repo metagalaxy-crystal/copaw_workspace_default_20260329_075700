@@ -1,0 +1,451 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T21:41:29.605482
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "optical engineering research ethics case study laser fraud",
+    "results": {
+        "total": 8,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "The application of photography in investigating fraud",
+            "authors": [
+                "PM Gilmour"
+            ],
+            "abstract": "\u2026 and an optical microscope allows a sample to be viewed with a laser point at a high degree of magnification [Citation30]. Traditionally, scanning electron and optical microscopy have \u2026",
+            "publication_year": "2019",
+            "publication_journal": "The Imaging Science Journal",
+            "id": "9C9-tSku5qQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.tandfonline.com/doi/abs/10.1080/13682199.2019.1600254",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11882235423537115124&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "PM Gilmour\u00a0- The Imaging Science Journal, 2019 - Taylor & Francis",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11882235423537115124&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11882235423537115124"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=11882235423537115124&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9C9-tSku5qQJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "The 'magic light': A discussion on laser ethics",
+            "authors": [
+                "A Stylianou",
+                "MA Talias"
+            ],
+            "abstract": "\u2026 To start with, we believe that a significant landmark for the laser-related ethical issues is the belief that laser light is harmless and has magical powers. We call this belief the myth of the \u2018\u2026",
+            "publication_year": "2015",
+            "publication_journal": "Science and engineering ethics",
+            "id": "FcVPA249OSMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s11948-014-9566-4",
+            "pdf_url": "https://www.researchgate.net/profile/Andreas-Stylianou-6/publication/263278945_The_'Magic_Light'_A_Discussion_on_Laser_Ethics/links/5d2fa9c6299bf1547cbf5c72/The-Magic-Light-A-Discussion-on-Laser-Ethics.pdf",
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2538127407711241493&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "A Stylianou, MA Talias\u00a0- Science and engineering ethics, 2015 - Springer",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Andreas-Stylianou-6/publication/263278945_The_'Magic_Light'_A_Discussion_on_Laser_Ethics/links/5d2fa9c6299bf1547cbf5c72/The-Magic-Light-A-Discussion-on-Laser-Ethics.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2538127407711241493&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2538127407711241493"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=2538127407711241493&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FcVPA249OSMJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Innovations in Laser Engraving Technology Market Trends, Affordability, and Ethical Implications",
+            "authors": [
+                "H Hundley"
+            ],
+            "abstract": "\u2026 , and emerging ethical considerations. By analyzing market trends, user case studies, and comparative performance data, this study provides a holistic view of how laser engraving \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Affordability, and Ethical Implications (March 18, 2025)",
+            "id": "dSDckLYBG_kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5182853",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5182853",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:dSDckLYBG_kJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1",
+            "displayed_link": "H Hundley\u00a0- Affordability, and Ethical Implications (March 18, 2025), 2025 - papers.ssrn.com",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5182853"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:dSDckLYBG_kJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Subthreshold laser photocoagulation and criminal fraud",
+            "authors": [
+                "TR Friberg",
+                "J Roider"
+            ],
+            "abstract": "\u2026 laser treatment so that, naturally, the spots could not be detected. This emperor's new clothes defense is seriously flawed because subthreshold laser \u2026 The juries in these 2 fraud cases \u2026",
+            "publication_year": "2003",
+            "publication_journal": "Archives of Ophthalmology",
+            "id": "UA94_jsNoXEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://jamanetwork.com/journals/jamaophthalmology/article-abstract/415673",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8187840148859785040&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "TR Friberg, J Roider\u00a0- Archives of Ophthalmology, 2003 - jamanetwork.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8187840148859785040&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8187840148859785040"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=8187840148859785040&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UA94_jsNoXEJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optometrists' experience of healthcare fraud, waste and abuse (FWA) and strategies to combat it",
+            "authors": [
+                "SA Maluleke"
+            ],
+            "abstract": "\u2026 fraud, 44 and this study found that 7.8% respondents were found guilty of one or more forms of FWA from the various audits and utilisation verification that administrators of the schemes \u2026",
+            "publication_year": "2024",
+            "publication_journal": "African Vision and Eye Health",
+            "id": "--ExJPKgRtEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.scielo.org.za/scielo.php?pid=S2410-15162024000100032&script=sci_arttext",
+            "pdf_url": "https://www.scielo.org.za/pdf/aveh/v83n1/32.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15079917364146463227&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "SA Maluleke\u00a0- African Vision and Eye Health, 2024 - scielo.org.za",
+            "resources": [
+                {
+                    "title": "scielo.org.za",
+                    "type": "PDF",
+                    "link": "https://www.scielo.org.za/pdf/aveh/v83n1/32.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15079917364146463227&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15079917364146463227"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=15079917364146463227&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:--ExJPKgRtEJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A trend of medical negligence in laser therapy in the capital city: a nine-year survey",
+            "authors": [
+                "S Jahani-Sherafat",
+                "Z Razzaghi\u2026"
+            ],
+            "abstract": "\u2026 cases by frequency showed growing annual increases. Other studies showed a growing trend of complaints about laser\u2026 in ophthalmology have several applications such as laser vision \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Journal of Lasers in \u2026",
+            "id": "RKp1_2dXoq8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9841381/",
+            "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9841381/pdf/jlms-13-e29.pdf",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12655774007043664452&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "S Jahani-Sherafat, Z Razzaghi\u2026\u00a0- Journal of Lasers in\u00a0\u2026, 2022 - pmc.ncbi.nlm.nih.gov",
+            "resources": [
+                {
+                    "title": "nih.gov",
+                    "type": "PDF",
+                    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9841381/pdf/jlms-13-e29.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12655774007043664452&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12655774007043664452"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=12655774007043664452&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RKp1_2dXoq8J:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fraud Transaction Detection using Blockchain and ML",
+            "authors": [
+                "A Prakash",
+                "A Tiwari",
+                "B Chauhan",
+                "P Dahiya"
+            ],
+            "abstract": "\u2026 This study investigates temperature distribution during laser-induced thermotherapy in \u2026 To ensure that The thermal and optical properties of various skin layers vary, leading to variations \u2026",
+            "publication_year": "2023",
+            "publication_journal": "IRSD2024",
+            "id": "jfcvJdVU_gAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/115593007/Conference_Proceedings_IRSD_2024.pdf#page=219",
+            "pdf_url": "https://www.academia.edu/download/115593007/Conference_Proceedings_IRSD_2024.pdf#page=219",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:jfcvJdVU_gAJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1",
+            "displayed_link": "A Prakash, A Tiwari, B Chauhan, P Dahiya\u00a0- IRSD2024, 2023 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/115593007/Conference_Proceedings_IRSD_2024.pdf#page=219"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:jfcvJdVU_gAJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Authority: Spurious Execution of Experiments, Analysis of Data, and Interpretation of Data, that Leads to Spurious Conclusions as Barriers to Invention, Discovery, and\u00a0\u2026",
+            "authors": [
+                "BR Masters"
+            ],
+            "abstract": "\u2026 of image manipulation and fraud can occur any university \u2026 of research ethics that are the content of my courses. I have \u2026 In 1958, the theory of the laser was described in a technical paper \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optical Technology Transfer and Innovation in \u2026",
+            "id": "Vqule6tOcLUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-87711-7_4",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:Vqule6tOcLUJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1",
+            "displayed_link": "BR Masters\u00a0- Optical Technology Transfer and Innovation in\u00a0\u2026, 2025 - Springer",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:Vqule6tOcLUJ:scholar.google.com/&scioq=optical+engineering+research+ethics+case+study+laser+fraud&hl=en&num=8&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

@@ -1,0 +1,1227 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:47:59.144527
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "resonant cavity LED quantum well design coupling efficiency 2020 2021 2022 2023 2024",
+    "results": {
+        "total": 20,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Recent advances in light outcoupling from quantum-dot light-emitting diodes",
+            "authors": [
+                "T Lee",
+                "M Kim",
+                "B Chun",
+                "G Park",
+                "S Yim",
+                "S Yu\u2026"
+            ],
+            "abstract": "\u2026 on material synthesis and device designs that can effectively \u2026 the spherically symmetric potential well leads to unique \u2026 be in-plane, the wurtzite phase led to the self-assembly of QDs with \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "x9zgHyABwvsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.4c01617",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18141063486487190727&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "T Lee, M Kim, B Chun, G Park, S Yim, S Yu\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18141063486487190727&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18141063486487190727"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=18141063486487190727&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=0cgnGEAAAAAJ&hl=en&num=20&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tunable single emitter-cavity coupling strength through waveguide-assisted energy quantum transfer",
+            "authors": [
+                "Y Liu",
+                "H Zhou",
+                "L Lin",
+                "HB Sun"
+            ],
+            "abstract": "\u2026 coupling between SEs and cavity because of the size discrepancy between an emitter and its resonant \u2026 achieve SE-cavity strong coupling without rigorous design and fabrication of the \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Light: Science & Applications",
+            "id": "S1U0vPYd8WgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-024-01508-z",
+            "pdf_url": "https://www.nature.com/articles/s41377-024-01508-z.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7561858194888480075&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Liu, H Zhou, L Lin, HB Sun\u00a0- Light: Science & Applications, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-024-01508-z.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7561858194888480075&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7561858194888480075"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=7561858194888480075&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:S1U0vPYd8WgJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 unique structural design for indium gallium nitride (InGaN) based blue resonant cavity micro-\u2026 ), focusing on the design, fabrication, and the relevant performance analyses. The proposed \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum-Well-Embedded InGaN Quantum Dot Vertical-Cavity Surface-Emitting Laser and Its Photoelectric Performance",
+            "authors": [
+                "Z Hua",
+                "H Dong",
+                "Z Jia",
+                "W Jia",
+                "L Shang",
+                "B Xu"
+            ],
+            "abstract": "\u2026 -embedded QDs are optimized using PICS3D 2024 simulation \u2026 The epitaxial structure of the optical resonant cavity is \u2026 -embedded QD active region design. The following sections \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "kZgSUsOfvKYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/3/276",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12014653567162030225&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Z Hua, H Dong, Z Jia, W Jia, L Shang, B Xu\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/3/276"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12014653567162030225&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12014653567162030225"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=12014653567162030225&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:kZgSUsOfvKYJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Plasmonically-boosted exciton\u2013photon coupling strength in a near-infrared LED based on a ZnO: Ga microwire/GaAs heterojunction with surface-coated Au&Ag alloy\u00a0\u2026",
+            "authors": [
+                "L Sun",
+                "K Tang",
+                "P Wan",
+                "M Liu",
+                "D Shi",
+                "C Kan\u2026"
+            ],
+            "abstract": "\u2026 well-designed LED structure is conducive to producing strong coupling between excitons and cavity \u2026 high-quality resonant cavities, inadequate current injection, low quantum yield, fast \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Physical Chemistry \u2026",
+            "id": "ccINOshgVkwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.rsc.org/en/content/articlehtml/2024/cp/d4cp03265a",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4854314",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5500690407963345521&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "L Sun, K Tang, P Wan, M Liu, D Shi, C Kan\u2026\u00a0- Physical Chemistry\u00a0\u2026, 2024 - pubs.rsc.org",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4854314"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5500690407963345521&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5500690407963345521"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=5500690407963345521&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ccINOshgVkwJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ultrastrong Coupling of Si1\u2013xGex Parabolic Quantum Wells to Terahertz Microcavities",
+            "authors": [
+                "F Berkmann",
+                "T Venanzi",
+                "L Baldassarre\u2026"
+            ],
+            "abstract": "\u2026 led to intriguing demonstrations of ultrastrong light\u2013matter \u2026 For the cavity design, we have chosen a square patch \u2026 MIUR grant PRIN 2022 \u201cStrong light\u2013matter coupling manipulation in \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "T6zewtEVGlUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.4c00641",
+            "pdf_url": "https://iris.uniroma3.it/retrieve/14b380d7-25eb-4c4a-a83a-dcb188fb1622/ACS%20photonics%202024%20berkmann%20et%20al.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6132237833280072783&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "F Berkmann, T Venanzi, L Baldassarre\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": [
+                {
+                    "title": "uniroma3.it",
+                    "type": "PDF",
+                    "link": "https://iris.uniroma3.it/retrieve/14b380d7-25eb-4c4a-a83a-dcb188fb1622/ACS%20photonics%202024%20berkmann%20et%20al.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6132237833280072783&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6132237833280072783"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=6132237833280072783&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:T6zewtEVGlUJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based resonant-cavity light-emitting diode towards a vertical-cavity surface-emitting laser",
+            "authors": [
+                "C Li",
+                "M Feng",
+                "J Liu",
+                "W Liu",
+                "X Sun",
+                "J Liu\u2026"
+            ],
+            "abstract": "\u2026 peak wavelength, and higher output coupling efficiency[5, 6], \u2026 actual cavity length deviates from the designed cavity length. \u2026 for high-efficiency InGaN quantum wells light-emitting diodes\u2026",
+            "publication_year": "2024",
+            "publication_journal": "\u2026 Topics in Quantum \u2026",
+            "id": "tMC0o-_uk_EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10697339/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17407519697728225460&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "C Li, M Feng, J Liu, W Liu, X Sun, J Liu\u2026\u00a0- \u2026\u00a0Topics in Quantum\u00a0\u2026, 2024 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17407519697728225460&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17407519697728225460"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=17407519697728225460&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tMC0o-_uk_EJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Co-design of III-nitride quantum dots and nanophotonic cavities for indistinguishable on-chip single-photon sources",
+            "authors": [
+                "M Kundu",
+                "MZ Baten",
+                "MA Islam"
+            ],
+            "abstract": "\u2026 We demonstrate that by tuning the cavity resonance to the \u2026 but reduces waveguide coupling efficiency and increases \u2026 coupling, but where the III-nitride platform was limited to LED \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Express",
+            "id": "20Be5PwD2xYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-25-52035",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-25-52035&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:20Be5PwD2xYJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1",
+            "displayed_link": "M Kundu, MZ Baten, MA Islam\u00a0- Optics Express, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-25-52035&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1646914473432072411&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1646914473432072411"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:20Be5PwD2xYJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=1646914473432072411&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Integrated sensor chip of a resonant cavity light emitter and photon detector for wearable optical medicine",
+            "authors": [
+                "J Li",
+                "C Fu",
+                "Y Cui",
+                "Y Li",
+                "X Qin",
+                "Y Guo",
+                "J Deng",
+                "Y Xie"
+            ],
+            "abstract": "\u2026 designed for wearable medical applications. RCLEPD utilizes the resonant cavity effect [20] to enhance both the LED \u2026 at the center of the cavity, where three quantum wells (QWs) \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics Express",
+            "id": "yPJrKfvOwf4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-23-41961",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-23-41961&seq=0",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18357181134265905864&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "J Li, C Fu, Y Cui, Y Li, X Qin, Y Guo, J Deng, Y Xie\u00a0- Optics Express, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-23-41961&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18357181134265905864&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18357181134265905864"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=18357181134265905864&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:yPJrKfvOwf4J:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Waveguide coupled full-color quantum dot light-emitting diodes modulated by microcavities",
+            "authors": [
+                "Y Zhang",
+                "W Wang",
+                "F Zheng",
+                "J Zhu",
+                "G Mei",
+                "Y Ye",
+                "J Tan\u2026"
+            ],
+            "abstract": "\u2026 This design demonstrates an efficient and compact approach \u2026 precisely reinforces individual resonant modes and suppresses \u2026 the output efficiency, with the optimal coupling efficiency \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "YNaytGOzdT0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/5/427",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Zhang, W Wang, F Zheng, J Zhu, G Mei, Y Ye, J Tan\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/5/427"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4428643049403504224&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4428643049403504224"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YNaytGOzdT0J:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing deflection efficiency of resonant cavity light-emitting diodes integrating with metagrating via the internal absorption effect",
+            "authors": [
+                "Y Wu",
+                "D Zhai",
+                "Z Liu",
+                "W Li",
+                "C Chu",
+                "K Tian",
+                "H Liu\u2026"
+            ],
+            "abstract": "\u2026 essential to utilize an LED with a resonant cavity (RCLED) to \u2026 In this work, the design principle for RCLED integrated with \u2026 devices can be achieved by optimizing quantum wells [26], and \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics \u2026",
+            "id": "4CzQccheZOIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-13-28022",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "Y Wu, D Zhai, Z Liu, W Li, C Chu, K Tian, H Liu\u2026\u00a0- Optics\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16313267965238717664&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16313267965238717664"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4CzQccheZOIJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity interband cascade light emitting devices with record spectral intensity",
+            "authors": [
+                "JA Massengale",
+                "C Iversen",
+                "CS Kim\u2026"
+            ],
+            "abstract": "\u2026 In general, the resonant cavity\u2019s effect on the LED emission \u2026 device whose out-coupling efficiency was substantially enhanced \u2026 innovative quantum well active regions,\u201d Appl. Phys. Lett. \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Quantum Sensing \u2026",
+            "id": "8uMGjobGrFgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13908/139080F/Resonant-cavity-interband-cascade-light-emitting-devices-with-record-spectral/10.1117/12.3086304.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:8uMGjobGrFgJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1",
+            "displayed_link": "JA Massengale, C Iversen, CS Kim\u2026\u00a0- Quantum Sensing\u00a0\u2026, 2026 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6389700252542624754&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6389700252542624754"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:8uMGjobGrFgJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=6389700252542624754&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Robust consistent single quantum dot strong coupling in plasmonic nanocavities",
+            "authors": [
+                "S Hu",
+                "J Huang",
+                "R Arul",
+                "A S\u00e1nchez-Iglesias\u2026"
+            ],
+            "abstract": "\u2026 The diameter of each QD is designed to match the facet size \u2026 previously in the context of quantum well-microcavities 50 , where \u2026 The LED devices are fabricated according to previous \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nature \u2026",
+            "id": "9GXv_i2WvzoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41467-024-51170-7",
+            "pdf_url": "https://www.nature.com/articles/s41467-024-51170-7.pdf",
+            "categories": [],
+            "cited_by_count": 53,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4233267299046352372&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "S Hu, J Huang, R Arul, A S\u00e1nchez-Iglesias\u2026\u00a0- Nature\u00a0\u2026, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41467-024-51170-7.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4233267299046352372&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4233267299046352372"
+                },
+                "cited_by": {
+                    "total": "Cited by 53",
+                    "link": "https://scholar.google.com/scholar?cites=4233267299046352372&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=gNU-GCUAAAAJ&hl=en&num=20&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-power, high-wall-plug-efficiency quantum cascade lasers with high-brightness in continuous wave operation at 3\u2013300\u03bcm",
+            "authors": [
+                "M Razeghi",
+                "Y Bai",
+                "F Wang"
+            ],
+            "abstract": "\u2026 of semiconductor multiple quantum well heterostructures as \u2026 The QCLs with resonant-phonon depopulation design have \u2026 improved the performance of mid-IR QCLs and led to the room\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Light: Science & Applications",
+            "id": "AaG3dRwfgG0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-025-01935-6",
+            "pdf_url": "https://www.nature.com/articles/s41377-025-01935-6.pdf",
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "M Razeghi, Y Bai, F Wang\u00a0- Light: Science & Applications, 2025 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-025-01935-6.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7890340754247622913&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7890340754247622913"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AaG3dRwfgG0J:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Lasers Based on Periodic and Quasiperiodic Planar Feedback Cavities: Designs, Principle, and Potential Applications.",
+            "authors": [
+                "A Hayat",
+                "Y Jin",
+                "N Iqbal",
+                "T Zhai",
+                "S He"
+            ],
+            "abstract": "\u2026 1980s within GaInAs quantum wells having dimensions close \u2026 handling led to Tang and Van Slyke\u2019s breakthrough in efficient \u2026 In 2020, scientists optimized lasing properties in an electri\u2026",
+            "publication_year": "2024",
+            "publication_journal": "Progress in \u2026",
+            "id": "oiZ3PdaoJXoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Naeem-Iqbal-2/publication/379564630_Lasers_Based_on_Periodic_and_Quasiperiodic_Planar_Feedback_Cavities_Designs_Principle_and_Potential_Applications/links/660ebb07b839e05a20bd56bc/Lasers-Based-on-Periodic-and-Quasiperiodic-Planar-Feedback-Cavities-Designs-Principle-and-Potential-Applications.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Naeem-Iqbal-2/publication/379564630_Lasers_Based_on_Periodic_and_Quasiperiodic_Planar_Feedback_Cavities_Designs_Principle_and_Potential_Applications/links/660ebb07b839e05a20bd56bc/Lasers-Based-on-Periodic-and-Quasiperiodic-Planar-Feedback-Cavities-Designs-Principle-and-Potential-Applications.pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8801626684873189026&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "A Hayat, Y Jin, N Iqbal, T Zhai, S He\u00a0- Progress in\u00a0\u2026, 2024 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Naeem-Iqbal-2/publication/379564630_Lasers_Based_on_Periodic_and_Quasiperiodic_Planar_Feedback_Cavities_Designs_Principle_and_Potential_Applications/links/660ebb07b839e05a20bd56bc/Lasers-Based-on-Periodic-and-Quasiperiodic-Planar-Feedback-Cavities-Designs-Principle-and-Potential-Applications.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8801626684873189026&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8801626684873189026"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=8801626684873189026&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=WFETHIUAAAAJ&hl=en&num=20&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity phosphor",
+            "authors": [
+                "TY Lee",
+                "Y Park",
+                "H Jeon"
+            ],
+            "abstract": "\u2026 inside the phosphor), and out-coupling efficiency (in extracting the emitted photons from the \u2026 was designed such that cavity resonance occurred at \u03bb 0 = 450 nm, assuming a blue LED or \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Nature Communications",
+            "id": "kJBbldz6GsYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41467-023-42296-1",
+            "pdf_url": "https://www.nature.com/articles/s41467-023-42296-1.pdf",
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14274997794209763472&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "TY Lee, Y Park, H Jeon\u00a0- Nature Communications, 2023 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41467-023-42296-1.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14274997794209763472&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14274997794209763472"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=14274997794209763472&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:kJBbldz6GsYJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multitype quantum well semiconductor membrane external-cavity surface-emitting lasers for widely tunable continuous wave operation",
+            "authors": [
+                "P Rajala",
+                "P Tatar-Mathes",
+                "HM Phung",
+                "J Koskinen\u2026"
+            ],
+            "abstract": "\u2026 structures with multitype quantum well (QW) designs, as will \u2026 optical field match the QWs and resonant operation is present. (b\u2026 targets were reached with the balancing acts, they led to a \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "1xULy2L04-kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.3c01801",
+            "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.3c01801",
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16853582935701001687&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "P Rajala, P Tatar-Mathes, HM Phung, J Koskinen\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": [
+                {
+                    "title": "acs.org",
+                    "type": "PDF",
+                    "link": "https://pubs.acs.org/doi/pdf/10.1021/acsphotonics.3c01801"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16853582935701001687&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16853582935701001687"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=16853582935701001687&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1xULy2L04-kJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Advancements and challenges in plasmon-exciton quantum emitters based on colloidal quantum dots and perovskite nanocrystals",
+            "authors": [
+                "A Olejniczak",
+                "Y Rakovich\u2026"
+            ],
+            "abstract": "\u2026 Emphasizing the utilization of the light-matter coupling \u2026 referred to as a quantum emitter (QE), is designed to emit precisely one \u2026 , or atoms (quantum oscillators) are in resonance with the \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Materials for Quantum \u2026",
+            "id": "asbYUv0vTUMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2633-4356/ad6b6d/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/2633-4356/ad6b6d/pdf",
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4849585138811061866&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "A Olejniczak, Y Rakovich\u2026\u00a0- Materials for Quantum\u00a0\u2026, 2024 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.org",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/2633-4356/ad6b6d/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4849585138811061866&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4849585138811061866"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=4849585138811061866&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:asbYUv0vTUMJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of GaAs microcavity on SiN waveguide for efficient single-photon generation by resonant excitation",
+            "authors": [
+                "N Pholsen",
+                "Y Ota",
+                "S Iwamoto"
+            ],
+            "abstract": "\u2026 cavity length on crosstalk. After that we investigate the design to have high coupling efficiency\u2026 structure, the cavity in unloaded configuration, and coupling of the cavity to the waveguide. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Materials for Quantum Technology",
+            "id": "EwPg9Ui-8eoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2633-4356/ad4e8c/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/2633-4356/ad4e8c/pdf",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16929521694834426643&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "N Pholsen, Y Ota, S Iwamoto\u00a0- Materials for Quantum Technology, 2024 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.orgFull View",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/2633-4356/ad4e8c/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16929521694834426643&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16929521694834426643"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=16929521694834426643&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:EwPg9Ui-8eoJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Microcavity enhancement vs Auger recombination in variable thickness type-II superlattices in resonant cavity mid-infrared light emitting diodes",
+            "authors": [
+                "KN Schrock",
+                "DA Montealegre",
+                "W Dai\u2026"
+            ],
+            "abstract": "\u2026 best in a resonant mid-infrared LED, W-quantum well and type-\u2026 cavity to be a 7/4-lambda cavity for the designed resonant \u2026 (20 nm or three coupled W-quantum wells) at all input currents \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Journal of Applied \u2026",
+            "id": "6UPJTAUXghAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/135/18/183101/3290593",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1189538563109766121&as_sdt=2005&sciodt=0,5&hl=en&num=20",
+            "displayed_link": "KN Schrock, DA Montealegre, W Dai\u2026\u00a0- Journal of Applied\u00a0\u2026, 2024 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/135/18/183101/3290593"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1189538563109766121&hl=en&num=20&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1189538563109766121"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=1189538563109766121&as_sdt=2005&sciodt=0,5&hl=en&num=20"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6UPJTAUXghAJ:scholar.google.com/&scioq=resonant+cavity+LED+quantum+well+design+coupling+efficiency+2020+2021+2022+2023+2024&hl=en&num=20&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

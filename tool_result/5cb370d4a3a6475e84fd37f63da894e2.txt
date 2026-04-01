@@ -1,0 +1,599 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:25:38.539988
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED output beam angle collimation lens integration",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Design and optimization of a collimating lens for ultra-small \u00b5LED displays using FDTD simulation",
+            "authors": [
+                "S Zhang",
+                "S Chen",
+                "L Zhang",
+                "R Zhang",
+                "Y Gong\u2026"
+            ],
+            "abstract": "\u2026 Micro-LED (\u00b5LED) technology has emerged as a promising \u2026 (c) Final light output after adding a collimating lens on top of \u2026 Thus, we defined a collimation efficiency by integrating the \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics \u2026",
+            "id": "znmmJTclHWQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-26-46021",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-26-46021&seq=0",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7213963096902498766&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "S Zhang, S Chen, L Zhang, R Zhang, Y Gong\u2026\u00a0- Optics\u00a0\u2026, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-26-46021&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7213963096902498766&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7213963096902498766"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=7213963096902498766&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:znmmJTclHWQJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Broadband beam collimation metasurface for full-color micro-LED displays",
+            "authors": [
+                "E Chen",
+                "Z Fan",
+                "K Zhang",
+                "C Huang",
+                "S Xu",
+                "Y Ye\u2026"
+            ],
+            "abstract": "\u2026 The integration of metasurfaces into micro-LED structures \u2026 distribution of the output light from the micro-LED. Figure 1 (a) \u2026 conventional lens or a metasurface to achieve beam collimation\u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics \u2026",
+            "id": "3gOkkz2HNGoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-6-10252",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-6-10252&seq=0",
+            "categories": [],
+            "cited_by_count": 56,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7652890365349069790&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "E Chen, Z Fan, K Zhang, C Huang, S Xu, Y Ye\u2026\u00a0- Optics\u00a0\u2026, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-6-10252&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7652890365349069790&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7652890365349069790"
+                },
+                "cited_by": {
+                    "total": "Cited by 56",
+                    "link": "https://scholar.google.com/scholar?cites=7652890365349069790&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3gOkkz2HNGoJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dual-Task Optimization Method for Inverse Design of RGB Micro-LED Light Collimator",
+            "authors": [
+                "L Chen",
+                "Z Li",
+                "P Wang",
+                "S Wu",
+                "W Li",
+                "J Wang",
+                "Y Cao\u2026"
+            ],
+            "abstract": "\u2026 Traditional beam collimation optics, such as lenses and \u2026 obtained a beam collimator, which can restrict the output of the \u2026 incoherent micro-LED source can be viewed as the integration of \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Nanomaterials",
+            "id": "FK1tE_OqdZUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2079-4991/15/3/190",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10769702044906138900&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "L Chen, Z Li, P Wang, S Wu, W Li, J Wang, Y Cao\u2026\u00a0- Nanomaterials, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2079-4991/15/3/190"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10769702044906138900&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10769702044906138900"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=10769702044906138900&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=9D4DmSUAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED/LED electro-optical integration techniques for non-display applications",
+            "authors": [
+                "V Kumar",
+                "I Kymissis"
+            ],
+            "abstract": "\u2026 components such as lenses and objectives make it bulky and expensive. For this reason, \u2026 \u00d7 64 UV microLED emitter array integrated with microlenses for light collimation. Two circular \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Applied physics reviews",
+            "id": "aKoeZDiA3wIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apr/article/10/2/021306/2887682",
+            "pdf_url": "https://pubs.aip.org/aip/apr/article-pdf/doi/10.1063/5.0125103/17179801/021306_1_5.0125103.am.pdf",
+            "categories": [],
+            "cited_by_count": 25,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=207025087568587368&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "V Kumar, I Kymissis\u00a0- Applied physics reviews, 2023 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apr/article-pdf/doi/10.1063/5.0125103/17179801/021306_1_5.0125103.am.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=207025087568587368&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "207025087568587368"
+                },
+                "cited_by": {
+                    "total": "Cited by 25",
+                    "link": "https://scholar.google.com/scholar?cites=207025087568587368&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aKoeZDiA3wIJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Light beam shaping for collimated emission from white organic light-emitting diodes using customized lenticular microlens arrays structure",
+            "authors": [
+                "L Zhou",
+                "GL Bai",
+                "X Guo",
+                "S Shen",
+                "QD Ou\u2026"
+            ],
+            "abstract": "\u2026 of the CPILS by combining the lens, microstructures or the light \u2026 , indicating that optimal collimated beam output requires a \u2026 and the FWHM of the integrated device are not as high as that \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "UWYdgNd0wg0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/112/20/201902/236222",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 25,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=991483336891131473&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "L Zhou, GL Bai, X Guo, S Shen, QD Ou\u2026\u00a0- Applied Physics\u00a0\u2026, 2018 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/112/20/201902/236222"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=991483336891131473&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "991483336891131473"
+                },
+                "cited_by": {
+                    "total": "Cited by 25",
+                    "link": "https://scholar.google.com/scholar?cites=991483336891131473&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UWYdgNd0wg0J:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED technologies and applications: characteristics, fabrication, progress, and challenges",
+            "authors": [
+                "Z Chen",
+                "S Yan",
+                "C Danesh"
+            ],
+            "abstract": "\u2026 of microLED can also be adjusted by integrating optical \u2026 projected and seen through optical lenses. Increasing the PPI \u2026 , the monolithic integration used to make microLED display in AR/\u2026",
+            "publication_year": "2021",
+            "publication_journal": "Journal of Physics D: Applied Physics",
+            "id": "2Z254668rswJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6463/abcfe4/meta",
+            "pdf_url": "https://www.researchgate.net/profile/Cameron-Danesh/publication/348607458_Topical_Review_MicroLED_technologies_and_applications_characteristics_fabrication_progress_and_challenges/links/600744a1a6fdccdcb8688c65/Topical-Review-MicroLED-technologies-and-applications-characteristics-fabrication-progress-and-challenges.pdf",
+            "categories": [],
+            "cited_by_count": 369,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14748933289015877081&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Z Chen, S Yan, C Danesh\u00a0- Journal of Physics D: Applied Physics, 2021 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Cameron-Danesh/publication/348607458_Topical_Review_MicroLED_technologies_and_applications_characteristics_fabrication_progress_and_challenges/links/600744a1a6fdccdcb8688c65/Topical-Review-MicroLED-technologies-and-applications-characteristics-fabrication-progress-and-challenges.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14748933289015877081&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14748933289015877081"
+                },
+                "cited_by": {
+                    "total": "Cited by 369",
+                    "link": "https://scholar.google.com/scholar?cites=14748933289015877081&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2Z254668rswJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A novel one step integration of edge-emitting laser diode with micro-elliptical lens using focused ion beam direct deposition",
+            "authors": [
+                "Y Fu",
+                "NKA Bryan"
+            ],
+            "abstract": "\u2026 of collimating and fiber coupling is introduced in detail in this paper. Micro-elliptical lens is adopted for the integration in \u2026 at the output of the fiber using the same integrating sphere. The \u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE transactions on semiconductor \u2026",
+            "id": "lLaPrqY6Nl4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/983438/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6788677975875237524&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Y Fu, NKA Bryan\u00a0- IEEE transactions on semiconductor\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6788677975875237524&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6788677975875237524"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=6788677975875237524&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lLaPrqY6Nl4J:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "P\u20104.24: Design of a Micro\u2010LED VR Display System Combining Light Collimation and Waveguide Technology",
+            "authors": [
+                "Y Fang",
+                "J Wu",
+                "J Xie",
+                "Y Xue",
+                "J Qiu",
+                "Q Yan\u2026"
+            ],
+            "abstract": "\u2026 combining light collimation and waveguide technology aims to integrate the \u2026 display system. The system mainly consists of a micro-projection display, a collimator, and a projection lens\u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 Symposium Digest of \u2026",
+            "id": "lOPIg3W7uIsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://sid.onlinelibrary.wiley.com/doi/abs/10.1002/sdtp.18986",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lOPIg3W7uIsJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1",
+            "displayed_link": "Y Fang, J Wu, J Xie, Y Xue, J Qiu, Q Yan\u2026\u00a0- \u2026\u00a0Symposium Digest of\u00a0\u2026, 2025 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lOPIg3W7uIsJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Improvement of beam performance by integrating micro-optics onto Wafer-Level-Packaged LEDs",
+            "authors": [
+                "B Spinger",
+                "A Timinger",
+                "F Crompvoets\u2026"
+            ],
+            "abstract": "\u2026 A small collimating element should be integrated close to the \u2026 results of a projection system imaging a pre-collimator exit \u2026 lens with 35 mm object distance projects the pre-collimator exit \u2026",
+            "publication_year": "2017",
+            "publication_journal": "\u2026 Lightning\u2013ISAL 2017 \u2026",
+            "id": "2QOpZmXmhnAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=UCc5DwAAQBAJ&oi=fnd&pg=PA415&dq=microLED+output+beam+angle+collimation+lens+integration&ots=VN254Abgzj&sig=EbSmi7hVGFBQUYKVcQ5hMgqIZm0",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8108421502315594713&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "B Spinger, A Timinger, F Crompvoets\u2026\u00a0- \u2026\u00a0Lightning\u2013ISAL 2017\u00a0\u2026, 2017 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=8108421502315594713&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2QOpZmXmhnAJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A review on micro-LED display integrating metasurface structures",
+            "authors": [
+                "Z Liu",
+                "K Ren",
+                "G Dai",
+                "J Zhang"
+            ],
+            "abstract": "\u2026 with the metasurface structures can realize the deflection of the beam angle, and the light \u2026 pixels, affecting display clarity. Improving the collimation of Micro-LED light emission is \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Micromachines",
+            "id": "2gtgZJbNzgAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2072-666X/14/7/1354",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 42,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=58209891015199706&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Z Liu, K Ren, G Dai, J Zhang\u00a0- Micromachines, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2072-666X/14/7/1354"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=58209891015199706&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "58209891015199706"
+                },
+                "cited_by": {
+                    "total": "Cited by 42",
+                    "link": "https://scholar.google.com/scholar?cites=58209891015199706&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2gtgZJbNzgAJ:scholar.google.com/&scioq=microLED+output+beam+angle+collimation+lens+integration&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

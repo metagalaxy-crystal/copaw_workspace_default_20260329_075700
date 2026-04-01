@@ -1,0 +1,595 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:43:51.436570
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "spatial light modulator optical tweezers beam shaping requirements phase amplitude}",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "3D interferometric optical tweezers using a single spatial light modulator",
+            "authors": [
+                "E Schonbrun",
+                "R Piestun",
+                "P Jordan",
+                "J Cooper\u2026"
+            ],
+            "abstract": "\u2026 Taking the plane of the SLM as the plane of interest, the initial stage in hologram design is \u2026 overall optical efficiency. Within our optical tweezers application, the obscuration of the beams \u2026",
+            "publication_year": "2005",
+            "publication_journal": "Optics express",
+            "id": "A2-6NkuTv24J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=OE-13-10-3777",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-10-3777",
+            "categories": [],
+            "cited_by_count": 158,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7980259015973826307&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "E Schonbrun, R Piestun, P Jordan, J Cooper\u2026\u00a0- Optics express, 2005 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-10-3777"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7980259015973826307&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "7980259015973826307"
+                },
+                "cited_by": {
+                    "total": "Cited by 158",
+                    "link": "https://scholar.google.com/scholar?cites=7980259015973826307&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:A2-6NkuTv24J:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Advanced optical trapping by complex beam shaping",
+            "authors": [
+                "M Woerdemann",
+                "C Alpmann\u2026"
+            ],
+            "abstract": "\u2026 An intuitive and practical algorithm for the design of CGH for HOT \u2026 -addressable phase-only spatial light modulators (SLMs) are \u2026 of the beam amplitude, the implementation of a pixelated \u2026",
+            "publication_year": "2013",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "Co9kFgYEPCoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.201200058",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 476,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3043311872387616522&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "M Woerdemann, C Alpmann\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2013 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3043311872387616522&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "3043311872387616522"
+                },
+                "cited_by": {
+                    "total": "Cited by 476",
+                    "link": "https://scholar.google.com/scholar?cites=3043311872387616522&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Co9kFgYEPCoJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Three-dimensional array optical tweezers based on array phase modulation",
+            "authors": [
+                "W Tian",
+                "L Zhu",
+                "Z Xue",
+                "W Wang",
+                "J Yu"
+            ],
+            "abstract": "\u2026 (NA) optical system without the influence of zero-order light is \u2026 array optical tweezers system capable of trapping multiple \u2026 phase grating combined with an area-divided phase encoding \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics & Laser Technology",
+            "id": "qDgTT3Ufuw8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399225001355",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1133534319912106152&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "W Tian, L Zhu, Z Xue, W Wang, J Yu\u00a0- Optics & Laser Technology, 2025 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1133534319912106152&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "1133534319912106152"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=1133534319912106152&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:qDgTT3Ufuw8J:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "What spatial light modulators can do for optical microscopy",
+            "authors": [
+                "C Maurer",
+                "A Jesacher",
+                "S Bernet\u2026"
+            ],
+            "abstract": "\u2026 modulate the phase and/or amplitude of an optical wavefront. \u2026 illumination beam shaping and a second SLM used as a spatial \u2026 Her interests include holographic optical tweezers, phase \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "49MZY00mYqAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.200900047",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 689,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "C Maurer, A Jesacher, S Bernet\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2011 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11556841707603088355&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "11556841707603088355"
+                },
+                "cited_by": {
+                    "total": "Cited by 689",
+                    "link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:49MZY00mYqAJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Novel uses of spatial light modulators in optical tweezers",
+            "authors": [
+                "D Preece"
+            ],
+            "abstract": "\u2026 the resulting phase modulation since it is the amplitude of the \u2026 In order to probe this micro world we require appropriate \u2026 The SLM also opens up possibilities for beam shaping \u2026",
+            "publication_year": "2011",
+            "publication_journal": "book",
+            "id": "hSkFcUtUBnsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://theses.gla.ac.uk/id/eprint/2619",
+            "pdf_url": "https://theses.gla.ac.uk/2619/1/2011preecephd.pdf",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8864865599520844165&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "D Preece - 2011 - theses.gla.ac.uk",
+            "resources": [
+                {
+                    "title": "gla.ac.uk",
+                    "type": "PDF",
+                    "link": "https://theses.gla.ac.uk/2619/1/2011preecephd.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8864865599520844165&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "8864865599520844165"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=8864865599520844165&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:hSkFcUtUBnsJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Arbitrary manipulation of spatial amplitude and phase using phase-only spatial light modulators",
+            "authors": [
+                "L Zhu",
+                "J Wang"
+            ],
+            "abstract": "\u2026 , similar methods can be used to calculate the required phase patterns \u03c6 1 (x, y) and \u03c6 2 (x, y). We can write these patterns onto the corresponding SLMs to generate different \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Scientific reports",
+            "id": "rHvupZULYFoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/srep07441",
+            "pdf_url": "https://www.nature.com/articles/srep07441.pdf",
+            "categories": [],
+            "cited_by_count": 256,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6512217798539639724&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "L Zhu, J Wang\u00a0- Scientific reports, 2014 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/srep07441.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6512217798539639724&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "6512217798539639724"
+                },
+                "cited_by": {
+                    "total": "Cited by 256",
+                    "link": "https://scholar.google.com/scholar?cites=6512217798539639724&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rHvupZULYFoJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Full phase and amplitude control of holographic optical tweezers with high efficiency",
+            "authors": [
+                "A Jesacher",
+                "C Maurer",
+                "A Schwaighofer",
+                "S Bernet\u2026"
+            ],
+            "abstract": "\u2026 shaping complex wavefronts to spatial light modulator (SLM) systems. Here we examine the potential of this approach for optical \u2026 \u201d property, we design the phase of the light field to have \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Optics express",
+            "id": "w_UpX3qaUJQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-16-7-4479",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-16-7-4479",
+            "categories": [],
+            "cited_by_count": 167,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10687211766123460035&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "A Jesacher, C Maurer, A Schwaighofer, S Bernet\u2026\u00a0- Optics express, 2008 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-16-7-4479"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10687211766123460035&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "10687211766123460035"
+                },
+                "cited_by": {
+                    "total": "Cited by 167",
+                    "link": "https://scholar.google.com/scholar?cites=10687211766123460035&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:w_UpX3qaUJQJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping using spatial light modulators",
+            "authors": [
+                "AM Weiner"
+            ],
+            "abstract": "\u2026 The required phase and amplitude masks were fabricated on fused \u2026 a phase filter originally designed for spatial beam forming ap\u2026 and space domain Fourier optics. It is worth noting that \u2026",
+            "publication_year": "2000",
+            "publication_journal": "Review of scientific instruments",
+            "id": "UBVAqZ1GlZgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/rsi/article-abstract/71/5/1929/436146",
+            "pdf_url": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 3165,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "AM Weiner\u00a0- Review of scientific instruments, 2000 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10994771708258293072&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "10994771708258293072"
+                },
+                "cited_by": {
+                    "total": "Cited by 3165",
+                    "link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UBVAqZ1GlZgJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-precision laser beam shaping using a binary-amplitude spatial light modulator",
+            "authors": [
+                "J Liang",
+                "RN Kohn Jr",
+                "MF Becker",
+                "DJ Heinzen"
+            ],
+            "abstract": "\u2026 -precision laser beam shaping by using a binary-amplitude spatial light modulator, a digital \u2026 iterative pattern refinement [4], we design a DMD reflectance function that will produce the \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Applied optics",
+            "id": "RJDNv1ym3hEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-49-8-1323",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0",
+            "categories": [],
+            "cited_by_count": 102,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "J Liang, RN Kohn Jr, MF Becker, DJ Heinzen\u00a0- Applied optics, 2010 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1287649460759662660&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "1287649460759662660"
+                },
+                "cited_by": {
+                    "total": "Cited by 102",
+                    "link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RJDNv1ym3hEJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Creation and detection of optical modes with spatial light modulators",
+            "authors": [
+                "A Forbes",
+                "A Dudley",
+                "M McLaren"
+            ],
+            "abstract": "\u2026 structured light, for example, holographic optical trapping and \u2026 optical modes by complex amplitude modulation on phase-\u2026 opening the way to white-light beam shaping with SLMs [54]. \u2026",
+            "publication_year": "2016",
+            "publication_journal": "Advances in optics and photonics",
+            "id": "FGWU0_PyOuAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=aop-8-2-200",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=aop-8-2-200&",
+            "categories": [],
+            "cited_by_count": 871,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16157493742185768212&as_sdt=40005&sciodt=0,10&hl=en",
+            "displayed_link": "A Forbes, A Dudley, M McLaren\u00a0- Advances in optics and photonics, 2016 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=aop-8-2-200&"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16157493742185768212&hl=en&as_sdt=0,10&as_vis=1",
+                    "cluster_id": "16157493742185768212"
+                },
+                "cited_by": {
+                    "total": "Cited by 871",
+                    "link": "https://scholar.google.com/scholar?cites=16157493742185768212&as_sdt=40005&sciodt=0,10&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FGWU0_PyOuAJ:scholar.google.com/&scioq=spatial+light+modulator+optical+tweezers+beam+shaping+requirements+phase+amplitude%7D&hl=en&as_sdt=0,10&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

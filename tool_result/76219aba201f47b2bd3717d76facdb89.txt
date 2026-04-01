@@ -1,0 +1,882 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:42:16.984608
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "spatial light modulator phase-only amplitude-only modulation discontinuity requirements",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Phase and amplitude pulse shaping with two-dimensional phase-only spatial light modulators",
+            "authors": [
+                "E Frumker",
+                "Y Silberberg"
+            ],
+            "abstract": "\u2026 An extra modulator is required with its circuitry, bulkiness, and very \u2026 mask encoded for amplitude only (e) and phase only (f). \u2026 (b) Periodic phase-only modulation with binary modulation \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Journal of the Optical Society of America B",
+            "id": "77bHtyjcn2AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=josab-24-12-2940",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=josab-24-12-2940&seq=0",
+            "categories": [],
+            "cited_by_count": 106,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6962525616378197743&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Frumker, Y Silberberg\u00a0- Journal of the Optical Society of America B, 2007 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=josab-24-12-2940&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6962525616378197743&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6962525616378197743"
+                },
+                "cited_by": {
+                    "total": "Cited by 106",
+                    "link": "https://scholar.google.com/scholar?cites=6962525616378197743&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:77bHtyjcn2AJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "LCOS spatial light modulators: trends and applications",
+            "authors": [
+                "G Lazarev",
+                "A Hermerschmidt",
+                "S Kr\u00fcger\u2026"
+            ],
+            "abstract": "\u2026 modulate amplitude, phase, or polarization of light waves in \u2026 for the creation of the phase-only hologram is required. Such \u2026 one in phase-only and the the other in amplitude-only mode. A \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Optical Imaging and \u2026",
+            "id": "faxVrPFKmnEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "pdf_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "categories": [],
+            "cited_by_count": 252,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Lazarev, A Hermerschmidt, S Kr\u00fcger\u2026\u00a0- Optical Imaging and\u00a0\u2026, 2012 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/77390891/3527410643_c01.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8185937674538167421&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8185937674538167421"
+                },
+                "cited_by": {
+                    "total": "Cited by 252",
+                    "link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:faxVrPFKmnEJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Universal phase-only spatial light modulators",
+            "authors": [
+                "M Choi",
+                "J Choi"
+            ],
+            "abstract": "\u2026 In general, the independent control of amplitude-only or phase-only light information is \u2026 requirement for the incidence light polarization state independent phase-only modulation. Thus \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Optics Express",
+            "id": "oUUTNklKTrgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-25-19-22253",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-25-19-22253&seq=0",
+            "categories": [],
+            "cited_by_count": 19,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13280634029462472097&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Choi, J Choi\u00a0- Optics Express, 2017 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-25-19-22253&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13280634029462472097&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13280634029462472097"
+                },
+                "cited_by": {
+                    "total": "Cited by 19",
+                    "link": "https://scholar.google.com/scholar?cites=13280634029462472097&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:oUUTNklKTrgJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Implementation of high-resolution diffractive optical elements on coupled phase and amplitude spatial light modulators",
+            "authors": [
+                "C Stolz",
+                "L Bigue",
+                "P Ambs"
+            ],
+            "abstract": "\u2026 implementations onto amplitude-only or phase-only domains \u2026 the space of all possible trade-offs associated with our criteria. \u2026 the possibility of using our SLM in this \u03c0 modulation mode. \u2026",
+            "publication_year": "2001",
+            "publication_journal": "Applied optics",
+            "id": "dBGg0Psvlv0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=AO-40-35-6415",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ao-40-35-6415",
+            "categories": [],
+            "cited_by_count": 39,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18272845296685814132&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Stolz, L Bigue, P Ambs\u00a0- Applied optics, 2001 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ao-40-35-6415"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18272845296685814132&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18272845296685814132"
+                },
+                "cited_by": {
+                    "total": "Cited by 39",
+                    "link": "https://scholar.google.com/scholar?cites=18272845296685814132&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:dBGg0Psvlv0J:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Accurate encoding of arbitrary complex fields with amplitude-only liquid crystal spatial light modulators",
+            "authors": [
+                "V Arriz\u00f3n",
+                "G M\u00e9ndez",
+                "D S\u00e1nchez-de-La-Llave"
+            ],
+            "abstract": "\u2026 phase modulation. The influence of the finite pixel size of the \u2026 to the development of CGHs for phase-only [14\u201318] liquid \u2026 freedom, only restricted for the requirement of a positive definite \u2026",
+            "publication_year": "2005",
+            "publication_journal": "Optics Express",
+            "id": "s44VpEHn4UAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-13-20-7913",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-20-7913",
+            "categories": [],
+            "cited_by_count": 146,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4675272157299052211&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "V Arriz\u00f3n, G M\u00e9ndez, D S\u00e1nchez-de-La-Llave\u00a0- Optics Express, 2005 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-13-20-7913"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4675272157299052211&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4675272157299052211"
+                },
+                "cited_by": {
+                    "total": "Cited by 146",
+                    "link": "https://scholar.google.com/scholar?cites=4675272157299052211&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:s44VpEHn4UAJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Representations of fully complex functions on real-time spatial light modulators",
+            "authors": [
+                "RW Cohn",
+                "LG Hassebrook"
+            ],
+            "abstract": "\u2026 thought of as phase-only or amplitude-only [as illustrated in \u2026 cally discuss the bandwidth requirements needed to separate \u2026 can be randomly selected around the discontinuity at -;rr on \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Optical Information \u2026",
+            "id": "9WWi_nyOnusJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://engineering.louisville.edu/eri/publications/papers_pres/Optical_Pattern_Recognition_Cohn_Chapter15.pdf",
+            "pdf_url": "https://engineering.louisville.edu/eri/publications/papers_pres/Optical_Pattern_Recognition_Cohn_Chapter15.pdf",
+            "categories": [],
+            "cited_by_count": 22,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16978164312732493301&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "RW Cohn, LG Hassebrook\u00a0- Optical Information\u00a0\u2026, 1998 - engineering.louisville.edu",
+            "resources": [
+                {
+                    "title": "louisville.edu",
+                    "type": "PDF",
+                    "link": "https://engineering.louisville.edu/eri/publications/papers_pres/Optical_Pattern_Recognition_Cohn_Chapter15.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16978164312732493301&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16978164312732493301"
+                },
+                "cited_by": {
+                    "total": "Cited by 22",
+                    "link": "https://scholar.google.com/scholar?cites=16978164312732493301&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9WWi_nyOnusJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping using spatial light modulators",
+            "authors": [
+                "AM Weiner"
+            ],
+            "abstract": "\u2026 for phase-only applications as an amplitude only modulator, \u2026 of pulse position modulation, for example, we require , where \u2026 Therefore, the discontinuous pattern on the pixelated display \u2026",
+            "publication_year": "2000",
+            "publication_journal": "Review of scientific instruments",
+            "id": "UBVAqZ1GlZgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/rsi/article-abstract/71/5/1929/436146",
+            "pdf_url": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 3165,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "AM Weiner\u00a0- Review of scientific instruments, 2000 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10994771708258293072&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10994771708258293072"
+                },
+                "cited_by": {
+                    "total": "Cited by 3165",
+                    "link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UBVAqZ1GlZgJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "All-solid-state spatial light modulator with independent phase and amplitude control for three-dimensional LiDAR applications",
+            "authors": [
+                "J Park",
+                "BG Jeong",
+                "SI Kim",
+                "D Lee",
+                "J Kim",
+                "C Shin\u2026"
+            ],
+            "abstract": "\u2026 are essential optical elements in applications that require the \u2026 In addition to performing phase-only modulation, versatile \u2026 grating with the amplitude-only modulation for beam splitting. \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Nature \u2026",
+            "id": "aYF-bov4TRMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41565-020-00787-y",
+            "pdf_url": "https://www.academia.edu/download/99285050/s41565-020-00787-y20230301-1-okg8be.pdf",
+            "categories": [],
+            "cited_by_count": 490,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1391041137665278313&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Park, BG Jeong, SI Kim, D Lee, J Kim, C Shin\u2026\u00a0- Nature\u00a0\u2026, 2021 - nature.com",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/99285050/s41565-020-00787-y20230301-1-okg8be.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1391041137665278313&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1391041137665278313"
+                },
+                "cited_by": {
+                    "total": "Cited by 490",
+                    "link": "https://scholar.google.com/scholar?cites=1391041137665278313&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aYF-bov4TRMJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Novel implementation of a phase-only spatial light modulator for laser beam shaping",
+            "authors": [
+                "L Burger"
+            ],
+            "abstract": "\u2026 If, as is often the case, the far-field pattern of the modulated beam is required, then an iris is \u2026 from nominally amplitude-only mode control for twisted nematic LCs to nominally phase-only \u2026",
+            "publication_year": "2016",
+            "publication_journal": "book",
+            "id": "rxT9172vy0UJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://scholar.sun.ac.za/handle/10019.1/98697",
+            "pdf_url": "https://scholar.sun.ac.za/bitstream/handle/10019.1/98697/burger_novel_2016.pdf?sequence=2",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5029306638796657839&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Burger - 2016 - scholar.sun.ac.za",
+            "resources": [
+                {
+                    "title": "sun.ac.za",
+                    "type": "PDF",
+                    "link": "https://scholar.sun.ac.za/bitstream/handle/10019.1/98697/burger_novel_2016.pdf?sequence=2"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5029306638796657839&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5029306638796657839"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=5029306638796657839&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rxT9172vy0UJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Speckle Generation by Phase-Only Spatial Modulators: Random Phase Properties That Produce Fully Complex Modulation and that Model Optical Processor\u00a0\u2026",
+            "authors": [
+                "RW Cohn"
+            ],
+            "abstract": "\u2026 model speckle generation by spatial light modulators. We then \u2026 modulation on SLMs that have a constrained (ie phase-only or \u2026 The ideal modulation required for a spot array generator \u2026",
+            "publication_year": "1996",
+            "publication_journal": "book",
+            "id": "FV8JFHz9W6MJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://apps.dtic.mil/sti/html/tr/ADA315727/",
+            "pdf_url": "https://apps.dtic.mil/sti/tr/pdf/ADA315727.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:FV8JFHz9W6MJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "RW Cohn - 1996 - apps.dtic.mil",
+            "resources": [
+                {
+                    "title": "dtic.mil",
+                    "type": "PDF",
+                    "link": "https://apps.dtic.mil/sti/tr/pdf/ADA315727.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:FV8JFHz9W6MJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Complex spatial shaping of femtosecond pulses with phase-only spatial light modulators",
+            "authors": [
+                "M Carbonell Leal"
+            ],
+            "abstract": "\u2026 to adapt the light sources to the specific requirements of each \u2026 Then, we focus on phase-modulation devices, describing \u2026 amplitude modulators being more suitable for amplitude-only \u2026",
+            "publication_year": "2020",
+            "publication_journal": "book",
+            "id": "7sOtEHz6HZoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.tdx.cat/handle/10803/668541",
+            "pdf_url": "https://www.tdx.cat/bitstream/handle/10803/668541/2020_Tesis_Carbonell%20Leal_Miguel.pdf?sequence=2.xml",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:7sOtEHz6HZoJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "M Carbonell Leal - 2020 - tdx.cat",
+            "resources": [
+                {
+                    "title": "tdx.cat",
+                    "type": "PDF",
+                    "link": "https://www.tdx.cat/bitstream/handle/10803/668541/2020_Tesis_Carbonell%20Leal_Miguel.pdf?sequence=2.xml"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11105307666928223214&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11105307666928223214"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:7sOtEHz6HZoJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=11105307666928223214&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Preparing arbitrary pure states of spatial qudits with a single phase-only spatial light modulator",
+            "authors": [
+                "MA Sol\u00eds-Prosser",
+                "A Arias",
+                "JJM Varga",
+                "L Reb\u00f3n\u2026"
+            ],
+            "abstract": "\u2026 state intended to be prepared would require one to set up the \u2026 of an amplitude-only SLM onto a phase-only SLM allows one \u2026 The discontinuity that appears around the meridian \u03d5 = 0 is, \u2026",
+            "publication_year": "2013",
+            "publication_journal": "Optics letters",
+            "id": "xy8wckeEEvkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-38-22-4762",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-38-22-4762",
+            "categories": [],
+            "cited_by_count": 63,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17947552907418152903&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "MA Sol\u00eds-Prosser, A Arias, JJM Varga, L Reb\u00f3n\u2026\u00a0- Optics letters, 2013 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-38-22-4762"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 15 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17947552907418152903&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17947552907418152903"
+                },
+                "cited_by": {
+                    "total": "Cited by 63",
+                    "link": "https://scholar.google.com/scholar?cites=17947552907418152903&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=uazsiKkAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Using spatial light modulators to investigate the limitations of adaptive optics performance for the European Extremely Large Telescope",
+            "authors": [
+                "DC Malone"
+            ],
+            "abstract": "\u2026 numbers of segments and phase discontinuities. This will test \u2026 While DMDs are typically amplitude-only SLMs, they have \u2026 Phase-only modulation can be achieved by polarising all the \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "lOhZB87eaQIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://researchrepository.universityofgalway.ie/entities/publication/9cbea69a-edba-41ee-8254-d06ffc21ede9",
+            "pdf_url": "https://researchrepository.universityofgalway.ie/bitstreams/8a304dfe-7d76-4f94-8004-681186811c1b/download",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lOhZB87eaQIJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "DC Malone - 2024 - researchrepository\u00a0\u2026",
+            "resources": [
+                {
+                    "title": "universityofgalway.ie",
+                    "type": "PDF",
+                    "link": "https://researchrepository.universityofgalway.ie/bitstreams/8a304dfe-7d76-4f94-8004-681186811c1b/download"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lOhZB87eaQIJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Phase-aberration correction with dual liquid-crystal spatial light modulators",
+            "authors": [
+                "TL Kelly",
+                "J Munch"
+            ],
+            "abstract": "\u2026 for perfect phase-only modulation are phase modulation of at \u2026 Perfect amplitude-only modulation requires a high contrast \u2026 Slight discontinuities in the fringes were due to the less than \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Applied optics",
+            "id": "Fv6LKtoo4wIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-37-22-5184",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ao-37-22-5184",
+            "categories": [],
+            "cited_by_count": 38,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=208054925270973974&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TL Kelly, J Munch\u00a0- Applied optics, 1998 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ao-37-22-5184"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=208054925270973974&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "208054925270973974"
+                },
+                "cited_by": {
+                    "total": "Cited by 38",
+                    "link": "https://scholar.google.com/scholar?cites=208054925270973974&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Fv6LKtoo4wIJ:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Liquid-crystal spatial light modulators",
+            "authors": [
+                "A Tanone",
+                "S Jutamulia"
+            ],
+            "abstract": "\u2026 This application is required for the test of military and remote-\u2026 The first way is binary phase-only spatial light modulation, \u2026 thought of as phase-only or amplitude-only [as illustrated in \u2026",
+            "publication_year": "1998",
+            "publication_journal": "book",
+            "id": "r4dLadDZ4A8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=ql3_Ae6UIE0C&oi=fnd&pg=PA367&dq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&ots=O-LUvlxsgW&sig=RlvVshRKjYNQjXUhAcCZqZC3Gy0",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1144153794495088559&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Tanone, S Jutamulia - 1998 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=1144153794495088559&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:r4dLadDZ4A8J:scholar.google.com/&scioq=spatial+light+modulator+phase-only+amplitude-only+modulation+discontinuity+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

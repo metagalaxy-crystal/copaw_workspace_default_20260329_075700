@@ -1,0 +1,16 @@
+{
+  "slug": "qinyan-paper-search",
+  "name": "qinyan-paper-search",
+  "display_name": "沁言学术文献检索",
+  "version": "1.0.1",
+  "type": "prompt&scripts",
+  "author": "沁言学术",
+  "description": "支持从 Google Scholar、万方、PubMed、ArXiv 四大学术数据库检索文献。智能选择检索策略。",
+  "tags": [
+    "qinyan",
+    "沁言学术",
+    "search",
+    "paper"
+  ],
+  "update_url": "https://skill.qinyanai.com/api/v1/skills/qinyan-paper-search/version"
+}

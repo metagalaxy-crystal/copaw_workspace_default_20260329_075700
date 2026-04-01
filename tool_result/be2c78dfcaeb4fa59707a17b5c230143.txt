@@ -1,0 +1,740 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:48:10.786187
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"cavity mode\" \"quantum well\" coupling LED extraction efficiency model 2021 2022 2023 2024",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Recent advances in light outcoupling from quantum-dot light-emitting diodes",
+            "authors": [
+                "T Lee",
+                "M Kim",
+                "B Chun",
+                "G Park",
+                "S Yim",
+                "S Yu\u2026"
+            ],
+            "abstract": "\u2026 within the spherically symmetric potential well leads to unique \u2026 (c) Exciton\u2013polariton coupling by applying electric field to a \u2026 capture inside the cavity through advanced cavity designs. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "x9zgHyABwvsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.4c01617",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18141063486487190727&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "T Lee, M Kim, B Chun, G Park, S Yim, S Yu\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18141063486487190727&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18141063486487190727"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=18141063486487190727&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=0cgnGEAAAAAJ&hl=en&num=12&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum-Well-Embedded InGaN Quantum Dot Vertical-Cavity Surface-Emitting Laser and Its Photoelectric Performance",
+            "authors": [
+                "Z Hua",
+                "H Dong",
+                "Z Jia",
+                "W Jia",
+                "L Shang",
+                "B Xu"
+            ],
+            "abstract": "\u2026 -embedded QDs are optimized using PICS3D 2024 \u2026 they can have a strong coupling effect with the optical field and \u2026 the longitudinal mode spacing by designing the cavity length and \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "kZgSUsOfvKYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/3/276",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12014653567162030225&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "Z Hua, H Dong, Z Jia, W Jia, L Shang, B Xu\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/3/276"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12014653567162030225&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12014653567162030225"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=12014653567162030225&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:kZgSUsOfvKYJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ultrastrong Coupling of Si1\u2013xGex Parabolic Quantum Wells to Terahertz Microcavities",
+            "authors": [
+                "F Berkmann",
+                "T Venanzi",
+                "L Baldassarre\u2026"
+            ],
+            "abstract": "\u2026 K, in the linear-dichroism mode, and in transmission configuration \u2026 For the cavity design, we have chosen a square patch \u2026 grant PRIN 2022 \u201cStrong light\u2013matter coupling manipulation in \u2026",
+            "publication_year": "2024",
+            "publication_journal": "ACS \u2026",
+            "id": "T6zewtEVGlUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.4c00641",
+            "pdf_url": "https://iris.uniroma3.it/retrieve/14b380d7-25eb-4c4a-a83a-dcb188fb1622/ACS%20photonics%202024%20berkmann%20et%20al.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6132237833280072783&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "F Berkmann, T Venanzi, L Baldassarre\u2026\u00a0- ACS\u00a0\u2026, 2024 - ACS Publications",
+            "resources": [
+                {
+                    "title": "uniroma3.it",
+                    "type": "PDF",
+                    "link": "https://iris.uniroma3.it/retrieve/14b380d7-25eb-4c4a-a83a-dcb188fb1622/ACS%20photonics%202024%20berkmann%20et%20al.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6132237833280072783&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6132237833280072783"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=6132237833280072783&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:T6zewtEVGlUJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Colloidal synthesis and optical properties of heterostructured quantum wells",
+            "authors": [
+                "F I\u015f\u0131k"
+            ],
+            "abstract": "\u2026 a dimensionless constant dependent on the QD-cavity coupling. If we define \ud835\udc3a0 as \u2026 cavity modes where the gain exceeds the loss. The efficiency of a cavity is characterized by the cavity \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "lxsWoVRoDGMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://repository.bilkent.edu.tr/server/api/core/bitstreams/dba2c4fa-0e58-4cb6-95ad-47f29bbcf188/content",
+            "pdf_url": "https://repository.bilkent.edu.tr/server/api/core/bitstreams/dba2c4fa-0e58-4cb6-95ad-47f29bbcf188/content",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lxsWoVRoDGMJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "F I\u015f\u0131k - 2024 - repository.bilkent.edu.tr",
+            "resources": [
+                {
+                    "title": "bilkent.edu.tr",
+                    "type": "PDF",
+                    "link": "https://repository.bilkent.edu.tr/server/api/core/bitstreams/dba2c4fa-0e58-4cb6-95ad-47f29bbcf188/content"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7137194222164515735&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7137194222164515735"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lxsWoVRoDGMJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=7137194222164515735&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A hybrid single quantum dot coupled cavity on a CMOS-compatible SiC photonic chip for Purcell-enhanced deterministic single-photon emission",
+            "authors": [
+                "Y Zhu",
+                "R Liu",
+                "A Yi",
+                "X Wang",
+                "Y Qin",
+                "Z Zhao\u2026"
+            ],
+            "abstract": "\u2026 QDs in resonance with the cavity modes, thereby enhancing \u2026 features of single photons, like extraction efficiency 24,25,26 and \u2026 in a single chip could lead to advanced QPICs comprising \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Light: Science & \u2026",
+            "id": "HJqFHh8KvaIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-024-01676-y",
+            "pdf_url": "https://www.nature.com/articles/s41377-024-01676-y.pdf",
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11726540133514975772&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "Y Zhu, R Liu, A Yi, X Wang, Y Qin, Z Zhao\u2026\u00a0- Light: Science &\u00a0\u2026, 2025 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-024-01676-y.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11726540133514975772&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11726540133514975772"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=11726540133514975772&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HJqFHh8KvaIJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Co-design of III-nitride quantum dots and nanophotonic cavities for indistinguishable on-chip single-photon sources",
+            "authors": [
+                "M Kundu",
+                "MZ Baten",
+                "MA Islam"
+            ],
+            "abstract": "\u2026 coupled to a cavity, we evaluate the impact of QD-cavity \u2026 -$Q$ cavity modes and integrated extraction with a coupling \u2026 coupling, but where the III-nitride platform was limited to LED \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Express",
+            "id": "20Be5PwD2xYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-25-52035",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-25-52035&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:20Be5PwD2xYJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "M Kundu, MZ Baten, MA Islam\u00a0- Optics Express, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-25-52035&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1646914473432072411&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1646914473432072411"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:20Be5PwD2xYJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=1646914473432072411&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-power, high-wall-plug-efficiency quantum cascade lasers with high-brightness in continuous wave operation at 3\u2013300\u03bcm",
+            "authors": [
+                "M Razeghi",
+                "Y Bai",
+                "F Wang"
+            ],
+            "abstract": "\u2026 browser (or turn off compatibility mode in Internet Explorer). In \u2026 of semiconductor multiple quantum well heterostructures as \u2026 realization of a small coupled cavity resonator that acted as \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Light: Science & Applications",
+            "id": "AaG3dRwfgG0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-025-01935-6",
+            "pdf_url": "https://www.nature.com/articles/s41377-025-01935-6.pdf",
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "M Razeghi, Y Bai, F Wang\u00a0- Light: Science & Applications, 2025 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-025-01935-6.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7890340754247622913&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7890340754247622913"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AaG3dRwfgG0J:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Emergence of colloidal quantum well-based optoelectronics",
+            "authors": [
+                "W Fang",
+                "J Yu",
+                "S Liao",
+                "H Gao",
+                "X Li",
+                "B Liu"
+            ],
+            "abstract": "\u2026 manipulation led to the exploration of colloidal quantum well (\u2026 the EQE and light extraction efficiency, achieving an EQE of 18.1\u2026 nanobeam cavity to achieve high coupling efficiencies. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Cell Reports Physical Science",
+            "id": "7iEaIk3U_OUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(24)00185-1",
+            "pdf_url": "https://www.cell.com/cell-reports-physical-science/pdf/S2666-3864(24)00185-1.pdf",
+            "categories": [],
+            "cited_by_count": 12,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16572354156566290926&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "W Fang, J Yu, S Liao, H Gao, X Li, B Liu\u00a0- Cell Reports Physical Science, 2024 - cell.com",
+            "resources": [
+                {
+                    "title": "cell.comFull View",
+                    "type": "PDF",
+                    "link": "https://www.cell.com/cell-reports-physical-science/pdf/S2666-3864(24)00185-1.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16572354156566290926&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16572354156566290926"
+                },
+                "cited_by": {
+                    "total": "Cited by 12",
+                    "link": "https://scholar.google.com/scholar?cites=16572354156566290926&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7iEaIk3U_OUJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Photonic crystal-based emissive microstructures in III-V semiconductor thin films: light extraction and directivity control applied to micro-LED color conversion",
+            "authors": [
+                "A Ndiaye"
+            ],
+            "abstract": "\u2026 & fabrication as well as testing of new quantumwell based \u2026 -extracted photons to make several round trips in the cavity \u2026 derived from coupled-mode theory, the preceding SpE model, \u2026",
+            "publication_year": "2023",
+            "publication_journal": "book",
+            "id": "d1QikQsxp3oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://theses.hal.science/tel-04473707/",
+            "pdf_url": "https://theses.hal.science/tel-04473707/document",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8838086719487235191&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "A Ndiaye - 2023 - theses.hal.science",
+            "resources": [
+                {
+                    "title": "hal.science",
+                    "type": "PDF",
+                    "link": "https://theses.hal.science/tel-04473707/document"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8838086719487235191&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8838086719487235191"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=8838086719487235191&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:d1QikQsxp3oJ:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Effective-density-matrix approach for intersubband plasmons coupled to a cavity field: Electrical extraction and injection of intersubband polaritons",
+            "authors": [
+                "M Lagr\u00e9e",
+                "M Jeannin",
+                "G Quinchard",
+                "S Pes",
+                "A Evirgen\u2026"
+            ],
+            "abstract": "\u2026 , 034002 (2024) transition in doped semiconductor quantum wells (QWs) and a cavity mode, \u2026 in this work could lead to a quantitative evaluation of the electron-to-ISB polariton process \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Physical Review \u2026",
+            "id": "ohBcMgNBxx0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.21.034002",
+            "pdf_url": "https://arxiv.org/pdf/2307.05472",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2145755229450932386&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "M Lagr\u00e9e, M Jeannin, G Quinchard, S Pes, A Evirgen\u2026\u00a0- Physical Review\u00a0\u2026, 2024 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2307.05472"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2145755229450932386&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2145755229450932386"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=2145755229450932386&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ohBcMgNBxx0J:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced light extraction by optimizing near-infrared perovskite-based light emitting diode (PeLED)",
+            "authors": [
+                "N Tabibifar",
+                "M Eskandari",
+                "FA Boroumand",
+                "D Fathi\u2026"
+            ],
+            "abstract": "\u2026 browser (or turn off compatibility mode in Internet Explorer). In \u2026 efficiency 25 give a factor to make sure about how the LED \u2026 Indeed, each layer contributes to the generation of cavities, \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Scientific Reports",
+            "id": "vY2V19pX-tQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41598-024-80031-y",
+            "pdf_url": "https://www.nature.com/articles/s41598-024-80031-y.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15346675277649776061&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "N Tabibifar, M Eskandari, FA Boroumand, D Fathi\u2026\u00a0- Scientific Reports, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41598-024-80031-y.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15346675277649776061&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15346675277649776061"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=15346675277649776061&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=-jK7A6gAAAAJ&hl=en&num=12&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tunable multiresonant microcavity exciton-polaritons in colloidal quantum wells",
+            "authors": [
+                "N Vu Cam",
+                "MA Rahman",
+                "S Akhil",
+                "EG Durmusoglu\u2026"
+            ],
+            "abstract": "\u2026 the maxima of the electric field to ensure optimal coupling to the cavity mode (Figure 3a). \u2026 From the reflectivity dispersion, we extract the Rabi splitting to be \u210f\u03a9 R = 50 meV, and the \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Nano Letters",
+            "id": "5w0NjArDxJ4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5c00015",
+            "pdf_url": "https://ds.bilkent.edu.tr/wp-content/uploads/2025/06/NanoLett1_2025_HVD.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11440483403494657511&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "N Vu Cam, MA Rahman, S Akhil, EG Durmusoglu\u2026\u00a0- Nano Letters, 2025 - ACS Publications",
+            "resources": [
+                {
+                    "title": "bilkent.edu.tr",
+                    "type": "PDF",
+                    "link": "https://ds.bilkent.edu.tr/wp-content/uploads/2025/06/NanoLett1_2025_HVD.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11440483403494657511&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11440483403494657511"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=11440483403494657511&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:5w0NjArDxJ4J:scholar.google.com/&scioq=cavity+mode+quantum+well+coupling+LED+extraction+efficiency+model+2021+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

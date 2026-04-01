@@ -1,0 +1,62 @@
+# tool_name: grep_search
+# created_at: 2026-03-22T15:51:54.447489
+# ---
+active_skills/perplexity-search/SKILL.md:43:>    export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+active_skills/perplexity-search/SKILL.md:265:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+active_skills/perplexity-search/SKILL.md:422:> - `OPENROUTER_API_KEY`: Your OpenRouter API key
+active_skills/perplexity-search/references/openrouter_setup.md:65:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+active_skills/perplexity-search/references/openrouter_setup.md:71:> echo 'export OPENROUTER_API_KEY="sk-or-v1-your-key-here"' >> ~/.bashrc
+active_skills/perplexity-search/references/openrouter_setup.md:75:> echo 'export OPENROUTER_API_KEY="sk-or-v1-your-key-here"' >> ~/.zshrc
+active_skills/perplexity-search/references/openrouter_setup.md:81:> $env:OPENROUTER_API_KEY = "sk-or-v1-your-key-here"
+active_skills/perplexity-search/references/openrouter_setup.md:86:> [System.Environment]::SetEnvironmentVariable('OPENROUTER_API_KEY', 'sk-or-v1-your-key-here', 'User')
+active_skills/perplexity-search/references/openrouter_setup.md:96:> OPENROUTER_API_KEY=sk-or-v1-your-key-here
+active_skills/perplexity-search/references/openrouter_setup.md:120:> api_key = os.environ.get("OPENROUTER_API_KEY")
+active_skills/perplexity-search/references/openrouter_setup.md:159:> ✓ OPENROUTER_API_KEY is set (sk-or-v1-...xxxx)
+active_skills/perplexity-search/references/openrouter_setup.md:227:> echo $OPENROUTER_API_KEY
+active_skills/perplexity-search/references/openrouter_setup.md:230:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+active_skills/perplexity-search/references/openrouter_setup.md:306:> export OPENROUTER_API_KEY='sk-or-v1-project1-key'
+active_skills/perplexity-search/references/openrouter_setup.md:309:> export OPENROUTER_API_KEY='sk-or-v1-project2-key'
+active_skills/perplexity-search/references/openrouter_setup.md:449:> 4. Set `OPENROUTER_API_KEY` environment variable
+active_skills/perplexity-search/scripts/perplexity_search.py:12:>     - OpenRouter API key set in OPENROUTER_API_KEY environment variable
+active_skills/perplexity-search/scripts/perplexity_search.py:39:>     api_key = os.environ.get("OPENROUTER_API_KEY")
+active_skills/perplexity-search/scripts/perplexity_search.py:41:>         print("Error: OPENROUTER_API_KEY environment variable is not set.", file=sys.stderr)
+active_skills/perplexity-search/scripts/perplexity_search.py:45:>         print("   export OPENROUTER_API_KEY='your-api-key-here'", file=sys.stderr)
+active_skills/perplexity-search/scripts/perplexity_search.py:47:>         print("   OPENROUTER_API_KEY=your-api-key-here", file=sys.stderr)
+active_skills/perplexity-search/scripts/setup_env.py:40:>                     if not line.startswith('OPENROUTER_API_KEY=')
+active_skills/perplexity-search/scripts/setup_env.py:45:>             # Write existing content (excluding old OPENROUTER_API_KEY)
+active_skills/perplexity-search/scripts/setup_env.py:51:>             f.write(f'OPENROUTER_API_KEY={api_key}\n')
+active_skills/perplexity-search/scripts/setup_env.py:72:>     api_key = os.environ.get("OPENROUTER_API_KEY")
+active_skills/perplexity-search/scripts/setup_env.py:74:>         print("✗ OPENROUTER_API_KEY environment variable not set")
+active_skills/perplexity-search/scripts/setup_env.py:85:>         print(f"✓ OPENROUTER_API_KEY is set ({masked_key})")
+active_skills/perplexity-search/scripts/setup_env.py:157:>             print(f"   export OPENROUTER_API_KEY={args.api_key}")
+customized_skills/perplexity-search/SKILL.md:43:>    export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+customized_skills/perplexity-search/SKILL.md:265:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+customized_skills/perplexity-search/SKILL.md:422:> - `OPENROUTER_API_KEY`: Your OpenRouter API key
+customized_skills/perplexity-search/references/openrouter_setup.md:65:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+customized_skills/perplexity-search/references/openrouter_setup.md:71:> echo 'export OPENROUTER_API_KEY="sk-or-v1-your-key-here"' >> ~/.bashrc
+customized_skills/perplexity-search/references/openrouter_setup.md:75:> echo 'export OPENROUTER_API_KEY="sk-or-v1-your-key-here"' >> ~/.zshrc
+customized_skills/perplexity-search/references/openrouter_setup.md:81:> $env:OPENROUTER_API_KEY = "sk-or-v1-your-key-here"
+customized_skills/perplexity-search/references/openrouter_setup.md:86:> [System.Environment]::SetEnvironmentVariable('OPENROUTER_API_KEY', 'sk-or-v1-your-key-here', 'User')
+customized_skills/perplexity-search/references/openrouter_setup.md:96:> OPENROUTER_API_KEY=sk-or-v1-your-key-here
+customized_skills/perplexity-search/references/openrouter_setup.md:120:> api_key = os.environ.get("OPENROUTER_API_KEY")
+customized_skills/perplexity-search/references/openrouter_setup.md:159:> ✓ OPENROUTER_API_KEY is set (sk-or-v1-...xxxx)
+customized_skills/perplexity-search/references/openrouter_setup.md:227:> echo $OPENROUTER_API_KEY
+customized_skills/perplexity-search/references/openrouter_setup.md:230:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+customized_skills/perplexity-search/references/openrouter_setup.md:306:> export OPENROUTER_API_KEY='sk-or-v1-project1-key'
+customized_skills/perplexity-search/references/openrouter_setup.md:309:> export OPENROUTER_API_KEY='sk-or-v1-project2-key'
+customized_skills/perplexity-search/references/openrouter_setup.md:449:> 4. Set `OPENROUTER_API_KEY` environment variable
+customized_skills/perplexity-search/scripts/perplexity_search.py:12:>     - OpenRouter API key set in OPENROUTER_API_KEY environment variable
+customized_skills/perplexity-search/scripts/perplexity_search.py:39:>     api_key = os.environ.get("OPENROUTER_API_KEY")
+customized_skills/perplexity-search/scripts/perplexity_search.py:41:>         print("Error: OPENROUTER_API_KEY environment variable is not set.", file=sys.stderr)
+customized_skills/perplexity-search/scripts/perplexity_search.py:45:>         print("   export OPENROUTER_API_KEY='your-api-key-here'", file=sys.stderr)
+customized_skills/perplexity-search/scripts/perplexity_search.py:47:>         print("   OPENROUTER_API_KEY=your-api-key-here", file=sys.stderr)
+customized_skills/perplexity-search/scripts/setup_env.py:40:>                     if not line.startswith('OPENROUTER_API_KEY=')
+customized_skills/perplexity-search/scripts/setup_env.py:45:>             # Write existing content (excluding old OPENROUTER_API_KEY)
+customized_skills/perplexity-search/scripts/setup_env.py:51:>             f.write(f'OPENROUTER_API_KEY={api_key}\n')
+customized_skills/perplexity-search/scripts/setup_env.py:72:>     api_key = os.environ.get("OPENROUTER_API_KEY")
+customized_skills/perplexity-search/scripts/setup_env.py:74:>         print("✗ OPENROUTER_API_KEY environment variable not set")
+customized_skills/perplexity-search/scripts/setup_env.py:85:>         print(f"✓ OPENROUTER_API_KEY is set ({masked_key})")
+customized_skills/perplexity-search/scripts/setup_env.py:157:>             print(f"   export OPENROUTER_API_KEY={args.api_key}")
+tool_result/9e7a0cef00ac451cac900b511f2fac98.txt:46:>    export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+tool_result/9e7a0cef00ac451cac900b511f2fac98.txt:268:> export OPENROUTER_API_KEY='sk-or-v1-your-key-here'
+tool_result/9e7a0cef00ac451cac900b511f2fac98.txt:425:> - `OPENROUTER_API_KEY`: Your OpenRouter API key

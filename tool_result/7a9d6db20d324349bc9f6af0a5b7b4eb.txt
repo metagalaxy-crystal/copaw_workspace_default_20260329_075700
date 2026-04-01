@@ -1,0 +1,613 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:35:17.394879
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "RCLED output coupling efficiency spectral linewidth FWHM 10nm 2020 2021 2022",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based green resonant cavity light emitting diodes with different notch-filter-film structure DBRs",
+            "authors": [
+                "S Yang",
+                "M Ma",
+                "L Ying",
+                "Y Bu",
+                "Y Mei\u2026"
+            ],
+            "abstract": "\u2026 In this study, GaN-based green RCLEDs with narrow linewidths\u2026 nm and a wide linewidth of approximately 10 nm, which can be \u2026 The EL spectra with a larger FWHM ~28.1 nm had been \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "lH2gYwK_z1IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11429139/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1",
+            "displayed_link": "S Yang, M Ma, L Ying, Y Bu, Y Mei\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2026 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:lH2gYwK_z1IJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based resonant-cavity light-emitting diode towards a vertical-cavity surface-emitting laser",
+            "authors": [
+                "C Li",
+                "M Feng",
+                "J Liu",
+                "W Liu",
+                "X Sun",
+                "J Liu\u2026"
+            ],
+            "abstract": "\u2026 Under electrical injection condition, the FWHM of the RCLED emission peak was about 3.4 \u2026 , narrower linewidth, more stable peak wavelength, and higher output coupling efficiency[5, 6]\u2026",
+            "publication_year": "2024",
+            "publication_journal": "IEEE Journal of \u2026",
+            "id": "tMC0o-_uk_EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10697339/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17407519697728225460&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "C Li, M Feng, J Liu, W Liu, X Sun, J Liu\u2026\u00a0- IEEE Journal of\u00a0\u2026, 2024 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17407519697728225460&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17407519697728225460"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=17407519697728225460&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tMC0o-_uk_EJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Investigation of InGaN-based green micro-photonic-crystal-light-emitting-diodes with bottom, nanoporous, distributed Bragg reflectors",
+            "authors": [
+                "KB Hong",
+                "WT Huang",
+                "WC Hsu",
+                "CC Tu",
+                "HC Kuo"
+            ],
+            "abstract": "\u2026 nm green light with FWHM of about 10 nm and negligible blue-\u2026 cavity light-emitting diodes (RCLEDs) have attracted much \u2026 , higher directionality and narrower spectral linewidth [19,28]. \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Photonics",
+            "id": "tOJZLrEkBTwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/9/12/939",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4324903360564683444&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "KB Hong, WT Huang, WC Hsu, CC Tu, HC Kuo\u00a0- Photonics, 2022 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/9/12/939"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4324903360564683444&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4324903360564683444"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=4324903360564683444&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=I5Niz7YAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based resonant-cavity light-emitting diodes grown on Si",
+            "authors": [
+                "W Chen",
+                "M Feng",
+                "Y Tang",
+                "J Wang",
+                "J Liu",
+                "Q Sun",
+                "X Gao\u2026"
+            ],
+            "abstract": "\u2026 spectrum of the as-fabricated RCLED at an injection current of 7 mA. Compared with conventional LEDs, the FWHM of the EL spectrum \u2026 cavity mode with a linewidth of approximately 1 \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Nanomaterials",
+            "id": "30ch-QFH-hYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2079-4991/12/1/134",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1655713886812325855&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "W Chen, M Feng, Y Tang, J Wang, J Liu, Q Sun, X Gao\u2026\u00a0- Nanomaterials, 2021 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2079-4991/12/1/134"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1655713886812325855&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1655713886812325855"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=1655713886812325855&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:30ch-QFH-hYJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based Resonant Cavity LEDs Fabricated by Photo-Electrochemical Etching and Micro-Transfer Printing",
+            "authors": [
+                "H Chen",
+                "Z Li",
+                "M Lei",
+                "M Genc",
+                "L Meng",
+                "B Roycroft\u2026"
+            ],
+            "abstract": "\u2026 spectra of the two RCLEDs show a much narrower linewidth, \u2026 wavelength of ~450 nm, a 10-nm-thick Al0.25Ga0.75N electron \u2026 in both RCLEDs, the main peak FWHM of RCLEDDBR and \u2026",
+            "publication_year": "2025",
+            "publication_journal": "arXiv preprint arXiv \u2026",
+            "id": "1WHTlWkyR_UJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://arxiv.org/abs/2510.18507",
+            "pdf_url": "https://arxiv.org/pdf/2510.18507",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17674150691705414101&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "H Chen, Z Li, M Lei, M Genc, L Meng, B Roycroft\u2026\u00a0- arXiv preprint arXiv\u00a0\u2026, 2025 - arxiv.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2510.18507"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17674150691705414101&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17674150691705414101"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=17674150691705414101&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1WHTlWkyR_UJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based green resonant-cavity light-emitting diodes with Al mirror and copper plate",
+            "authors": [
+                "S Yang",
+                "H Xu",
+                "H Long",
+                "L Ying",
+                "R Luo",
+                "M Zhong",
+                "W Lu\u2026"
+            ],
+            "abstract": "\u2026 of the \u223c10 nm blueshift and \u223c5 nm spectral broadening [13] \u2026 GaN-based green vertical RCLED device with a relatively high \u2026 RCLED with an emission wavelength of 518 nm and FWHM \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Optics letters",
+            "id": "zCDKbAqFHeUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-47-11-2858",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ol-47-11-2858&seq=0",
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16509498088831459532&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "S Yang, H Xu, H Long, L Ying, R Luo, M Zhong, W Lu\u2026\u00a0- Optics letters, 2022 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ol-47-11-2858&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16509498088831459532&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16509498088831459532"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=16509498088831459532&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:zCDKbAqFHeUJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dual-wavelength switching in InGaN quantum dot micro-cavity light-emitting diodes",
+            "authors": [
+                "Y Mei",
+                "Y Chen",
+                "L Ying",
+                "A Tian",
+                "G Weng",
+                "L Hao",
+                "J Liu\u2026"
+            ],
+            "abstract": "\u2026 organized InGaN/GaN (2.5/10 nm) QDs with an average indium \u2026 a full width at half maximum (FWHM) of 45 nm. The large \u2026 of the fabricated InGaN QD RCLED. The right insert shows a 2\u00d7\u2026",
+            "publication_year": "2022",
+            "publication_journal": "Optics \u2026",
+            "id": "VsgYOPLxLSMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-30-15-27472",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-30-15-27472&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2534948187904985174&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Y Mei, Y Chen, L Ying, A Tian, G Weng, L Hao, J Liu\u2026\u00a0- Optics\u00a0\u2026, 2022 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-30-15-27472&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2534948187904985174&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2534948187904985174"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=2534948187904985174&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:VsgYOPLxLSMJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "Herein, we proposed a unique structural design for indium gallium nitride (InGaN) based blue resonant cavity micro-light-emitting diodes (RC-\u03bc-LEDs), focusing on the design, \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Perovskite-based light-emitting diodes",
+            "authors": [
+                "JW Simatupang",
+                "FM Simanjuntak",
+                "DJ Tyler"
+            ],
+            "abstract": "In this book chapter, we introduce and highlight the background of perovskites for photonic applications. The challenges and opportunities of two-dimensional (2D)/quasi-2D, three-\u2026",
+            "publication_year": "2023",
+            "publication_journal": "Perovskite Ceramics",
+            "id": "AbbK1bRmT8MJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/B9780323905862000164",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14073580287423067649&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "JW Simatupang, FM Simanjuntak, DJ Tyler\u00a0- Perovskite Ceramics, 2023 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14073580287423067649&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14073580287423067649"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=14073580287423067649&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AbbK1bRmT8MJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fabrication and characterisation of microcavity based III-nitride optoelectronics on a microscale",
+            "authors": [
+                "GM de Arriba"
+            ],
+            "abstract": "In this work, the design implementation, fabrication and characterisation on III-nitride microemitters with microcavity effects grown on c-plane sapphire are presented. Highly doped GaN \u2026",
+            "publication_year": "2022",
+            "publication_journal": "book",
+            "id": "ZTJmnOMyA0AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://etheses.whiterose.ac.uk/id/eprint/32591/",
+            "pdf_url": "https://etheses.whiterose.ac.uk/id/eprint/32591/1/thesis-Microcavity_Sheffield.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:ZTJmnOMyA0AJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1",
+            "displayed_link": "GM de Arriba - 2022 - etheses.whiterose.ac.uk",
+            "resources": [
+                {
+                    "title": "whiterose.ac.uk",
+                    "type": "PDF",
+                    "link": "https://etheses.whiterose.ac.uk/id/eprint/32591/1/thesis-Microcavity_Sheffield.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4612586396520428133&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4612586396520428133"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:ZTJmnOMyA0AJ:scholar.google.com/&scioq=RCLED+output+coupling+efficiency+spectral+linewidth+FWHM+10nm+2020+2021+2022&hl=en&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=4612586396520428133&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

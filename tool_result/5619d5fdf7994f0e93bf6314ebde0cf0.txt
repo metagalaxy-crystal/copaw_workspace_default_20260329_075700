@@ -1,0 +1,619 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:25:38.540237
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED efficiency droop low current operation power consumption",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Identifying the role of carrier overflow and injection current efficiency in a GaN-based micro-LED efficiency droop model",
+            "authors": [
+                "Y Liu",
+                "M Zhanghu",
+                "F Feng",
+                "Z Li",
+                "K Zhang",
+                "HS Kwok\u2026"
+            ],
+            "abstract": "\u2026 with the ABC model, we demonstrate the injection current efficiency droop. Furthermore, we observe that the efficiency droop is induced by injection current efficiency droop, with green \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Optics \u2026",
+            "id": "37Ye2w_u4ygJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-31-11-17557",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-31-11-17557&seq=0",
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2946460333098579679&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Y Liu, M Zhanghu, F Feng, Z Li, K Zhang, HS Kwok\u2026\u00a0- Optics\u00a0\u2026, 2023 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-31-11-17557&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2946460333098579679&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2946460333098579679"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=2946460333098579679&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=t3mcfk0AAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED technologies and applications: characteristics, fabrication, progress, and challenges",
+            "authors": [
+                "Z Chen",
+                "S Yan",
+                "C Danesh"
+            ],
+            "abstract": "\u2026 efficiency (EQE) and low power consumption of microLED are \u2026 saturated, the luminance of microLED could be higher than \u2026 current density due to the lower efficiency droop in microLED. \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Journal of Physics D: Applied Physics",
+            "id": "2Z254668rswJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6463/abcfe4/meta",
+            "pdf_url": "https://www.researchgate.net/profile/Cameron-Danesh/publication/348607458_Topical_Review_MicroLED_technologies_and_applications_characteristics_fabrication_progress_and_challenges/links/600744a1a6fdccdcb8688c65/Topical-Review-MicroLED-technologies-and-applications-characteristics-fabrication-progress-and-challenges.pdf",
+            "categories": [],
+            "cited_by_count": 369,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14748933289015877081&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Z Chen, S Yan, C Danesh\u00a0- Journal of Physics D: Applied Physics, 2021 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Cameron-Danesh/publication/348607458_Topical_Review_MicroLED_technologies_and_applications_characteristics_fabrication_progress_and_challenges/links/600744a1a6fdccdcb8688c65/Topical-Review-MicroLED-technologies-and-applications-characteristics-fabrication-progress-and-challenges.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14748933289015877081&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14748933289015877081"
+                },
+                "cited_by": {
+                    "total": "Cited by 369",
+                    "link": "https://scholar.google.com/scholar?cites=14748933289015877081&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2Z254668rswJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Size-dependent efficiency and efficiency droop of blue InGaN micro-light emitting diodes",
+            "authors": [
+                "P Tian",
+                "JJD McKendry",
+                "Z Gong",
+                "B Guilhabert\u2026"
+            ],
+            "abstract": "\u2026 efficiency and efficiency droop of \u03bcLEDs have been investigated. Our results show that at low injection current densities, the efficiency of \u2026 At higher injection current densities, the current \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "P6bA4Ih-6TcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/101/23/231110/1077696",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 354,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4028890468010993215&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "P Tian, JJD McKendry, Z Gong, B Guilhabert\u2026\u00a0- Applied Physics\u00a0\u2026, 2012 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/101/23/231110/1077696"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4028890468010993215&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4028890468010993215"
+                },
+                "cited_by": {
+                    "total": "Cited by 354",
+                    "link": "https://scholar.google.com/scholar?cites=4028890468010993215&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=oh_dk50AAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Efficiency droop in light\u2010emitting diodes: Challenges and countermeasures",
+            "authors": [
+                "J Cho",
+                "EF Schubert",
+                "JK Kim"
+            ],
+            "abstract": "\u2026 of droop, this article provides a summary of the present state of droop research, reviews currently discussed droop \u2026 developed theoretical model for the efficiency droop. In the theoretical \u2026",
+            "publication_year": "2013",
+            "publication_journal": "Laser & Photonics Reviews",
+            "id": "E2oiwO10NBkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.201200025",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 641,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1816205114216704531&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "J Cho, EF Schubert, JK Kim\u00a0- Laser & Photonics Reviews, 2013 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1816205114216704531&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1816205114216704531"
+                },
+                "cited_by": {
+                    "total": "Cited by 641",
+                    "link": "https://scholar.google.com/scholar?cites=1816205114216704531&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:E2oiwO10NBkJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Improving the power efficiency of micro-LED displays with optimized LED chip sizes",
+            "authors": [
+                "EL Hsiang",
+                "Z He",
+                "Y Huang",
+                "F Gou",
+                "YF Lan",
+                "ST Wu"
+            ],
+            "abstract": "\u2026 In this paper, we evaluate the power consumption of both types of micro-LED displays, \u2026 recombination velocity than InGaN, the efficiency drop of red micro-LED is more serious than the \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Crystals",
+            "id": "aE0m7xT8DOwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2073-4352/10/6/494",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 63,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17009247059513331048&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "EL Hsiang, Z He, Y Huang, F Gou, YF Lan, ST Wu\u00a0- Crystals, 2020 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2073-4352/10/6/494"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17009247059513331048&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17009247059513331048"
+                },
+                "cited_by": {
+                    "total": "Cited by 63",
+                    "link": "https://scholar.google.com/scholar?cites=17009247059513331048&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=l8kX4ugAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mini-LED, Micro-LED and OLED displays: present status and future perspectives",
+            "authors": [
+                "Y Huang",
+                "EL Hsiang",
+                "MY Deng",
+                "ST Wu"
+            ],
+            "abstract": "\u2026 performance of mLEDs, OLEDs and \u03bcLEDs according to the abovementioned criteria. In particular, we evaluate the power consumption \u2026 The lifetime degradation and efficiency droop \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Light: Science & Applications",
+            "id": "A-a3jdMzPXEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-020-0341-9",
+            "pdf_url": "https://www.nature.com/articles/s41377-020-0341-9.pdf",
+            "categories": [],
+            "cited_by_count": 1545,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8159735083573962243&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Y Huang, EL Hsiang, MY Deng, ST Wu\u00a0- Light: Science & Applications, 2020 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-020-0341-9.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8159735083573962243&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8159735083573962243"
+                },
+                "cited_by": {
+                    "total": "Cited by 1545",
+                    "link": "https://scholar.google.com/scholar?cites=8159735083573962243&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=jNiCmBQAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "The micro-LED roadmap: status quo and prospects",
+            "authors": [
+                "CC Lin",
+                "YR Wu",
+                "HC Kuo",
+                "MS Wong\u2026"
+            ],
+            "abstract": "\u2026 wavelengths or suppress the efficiency droop issues [37, 38]. TJs have been demonstrated by MBE, a hydrogen-free deposition method, and significant improvements in optical \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Journal of Physics \u2026",
+            "id": "Mqe-8wsTvtEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/pdf",
+            "categories": [],
+            "cited_by_count": 148,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15113538341556889394&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "CC Lin, YR Wu, HC Kuo, MS Wong\u2026\u00a0- Journal of Physics\u00a0\u2026, 2023 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.orgFull View",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15113538341556889394&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15113538341556889394"
+                },
+                "cited_by": {
+                    "total": "Cited by 148",
+                    "link": "https://scholar.google.com/scholar?cites=15113538341556889394&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Mqe-8wsTvtEJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "From large\u2010size to micro\u2010LEDs: scaling trends revealed by modeling",
+            "authors": [
+                "SS Konoplev",
+                "KA Bulashevich\u2026"
+            ],
+            "abstract": "\u2026 , as well as current crowding leading to enhanced efficiency droop in the regions of strong \u2026 and operating current density. Our study demonstrates that modelling of micro-LED operation \u2026",
+            "publication_year": "2018",
+            "publication_journal": "physica status solidi \u2026",
+            "id": "TpXAi9fEwToJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pssa.201700508",
+            "pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/pssa.201700508",
+            "categories": [],
+            "cited_by_count": 171,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4233881554746643790&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "SS Konoplev, KA Bulashevich\u2026\u00a0- physica status solidi\u00a0\u2026, 2018 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.comFull View",
+                    "type": "PDF",
+                    "link": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/pssa.201700508"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4233881554746643790&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4233881554746643790"
+                },
+                "cited_by": {
+                    "total": "Cited by 171",
+                    "link": "https://scholar.google.com/scholar?cites=4233881554746643790&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TpXAi9fEwToJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Designs of InGaN micro-LED structure for improving quantum efficiency at low current density",
+            "authors": [
+                "S Lu",
+                "J Li",
+                "K Huang",
+                "G Liu",
+                "Y Zhou",
+                "D Cai\u2026"
+            ],
+            "abstract": "\u2026 density, which is known as efficiency droop. The intrinsic mechanism of this behavior is related to the indirect Auger recombination at high injected carrier density [20]. As for the \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Nanoscale research \u2026",
+            "id": "J3tbRnXc8WoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-021-03557-4",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-021-03557-4.pdf",
+            "categories": [],
+            "cited_by_count": 90,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7706182833657314087&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "S Lu, J Li, K Huang, G Liu, Y Zhou, D Cai\u2026\u00a0- Nanoscale research\u00a0\u2026, 2021 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-021-03557-4.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7706182833657314087&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7706182833657314087"
+                },
+                "cited_by": {
+                    "total": "Cited by 90",
+                    "link": "https://scholar.google.com/scholar?cites=7706182833657314087&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:J3tbRnXc8WoJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro\u2010light emitting diode: from chips to applications",
+            "authors": [
+                "PJ Parbrook",
+                "B Corbett",
+                "J Han\u2026"
+            ],
+            "abstract": "\u2026 technology) underwent no efficiency drop with pixel size downscaling, \u2026 power consumption for practical use. A model was employed to assess the power consumption of micro-LED \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "1NokIicK2WAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202000133",
+            "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202000133",
+            "categories": [],
+            "cited_by_count": 281,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6978620260780137172&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "PJ Parbrook, B Corbett, J Han\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2021 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.com",
+                    "type": "PDF",
+                    "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.202000133"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6978620260780137172&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6978620260780137172"
+                },
+                "cited_by": {
+                    "total": "Cited by 281",
+                    "link": "https://scholar.google.com/scholar?cites=6978620260780137172&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1NokIicK2WAJ:scholar.google.com/&scioq=microLED+efficiency+droop+low+current+operation+power+consumption&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

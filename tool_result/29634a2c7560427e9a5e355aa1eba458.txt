@@ -1,0 +1,909 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:21.185394
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED beam divergence angle spectral width fiber coupling",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Theoretical analysis of fiber coupling and image transmission for flexible micro-LED near-eye displays",
+            "authors": [
+                "H Chen",
+                "Y Xue",
+                "J Xie",
+                "J Wu",
+                "Y Ye",
+                "S Xu",
+                "T Guo\u2026"
+            ],
+            "abstract": "\u2026 and pixel divergence angles require the \u2026 light emitted from adjacent micro-LED pixels strikes the fiber end face at an incident angle less than or equal to the fiber\u2019s maximum coupling \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "nP4TaAQDoW0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-5-7555",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "H Chen, Y Xue, J Xie, J Wu, Y Ye, S Xu, T Guo\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7899598538845453980"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High efficiency deep ultraviolet micro-LED and optical fiber coupling for low power charge management applications",
+            "authors": [
+                "Y Ruan",
+                "H Li",
+                "J Jia",
+                "Y Gu",
+                "Z Zhang",
+                "D Shen\u2026"
+            ],
+            "abstract": "\u2026 spectrum, light is partly emitted from the sidewalls, which means that the divergence angle of the DUV micro-LED \u2026 on the divergence angle, we conducted divergence angle tests for the \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics & Laser \u2026",
+            "id": "sCM12sd6DwEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399224013604",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=76414717466583984&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "Y Ruan, H Li, J Jia, Y Gu, Z Zhang, D Shen\u2026\u00a0- Optics & Laser\u00a0\u2026, 2025 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=76414717466583984&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "76414717466583984"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=76414717466583984&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sCM12sd6DwEJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fiber-coupling optical system for high-power and multi-wavelength diode laser bars oriented to integrated biomedical imaging systems",
+            "authors": [
+                "L Leggio",
+                "SB Gawali",
+                "D Gallego",
+                "B Wi\u015bniowski\u2026"
+            ],
+            "abstract": "\u2026 asymmetric beam profile emitted by such laser sources \u2026 beam shaping for efficient fiber coupling. In this work, we investigate a novel beam shaping technique to homogenize the beam \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Results in Optics",
+            "id": "n86dRHrBJFQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2666950121000481",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6063183729228893855&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Leggio, SB Gawali, D Gallego, B Wi\u015bniowski\u2026\u00a0- Results in Optics, 2021 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2666950121000481"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6063183729228893855&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6063183729228893855"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=6063183729228893855&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:n86dRHrBJFQJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Broadband beam collimation metasurface for full-color micro-LED displays",
+            "authors": [
+                "E Chen",
+                "Z Fan",
+                "K Zhang",
+                "C Huang",
+                "S Xu",
+                "Y Ye\u2026"
+            ],
+            "abstract": "\u2026 is the efficient light collimation across a wide spectrum range. \u2026 in a Lambertian distribution with a wide divergence angle \u2026 8-micron micro-LEDs, improving the coupling efficiency [23]. The \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics \u2026",
+            "id": "3gOkkz2HNGoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-6-10252",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-6-10252&seq=0",
+            "categories": [],
+            "cited_by_count": 56,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7652890365349069790&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Chen, Z Fan, K Zhang, C Huang, S Xu, Y Ye\u2026\u00a0- Optics\u00a0\u2026, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-6-10252&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7652890365349069790&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7652890365349069790"
+                },
+                "cited_by": {
+                    "total": "Cited by 56",
+                    "link": "https://scholar.google.com/scholar?cites=7652890365349069790&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3gOkkz2HNGoJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Parabolic microlensed optical fiber for coupling efficiency improvement in single mode fiber",
+            "authors": [
+                "Z Bouhafs",
+                "A Guessoum",
+                "A Guermat",
+                "D Bouaziz\u2026"
+            ],
+            "abstract": "\u2026 coupling between an optical fiber and other components be it a light source, a photodetector or another fiber, \u2026 to angular misalignment (Tilt). Aberrations remained the main reason for its \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Optics \u2026",
+            "id": "N-oB36ZRMa8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=optcon-1-5-1218",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=optcon-1-5-1218",
+            "categories": [],
+            "cited_by_count": 13,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12623961007644076599&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "Z Bouhafs, A Guessoum, A Guermat, D Bouaziz\u2026\u00a0- Optics\u00a0\u2026, 2022 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=optcon-1-5-1218"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12623961007644076599&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12623961007644076599"
+                },
+                "cited_by": {
+                    "total": "Cited by 13",
+                    "link": "https://scholar.google.com/scholar?cites=12623961007644076599&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:N-oB36ZRMa8J:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analytical calculation of the extraction efficiency of microcavity light-emitting diodes for display and fiber coupling applications",
+            "authors": [
+                "P Royo",
+                "RP Stanley",
+                "A Ilegems"
+            ],
+            "abstract": "\u2026 light emitted by the structure is assumed to be ideally collected by an optical fiber of numerical aperture (NA), then the collection angle \u2026 spectral cavity order and to the spectral width of \u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE Journal of selected \u2026",
+            "id": "GgvH-_Iw7tIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/999173/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15199139612586347290&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "P Royo, RP Stanley, A Ilegems\u00a0- IEEE Journal of selected\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15199139612586347290&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15199139612586347290"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=15199139612586347290&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:GgvH-_Iw7tIJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and optimization of a collimating lens for ultra-small \u00b5LED displays using FDTD simulation",
+            "authors": [
+                "S Zhang",
+                "S Chen",
+                "L Zhang",
+                "R Zhang",
+                "Y Gong\u2026"
+            ],
+            "abstract": "\u2026 Micro-LED (\u00b5LED) technology has emerged as a promising \u2026 because of the large divergence angle caused by strong sidewall \u2026 the two-dimensional angular spectra of all dipoles to \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics \u2026",
+            "id": "znmmJTclHWQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-26-46021",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-26-46021&seq=0",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7213963096902498766&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Zhang, S Chen, L Zhang, R Zhang, Y Gong\u2026\u00a0- Optics\u00a0\u2026, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-26-46021&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7213963096902498766&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7213963096902498766"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=7213963096902498766&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:znmmJTclHWQJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spectral narrowing and enhancement of directional emission of perovskite light emitting diode by microcavity",
+            "authors": [
+                "T Liu",
+                "C Yang",
+                "Z Fan",
+                "X Chen",
+                "Z Chen\u2026"
+            ],
+            "abstract": "\u2026 can produce narrower spectral width and enhanced \u2026 requires high light coupling efficiency, such as plastic optical fiber (POF\u2026 Besides, the intensity drops rapidly as the angular spectrum \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "SRaC1CuS5YMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202200091",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 22,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9504163305581844041&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Liu, C Yang, Z Fan, X Chen, Z Chen\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2022 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9504163305581844041&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9504163305581844041"
+                },
+                "cited_by": {
+                    "total": "Cited by 22",
+                    "link": "https://scholar.google.com/scholar?cites=9504163305581844041&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:SRaC1CuS5YMJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Far-UVC micro-LED arrays for efficient light extraction and fiber coupling",
+            "authors": [
+                "J Rass",
+                "M Guttmann",
+                "HK Cho",
+                "J Ruschel\u2026"
+            ],
+            "abstract": "\u2026 at large angles, a coupling efficiency into 1000 \u03bcm fibers above \u2026 Typical spectra at 50 mA for micro-LED arrays with different \u2026 coupling efficiency and collect as much of the divergent light \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "-bykN-25iaMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/127/16/161102/3368613",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11784154328483544313&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Rass, M Guttmann, HK Cho, J Ruschel\u2026\u00a0- Applied Physics\u00a0\u2026, 2025 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/127/16/161102/3368613"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11784154328483544313&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11784154328483544313"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=11784154328483544313&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:-bykN-25iaMJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle in resonant cavity micro-light-emitting diode using multilayer DBR and microlens structures",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "CW Sher",
+                "GR Lin\u2026"
+            ],
+            "abstract": "\u2026 directed light ensures better coupling into optical fibers or \u2026 as Micro-LED displays, the reduced divergence angle helps \u2026 a divergence angle of 78.7 and a narrow spectral width of 6.8 nm [\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Discover Nano",
+            "id": "mCsjagF2KfkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-025-04219-5",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, CW Sher, GR Lin\u2026\u00a0- Discover Nano, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17954011137936927640&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17954011137936927640"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mCsjagF2KfkJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Unidirectional air-side and substrate-side emission from GaN/InGaN microLEDs",
+            "authors": [
+                "R Chao",
+                "AM Quevedo",
+                "S Gee",
+                "WK Mills\u2026"
+            ],
+            "abstract": "\u2026 spread over a wide range of angles) originating from these dipoles introduce device cross-talk and complicate device-fiber coupling\u2026 momentum-resolved spectroscopy system, using an \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonic Fiber and \u2026",
+            "id": "k0a6aDLivZAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13608/1360803/Unidirectional-air-side-and-substrate-side-emission-from-GaN-InGaN/10.1117/12.3064030.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:k0a6aDLivZAJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "R Chao, AM Quevedo, S Gee, WK Mills\u2026\u00a0- Photonic Fiber and\u00a0\u2026, 2025 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10429741018193217171&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10429741018193217171"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:k0a6aDLivZAJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=ILuWuGwAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED/LED electro-optical integration techniques for non-display applications",
+            "authors": [
+                "V Kumar",
+                "I Kymissis"
+            ],
+            "abstract": "\u2026 in the UV-blue spectrum also makes microLEDs suitable for \u2026 operating the microLED, a plastic fiber for coupling the light, \u2026 the light inside the escape cone, defined by the critical angle, \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Applied physics reviews",
+            "id": "aKoeZDiA3wIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apr/article/10/2/021306/2887682",
+            "pdf_url": "https://pubs.aip.org/aip/apr/article-pdf/doi/10.1063/5.0125103/17179801/021306_1_5.0125103.am.pdf",
+            "categories": [],
+            "cited_by_count": 25,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=207025087568587368&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "V Kumar, I Kymissis\u00a0- Applied physics reviews, 2023 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apr/article-pdf/doi/10.1063/5.0125103/17179801/021306_1_5.0125103.am.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=207025087568587368&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "207025087568587368"
+                },
+                "cited_by": {
+                    "total": "Cited by 25",
+                    "link": "https://scholar.google.com/scholar?cites=207025087568587368&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aKoeZDiA3wIJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Numerical simulation of deep ultraviolet LED, micro-LED, and nano-LED with different emission wavelengths based on FDTD",
+            "authors": [
+                "J Jia",
+                "YD Ruan",
+                "Y Gu",
+                "Z Zhang",
+                "S Zhang",
+                "R Guo\u2026"
+            ],
+            "abstract": "\u2026 LEE and reduced divergence angles of small-size DUV micro-LEDs and nano-LEDs not only promote lower power consumption but also enable easier optical system coupling. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics \u2026",
+            "id": "Y0jjlv1i9WcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-32-13-22321",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-13-22321&seq=0",
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7491002396498413667&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Jia, YD Ruan, Y Gu, Z Zhang, S Zhang, R Guo\u2026\u00a0- Optics\u00a0\u2026, 2024 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-32-13-22321&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7491002396498413667&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7491002396498413667"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=7491002396498413667&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Y0jjlv1i9WcJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced emission efficiency and directionality in InGaN/GaN microLEDs laterally enclosed by distributed Bragg reflectors",
+            "authors": [
+                "R Chao",
+                "S Gee",
+                "AM Quevedo",
+                "WK Mills",
+                "T Tak\u2026"
+            ],
+            "abstract": "\u2026 angular profile [27] and significantly complicates applications involving narrow optical beams, such as the device-fiber coupling \u2026 position and emission spectra, as similar light output \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "wUfAvf6r8YUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-2-2037",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-2-2037&seq=0",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9651684587025221569&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "R Chao, S Gee, AM Quevedo, WK Mills, T Tak\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-2-2037&seq=0"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=9651684587025221569&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=ILuWuGwAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ultra-directional and high-efficiency \u00b5LEDs via gradient index filled micro-horn collimators",
+            "authors": [
+                "A Luce",
+                "R Alaee",
+                "A Abass"
+            ],
+            "abstract": "\u2026 only light at a particular solid angle \\(\\Gamma\\) is of interest, such as coupling into a fibre or \u2026 31.1: Invited paper: Monochromatic active matrix micro-led micro-displays with >5,000 dpi \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Scientific Reports",
+            "id": "Nvu--G87p_oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41598-026-39920-7",
+            "pdf_url": "https://www.nature.com/articles/s41598-026-39920-7_reference.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:Nvu--G87p_oJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "A Luce, R Alaee, A Abass\u00a0- Scientific Reports, 2026 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41598-026-39920-7_reference.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18061470182693337910&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18061470182693337910"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:Nvu--G87p_oJ:scholar.google.com/&scioq=microLED+beam+divergence+angle+spectral+width+fiber+coupling&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=18061470182693337910&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

@@ -1,0 +1,709 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:56.479782
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED quantum well position cavity mode resonance",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 /GaN multiple quantum wells (MQWs) \u2026 a resonant cavity. A passivation layer using atomic layer deposition (ALD) is adopted to reduce the leakage current from sidewall defects as well. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optoelectronic simulations of InGaN-based green micro-resonant cavity light-emitting diodes with staggered multiple quantum wells",
+            "authors": [
+                "TH Hsieh",
+                "WT Huang",
+                "KB Hong",
+                "TY Lee",
+                "YH Bai\u2026"
+            ],
+            "abstract": "\u2026 In a typical staggered quantum well structure, the InGaN quantum wells are positioned in a \u201cstaggered\u201d arrangement, which reduces the overall piezoelectric field in the quantum well \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Crystals",
+            "id": "X92ebO72L1sJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2073-4352/13/4/572",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6570741885241843039&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "TH Hsieh, WT Huang, KB Hong, TY Lee, YH Bai\u2026\u00a0- Crystals, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2073-4352/13/4/572"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6570741885241843039&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6570741885241843039"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=6570741885241843039&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:X92ebO72L1sJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Improvement in quantum efficiency of green GaN-based micro-LED by trapezoidal quantum well",
+            "authors": [
+                "C Zhang",
+                "Y Wu",
+                "B Xia",
+                "P Su",
+                "J Ma"
+            ],
+            "abstract": "\u2026 ) are size-dependent effects and low quantum efficiency, especially for green micro-LEDs. In this study, we propose to use a trapezoidal quantum well (QW) structure in GaN-based \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Journal of Luminescence",
+            "id": "9uzi13uj2QEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0022231323003605",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=133317416282418422&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "C Zhang, Y Wu, B Xia, P Su, J Ma\u00a0- Journal of Luminescence, 2023 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=133317416282418422&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "133317416282418422"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=133317416282418422&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9uzi13uj2QEJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based resonant cavity micro-LEDs for AR application",
+            "authors": [
+                "J Huang",
+                "M Tang",
+                "B Zhou",
+                "Z Liu",
+                "X Yi",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 the consistent performance of the cavity at different positions. \u2026 This shows that the FWHM of the EL spectrum for RC micro-LED \u2026 in RC micro-LED is enhanced at the resonant wavelength \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "TRLW700qaAEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/121/20/201104/2834500",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 51,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=101377505840468557&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "J Huang, M Tang, B Zhou, Z Liu, X Yi, J Wang\u2026\u00a0- Applied Physics\u00a0\u2026, 2022 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/121/20/201104/2834500"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=101377505840468557&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "101377505840468557"
+                },
+                "cited_by": {
+                    "total": "Cited by 51",
+                    "link": "https://scholar.google.com/scholar?cites=101377505840468557&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TRLW700qaAEJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Large Fabry-Perot cavity enhanced ultra-low current injection green micro-LEDs: A promising candidate for near-eye displays",
+            "authors": [
+                "C Lai",
+                "L Zheng",
+                "S Cai",
+                "M Wan",
+                "Y Dai",
+                "Y Sun",
+                "P Li\u2026"
+            ],
+            "abstract": "\u2026 adoption of large Fabry-Perot cavity, thus enhancing the optoelectronic performance of \u2026 micro-LED with thin p-GaN (190 MHz) could exhibit an increment of 18.7% than that of micro-LED \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics & Laser \u2026",
+            "id": "rLEra-I57o4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399226004482",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:rLEra-I57o4J:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "C Lai, L Zheng, S Cai, M Wan, Y Dai, Y Sun, P Li\u2026\u00a0- Optics & Laser\u00a0\u2026, 2026 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:rLEra-I57o4J:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High output power GaN-based green resonant-cavity light-emitting diodes with trapezoidal quantum wells",
+            "authors": [
+                "H Wu",
+                "H Li",
+                "SY Kuo",
+                "BY Chen",
+                "TC Lu\u2026"
+            ],
+            "abstract": "\u2026 To grow the graded quantum well, we turned on the In, Ga, and N sources for the entire quantum well \u2026 \u25e6 position exhibits three resonant modes. As the measuring angle increases, the \u2026",
+            "publication_year": "2020",
+            "publication_journal": "IEEE Transactions on \u2026",
+            "id": "o3IwXdYR280J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/9145812/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 30,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14833469410058990243&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "H Wu, H Li, SY Kuo, BY Chen, TC Lu\u2026\u00a0- IEEE Transactions on\u00a0\u2026, 2020 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14833469410058990243&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14833469410058990243"
+                },
+                "cited_by": {
+                    "total": "Cited by 30",
+                    "link": "https://scholar.google.com/scholar?cites=14833469410058990243&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:o3IwXdYR280J:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and simulation analysis of GaN-based resonant cavity micro-LED for display applications",
+            "authors": [
+                "P Cao",
+                "J Huang",
+                "H Zhan",
+                "H Yang",
+                "X Yi\u2026"
+            ],
+            "abstract": "\u2026 of ordinary Micro-LED and RC Micro-LED. Using TiO2/SiO2 \u2026 /GaN multiquantum well Micro-LED with emission wavelength \u2026 surface position of the medium layer 1 can be expressed as: \u2026",
+            "publication_year": "2023",
+            "publication_journal": "2023 20th China \u2026",
+            "id": "h5B8u5cHICgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10399652/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2891319309038817415&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "P Cao, J Huang, H Zhan, H Yang, X Yi\u2026\u00a0- 2023 20th China\u00a0\u2026, 2023 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=2891319309038817415&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:h5B8u5cHICgJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "The micro-LED roadmap: status quo and prospects",
+            "authors": [
+                "CC Lin",
+                "YR Wu",
+                "HC Kuo",
+                "MS Wong\u2026"
+            ],
+            "abstract": "\u2026 -based quantum wells for red and ultraviolet, can provide critical solutions to the micro-LED \u2026 if we cannot find an efficient way to accomplish the job. Higher the transfer yield, less the \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Journal of Physics \u2026",
+            "id": "Mqe-8wsTvtEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/pdf",
+            "categories": [],
+            "cited_by_count": 148,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15113538341556889394&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "CC Lin, YR Wu, HC Kuo, MS Wong\u2026\u00a0- Journal of Physics\u00a0\u2026, 2023 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.orgFull View",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/2515-7647/acf972/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15113538341556889394&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15113538341556889394"
+                },
+                "cited_by": {
+                    "total": "Cited by 148",
+                    "link": "https://scholar.google.com/scholar?cites=15113538341556889394&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Mqe-8wsTvtEJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Efficiently coupled microring circuit for on-chip cavity QED with trapped atoms",
+            "authors": [
+                "TH Chang",
+                "X Zhou",
+                "M Zhu",
+                "BM Fields\u2026"
+            ],
+            "abstract": "We present a complete fabrication study of an efficiently coupled microring optical circuit tailored for cavity quantum electrodynamics with trapped atoms. The microring structures are \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "psucZCvszHoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/117/17/174001/1061361",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8848707038991928230&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "TH Chang, X Zhou, M Zhu, BM Fields\u2026\u00a0- Applied Physics\u00a0\u2026, 2020 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/117/17/174001/1061361"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8848707038991928230&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8848707038991928230"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=8848707038991928230&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:psucZCvszHoJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design Consideration and Demonstration of Resonant-Cavity-Enhanced Quantum Dot Infrared Photodetectors in Mid-Infrared Wavelength Regime (3\u20135 )",
+            "authors": [
+                "T Asano",
+                "C Hu",
+                "Y Zhang",
+                "M Liu\u2026"
+            ],
+            "abstract": "\u2026 detector technologies such as quantum well infrared photodetectors \u2026 to tune cavity length; and (c) after resonant cavity formation by \u2026 the peak positions of cavity resonance. RC stands for \u2026",
+            "publication_year": "2010",
+            "publication_journal": "\u2026 journal of quantum \u2026",
+            "id": "OvOihlxKV8gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/5565360/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14436088891815686970&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "T Asano, C Hu, Y Zhang, M Liu\u2026\u00a0- \u2026\u00a0journal of quantum\u00a0\u2026, 2010 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14436088891815686970&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14436088891815686970"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=14436088891815686970&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:OvOihlxKV8gJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Radiative Recombination Enhancement of Single-Contact Micro-LEDs Driven by AC Power via Varying Pairs of Multiple Quantum Wells",
+            "authors": [
+                "G Li",
+                "L Wu",
+                "P Li",
+                "C Liu",
+                "J Yan",
+                "X Yang",
+                "Z Bi\u2026"
+            ],
+            "abstract": "\u2026 for Nano/Micro-LED pixels operated under conventional direct-current (DC) driving. \u2026 , the emission rate decreases progressively for quantum wells positioned farther from the p-side, with \u2026",
+            "publication_year": "2025",
+            "publication_journal": "ACS Applied \u2026",
+            "id": "r4E1bZFJh8wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsaelm.5c02155",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:r4E1bZFJh8wJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "G Li, L Wu, P Li, C Liu, J Yan, X Yang, Z Bi\u2026\u00a0- ACS Applied\u00a0\u2026, 2025 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:r4E1bZFJh8wJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical cavity effects in InGaN micro-light-emitting diodes with metallic coating",
+            "authors": [
+                "H Chen",
+                "H Fu",
+                "X Huang",
+                "Z Lu",
+                "X Zhang\u2026"
+            ],
+            "abstract": "\u2026 between the surface plasmon resonance frequency and the \u2026 location in the semiconductor region, while for the SP modes, \u2026 droop of semipolar ingan quantum well light-emitting diodes \u2026",
+            "publication_year": "2017",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "iRHF_W0JD9QJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/7896529/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/4563994/4814557/07896529.pdf",
+            "categories": [],
+            "cited_by_count": 11,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15280442428705018249&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "H Chen, H Fu, X Huang, Z Lu, X Zhang\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2017 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/4563994/4814557/07896529.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15280442428705018249&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15280442428705018249"
+                },
+                "cited_by": {
+                    "total": "Cited by 11",
+                    "link": "https://scholar.google.com/scholar?cites=15280442428705018249&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:iRHF_W0JD9QJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

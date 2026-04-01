@@ -1,0 +1,488 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:47:39.656200
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"extraction efficiency\" \"quantum well\" \"resonant cavity\" calculation formula model",
+    "results": {
+        "total": 8,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Microwave modeling and parameter extraction method for quantum-well lasers",
+            "authors": [
+                "J Gao"
+            ],
+            "abstract": "\u2026 of the microwave equivalent circuit model of high-speed quantumwell lasers for high-\u2026 above method, we present the extracted model parameters for a high-speed quantum-well \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Journal of lightwave technology",
+            "id": "XtgxDeRoCmMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=JLT-26-14-2245",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 12,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7136631888205174878&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "J Gao\u00a0- Journal of lightwave technology, 2008 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7136631888205174878&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7136631888205174878"
+                },
+                "cited_by": {
+                    "total": "Cited by 12",
+                    "link": "https://scholar.google.com/scholar?cites=7136631888205174878&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:XtgxDeRoCmMJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Modelling of Extraction Efficiency of GaN\u2010Based Resonant Cavity Light Emitting Diodes Emitting at 510 nm",
+            "authors": [
+                "A Shaw",
+                "T McCormack",
+                "AL Bradley\u2026"
+            ],
+            "abstract": "\u2026 /GaN quantum wells (QWs), we determine the optimum number of DBR mirror pairs for maximum extraction efficiency as \u2026 Model The model is based on the method, outlined in Ref. [9], of \u2026",
+            "publication_year": "2002",
+            "publication_journal": "\u2026 status solidi (a)",
+            "id": "xVV4eA5nCsAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/1521-396X(200207)192:1%3C103::AID-PSSA103%3E3.0.CO;2-F",
+            "pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/1521-396X%28200207%29192%3A1%3C103%3A%3AAID-PSSA103%3E3.0.CO%3B2-F",
+            "categories": [],
+            "cited_by_count": 11,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13837986116897625541&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "A Shaw, T McCormack, AL Bradley\u2026\u00a0- \u2026\u00a0status solidi (a), 2002 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.com",
+                    "type": "PDF",
+                    "link": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/1521-396X%28200207%29192%3A1%3C103%3A%3AAID-PSSA103%3E3.0.CO%3B2-F"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13837986116897625541&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13837986116897625541"
+                },
+                "cited_by": {
+                    "total": "Cited by 11",
+                    "link": "https://scholar.google.com/scholar?cites=13837986116897625541&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:xVV4eA5nCsAJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analysis of the optical extraction efficiency in gas-flow lasers with different types of resonator",
+            "authors": [
+                "BD Barmashenko",
+                "S Rosenwaks"
+            ],
+            "abstract": "\u2026 case of slow relaxation in cavity \u03c4 \u226b l res /U. In this case the Rigrod \u2026 extraction efficiency. For a chemical laser with a stable resonator \u03b7 extm is greater than that for the Rigrod model but \u2026",
+            "publication_year": "1996",
+            "publication_journal": "Applied optics",
+            "id": "eIIJXGsN22QJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-35-36-7091",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-35-36-7091&seq=0",
+            "categories": [],
+            "cited_by_count": 45,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7267417178449216120&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "BD Barmashenko, S Rosenwaks\u00a0- Applied optics, 1996 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-35-36-7091&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7267417178449216120&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7267417178449216120"
+                },
+                "cited_by": {
+                    "total": "Cited by 45",
+                    "link": "https://scholar.google.com/scholar?cites=7267417178449216120&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:eIIJXGsN22QJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant-cavity infrared detector with five-quantum-well absorber and 34% external quantum efficiency at 4 \u03bcm",
+            "authors": [
+                "CL Canedy",
+                "WW Bewley",
+                "CD Merritt",
+                "CS Kim",
+                "M Kim\u2026"
+            ],
+            "abstract": "\u2026 resonant-cavity infrared detectors with 34% external quantum efficiency at room temperature at the resonant \u2026 the absorber consists of only five quantum wells with a total thickness of 50 \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Optics express",
+            "id": "TCSNhOPpbmIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-27-3-3771",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-27-3-3771",
+            "categories": [],
+            "cited_by_count": 53,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7092863626545800268&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "CL Canedy, WW Bewley, CD Merritt, CS Kim, M Kim\u2026\u00a0- Optics express, 2019 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-27-3-3771"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7092863626545800268&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7092863626545800268"
+                },
+                "cited_by": {
+                    "total": "Cited by 53",
+                    "link": "https://scholar.google.com/scholar?cites=7092863626545800268&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TCSNhOPpbmIJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Simplified density-matrix model applied to three-well terahertz quantum cascade lasers",
+            "authors": [
+                "E Dupont",
+                "S Fathololoumi",
+                "HC Liu"
+            ],
+            "abstract": "\u2026 in a resonant phonon scattering based terahertz quantum \u2026 consisting of only a few quantum wells QWs, and therefore only \u2026 well and its two phonon wells for injection and extraction \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Physical Review B\u2014Condensed Matter \u2026",
+            "id": "v0-b-Ub0r9cJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.81.205311",
+            "pdf_url": "https://www.researchgate.net/profile/Emmanuel-Dupont/publication/230556800_Simplified_density-matrix_model_applied_to_three-well_terahertz_quantum_cascade_lasers/links/0deec51700fd244ddf000000/Simplified-density-matrix-model-applied-to-three-well-terahertz-quantum-cascade-lasers.pdf",
+            "categories": [],
+            "cited_by_count": 153,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15541909424751464383&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "E Dupont, S Fathololoumi, HC Liu\u00a0- Physical Review B\u2014Condensed Matter\u00a0\u2026, 2010 - APS",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Emmanuel-Dupont/publication/230556800_Simplified_density-matrix_model_applied_to_three-well_terahertz_quantum_cascade_lasers/links/0deec51700fd244ddf000000/Simplified-density-matrix-model-applied-to-three-well-terahertz-quantum-cascade-lasers.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15541909424751464383&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15541909424751464383"
+                },
+                "cited_by": {
+                    "total": "Cited by 153",
+                    "link": "https://scholar.google.com/scholar?cites=15541909424751464383&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:v0-b-Ub0r9cJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Efficient photon extraction from a quantum dot in a broad-band planar cavity antenna",
+            "authors": [
+                "Y Ma",
+                "PE Kremer",
+                "BD Gerardot"
+            ],
+            "abstract": "\u2026 the extraction efficiency is to have only one cavity mode, \u2026 the light is extracted using a single resonance mode, demonstrating \u2026 the calculated results from the analytical modeling method. \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "1DivkHp3Hj4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/115/2/023106/366835",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 43,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4476146447949969620&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "Y Ma, PE Kremer, BD Gerardot\u00a0- Journal of Applied Physics, 2014 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/115/2/023106/366835"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4476146447949969620&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4476146447949969620"
+                },
+                "cited_by": {
+                    "total": "Cited by 43",
+                    "link": "https://scholar.google.com/scholar?cites=4476146447949969620&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1DivkHp3Hj4J:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Cavity length effects on internal loss and quantum efficiency of multiquantum-well lasers",
+            "authors": [
+                "J Piprek",
+                "P Abraham",
+                "JE Bowers"
+            ],
+            "abstract": "\u2026 For the shortest device measured (L = 269 m), we extract i = \u2026 With larger number of quantum wells, numerical models are \u2026 quantum wells is computed based on the 4 4 kp method [8] \u2026",
+            "publication_year": "2002",
+            "publication_journal": "\u2026 Selected Topics in Quantum \u2026",
+            "id": "y3RLT_ttbckJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/788430/",
+            "pdf_url": "https://web.ece.ucsb.edu/uoeg/publications/papers/piprek99jstqe.pdf",
+            "categories": [],
+            "cited_by_count": 95,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14514378100219540683&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "J Piprek, P Abraham, JE Bowers\u00a0- \u2026\u00a0Selected Topics in Quantum\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ucsb.edu",
+                    "type": "PDF",
+                    "link": "https://web.ece.ucsb.edu/uoeg/publications/papers/piprek99jstqe.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14514378100219540683&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14514378100219540683"
+                },
+                "cited_by": {
+                    "total": "Cited by 95",
+                    "link": "https://scholar.google.com/scholar?cites=14514378100219540683&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:y3RLT_ttbckJ:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum-state extraction from high- cavities",
+            "authors": [
+                "M Khanbekyan",
+                "L Kn\u00f6ll",
+                "AA Semenov",
+                "W Vogel\u2026"
+            ],
+            "abstract": "\u2026 , a quantum state can be almost perfectly extracted after suffi\u2026 II the model is explained and the basic equations, including \u2026 nearly perfect extraction requires an extraction efficiency that \u2026",
+            "publication_year": "2004",
+            "publication_journal": "Physical Review A \u2026",
+            "id": "cVsr9XUTQY0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.69.043807",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/0308121",
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10178438030179392369&as_sdt=2005&sciodt=0,5&hl=en&num=8",
+            "displayed_link": "M Khanbekyan, L Kn\u00f6ll, AA Semenov, W Vogel\u2026\u00a0- Physical Review A\u00a0\u2026, 2004 - APS",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/0308121"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10178438030179392369&hl=en&num=8&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10178438030179392369"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=10178438030179392369&as_sdt=2005&sciodt=0,5&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:cVsr9XUTQY0J:scholar.google.com/&scioq=extraction+efficiency+quantum+well+resonant+cavity+calculation+formula+model&hl=en&num=8&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

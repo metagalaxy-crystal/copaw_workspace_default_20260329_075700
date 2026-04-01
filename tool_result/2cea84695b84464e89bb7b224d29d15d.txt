@@ -1,0 +1,67 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T19:27:26.522170
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "H Li microLED high speed chip-to-chip optical interconnect 2024 2025",
+    "results": {
+        "total": 1,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "High-speed chip-to-chip optical interconnect",
+            "authors": [
+                "KW Jelley",
+                "GT Valliath\u2026"
+            ],
+            "abstract": "An intraboard chip-to-chip optical interconnect has been demonstrated as a compatible and potentially manufacturable last step in the conventional multichip module process. Chip-to-chip optical communication at 1 Gb/s NRZ was achieved using an edge emitting laser, a flip-chip pin photodetector and a photodefined polymer optical waveguide.<>",
+            "publication_year": "2002",
+            "publication_journal": "IEEE photonics technology \u2026",
+            "id": "5sDl5Kmao90J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/163764/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 19,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15970778758066323686&as_sdt=5,31&sciodt=0,31&hl=en",
+            "displayed_link": "KW Jelley, GT Valliath\u2026\u00a0- IEEE photonics technology\u00a0\u2026, 2002 - ieeexplore.ieee.orgKW Jelley, GT Valliath, JW StaffordIEEE photonics technology letters, 2002\u2022ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15970778758066323686&hl=en&as_sdt=0,31&as_vis=1",
+                    "cluster_id": "15970778758066323686"
+                },
+                "cited_by": {
+                    "total": "Cited by 19",
+                    "link": "https://scholar.google.com/scholar?cites=15970778758066323686&as_sdt=5,31&sciodt=0,31&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:5sDl5Kmao90J:scholar.google.com/&scioq=H+Li+microLED+high+speed+chip-to-chip+optical+interconnect+2024+2025&hl=en&as_sdt=0,31&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

@@ -1,0 +1,713 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T00:05:40.964176
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "resonant cavity LED DBR distributed Bragg reflector materials AlGaAs GaAs dielectric mirror",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Design and fabrication of distributed Bragg reflectors for vertical-cavity surface-emitting lasers",
+            "authors": [
+                "HKH Choy"
+            ],
+            "abstract": "\u2026 of the distributed Bragg reflectors (DBRs) which serve as the \u2026 the aluminum content in an AlGaAs layer can reduce the \u2026 structure in the GaAs-A1GaAs DBRs and cavities, since the \u2026",
+            "publication_year": "1998",
+            "publication_journal": "book",
+            "id": "oJmssi-XFdYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dspace.mit.edu/bitstream/handle/1721.1/46169/40265128-MIT.pdf",
+            "pdf_url": "https://dspace.mit.edu/bitstream/handle/1721.1/46169/40265128-MIT.pdf",
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15426402329744415136&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "HKH Choy - 1998 - dspace.mit.edu",
+            "resources": [
+                {
+                    "title": "mit.edu",
+                    "type": "PDF",
+                    "link": "https://dspace.mit.edu/bitstream/handle/1721.1/46169/40265128-MIT.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15426402329744415136&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "15426402329744415136"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=15426402329744415136&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:oJmssi-XFdYJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "650 nm Resonant-cavity light-emitting diodes with dielectric distributed Bragg reflectors",
+            "authors": [
+                "PH Lei",
+                "CD Yang"
+            ],
+            "abstract": "\u2026 derivative of the distributed Bragg reflectors (DBRs) phase \u2026 /AlGaAs p-type DBR layers and (ix) a 0.01 \u03bcm p + -GaAs ohmic \u2026 coefficient for top DBR mirrors including p-type AlGaAs/AlAs \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Solid-state electronics",
+            "id": "u-9qNqMr6x0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0038110107002778",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2155864826619555771&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "PH Lei, CD Yang\u00a0- Solid-state electronics, 2008 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2155864826619555771&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "2155864826619555771"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=2155864826619555771&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:u-9qNqMr6x0J:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Distributed Bragg reflectors for GaN-based vertical-cavity surface-emitting lasers",
+            "authors": [
+                "C Zhang",
+                "R ElAfandy",
+                "J Han"
+            ],
+            "abstract": "\u2026 fabricating DBR mirrors as non-epitaxial or dielectric DBRs, \u2026 , epitaxial growth of AlGaAs/GaAs DBR mirrors was first \u2026 The low-reflectivity mirrors and a long cavity lead to a very \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Applied Sciences",
+            "id": "-Y4wmP28WsgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/9/8/1593",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 123,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14437059352855613177&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "C Zhang, R ElAfandy, J Han\u00a0- Applied Sciences, 2019 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/9/8/1593"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14437059352855613177&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "14437059352855613177"
+                },
+                "cited_by": {
+                    "total": "Cited by 123",
+                    "link": "https://scholar.google.com/scholar?cites=14437059352855613177&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:-Y4wmP28WsgJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Deposition and Characterization of Dielectric Distributed Bragg Reflectors",
+            "authors": [
+                "M Lapp"
+            ],
+            "abstract": "\u2026 type of mirror called a Distributed Bragg Reflector (DBR) is \u2026 could lead to more roughness at the surface of the thin-films. \u2026 the deposited DBRs would be affected for incidence from GaAs, \u2026",
+            "publication_year": "2016",
+            "publication_journal": "book",
+            "id": "fRUZ-hdddAUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://odr.chalmers.se/bitstreams/4ecd9d96-3568-404f-893c-13f510cdb0e0/download",
+            "pdf_url": "https://odr.chalmers.se/bitstreams/4ecd9d96-3568-404f-893c-13f510cdb0e0/download",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=393041425049654653&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "M Lapp - 2016 - odr.chalmers.se",
+            "resources": [
+                {
+                    "title": "chalmers.se",
+                    "type": "PDF",
+                    "link": "https://odr.chalmers.se/bitstreams/4ecd9d96-3568-404f-893c-13f510cdb0e0/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=393041425049654653&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "393041425049654653"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=393041425049654653&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:fRUZ-hdddAUJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Multifunctional metamorphic III-V distributed Bragg reflectors grown on Si substrate for resonant cavity surface emitting devices",
+            "authors": [
+                "T Laryn",
+                "RJ Chu",
+                "Y Kim",
+                "E Ju",
+                "C Ahn",
+                "HY Yu\u2026"
+            ],
+            "abstract": "\u2026 0.9 As/AlAs distributed Bragg reflectors (DBRs) on Si which \u2026 0.9 Ga 0.1 As DBR (denoted as AlGaAs DBR) integration on Si. \u2026 an open cavity is formed between the DBR and the GaAs/Air \u2026",
+            "publication_year": "2025",
+            "publication_journal": "PhotoniX",
+            "id": "YXKp14xmnXwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s43074-025-00180-9",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s43074-025-00180-9.pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8979445987146297953&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "T Laryn, RJ Chu, Y Kim, E Ju, C Ahn, HY Yu\u2026\u00a0- PhotoniX, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s43074-025-00180-9.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8979445987146297953&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "8979445987146297953"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=8979445987146297953&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=cAF4X8wAAAAJ&hl=en&num=12&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design of distributed bragg reflectors for green light-emitting devices based on quantum dots as emission layer",
+            "authors": [
+                "IE Shaaban",
+                "AS Samra",
+                "S Muhammad",
+                "S Wageh"
+            ],
+            "abstract": "\u2026 the use of a DBR as a bottom mirror; three DBRs labeled DBR1(\u2026 The cavity lengths of several resonance modes are given by \u2026 dielectric distributed Bragg reflector (DBR), and other metal \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Energies",
+            "id": "FrxBaUV9eEIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/1996-1073/15/3/1237",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4789715940780653590&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "IE Shaaban, AS Samra, S Muhammad, S Wageh\u00a0- Energies, 2022 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/1996-1073/15/3/1237"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4789715940780653590&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "4789715940780653590"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=4789715940780653590&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FrxBaUV9eEIJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based vertical-cavity surface-emitting lasers incorporating dielectric distributed Bragg reflectors",
+            "authors": [
+                "T Hamaguchi",
+                "H Nakajima",
+                "N Fuutagawa"
+            ],
+            "abstract": "\u2026 distributed Bragg reflectors (DBRs). This \u2026 AlGaAs DBR pairs can be grown in large numbers, which is required to achieve a reflectance close to 100%. In addition, GaAs-based materials \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Applied Sciences",
+            "id": "RriP-Ta2SRoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/9/4/733",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 25,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1894245465517439046&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "T Hamaguchi, H Nakajima, N Fuutagawa\u00a0- Applied Sciences, 2019 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/9/4/733"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1894245465517439046&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "1894245465517439046"
+                },
+                "cited_by": {
+                    "total": "Cited by 25",
+                    "link": "https://scholar.google.com/scholar?cites=1894245465517439046&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RriP-Ta2SRoJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Microcavity light emitting diodes in the visible red and near infrared wavelength range",
+            "authors": [
+                "R Joray"
+            ],
+            "abstract": "\u2026 -based distributed Bragg reflectors (DBRs) leads to a \u2026 LED, the so-called microcavity LED (MCLED) or resonant \u2026 For the AlGaAs/GaAs and the InGaAs/AlGaAs material system the \u2026",
+            "publication_year": "2005",
+            "publication_journal": "book",
+            "id": "9yailLW5G_cJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://infoscience.epfl.ch/entities/publication/19af1250-cab3-4fd5-b870-4ffd725cab11/files",
+            "pdf_url": "https://infoscience.epfl.ch/bitstreams/b58fe97d-3f8b-44ca-964e-f9e3267e737d/download",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17806029741273261815&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "R Joray - 2005 - infoscience.epfl.ch",
+            "resources": [
+                {
+                    "title": "epfl.ch",
+                    "type": "PDF",
+                    "link": "https://infoscience.epfl.ch/bitstreams/b58fe97d-3f8b-44ca-964e-f9e3267e737d/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17806029741273261815&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "17806029741273261815"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17806029741273261815&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9yailLW5G_cJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Recent progress in the growth of highly reflective nitride-based distributed Bragg reflectors and their use in microcavities",
+            "authors": [
+                "R Butt\u00e9",
+                "E Feltin",
+                "J Dorsaz",
+                "G Christmann\u2026"
+            ],
+            "abstract": "\u2026 DBRs to the more widely studied Al(Ga)N/(Al)GaN DBRs \u2026 first report on highly reflective GaAs/AlGaAs DBR50) and that \u2026 of AlInN/ GaN DBRs as already shown in AlGaAs-based DBRs.\u2026",
+            "publication_year": "2005",
+            "publication_journal": "Japanese journal of \u2026",
+            "id": "FuRyxeYXeDEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1143/JJAP.44.7207/meta",
+            "pdf_url": "https://scholar.archive.org/work/wtpwez2esrdf3bos5rlgfh6rsm/access/wayback/http://iopscience.iop.org/article/10.1143/JJAP.44.7207/pdf",
+            "categories": [],
+            "cited_by_count": 129,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3564625384986305558&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "R Butt\u00e9, E Feltin, J Dorsaz, G Christmann\u2026\u00a0- Japanese journal of\u00a0\u2026, 2005 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "archive.org",
+                    "type": "PDF",
+                    "link": "https://scholar.archive.org/work/wtpwez2esrdf3bos5rlgfh6rsm/access/wayback/http://iopscience.iop.org/article/10.1143/JJAP.44.7207/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3564625384986305558&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "3564625384986305558"
+                },
+                "cited_by": {
+                    "total": "Cited by 129",
+                    "link": "https://scholar.google.com/scholar?cites=3564625384986305558&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=Hld9e8UAAAAJ&hl=en&num=12&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based vertical-cavity surface-emitting lasers with AlInN/GaN distributed Bragg reflectors",
+            "authors": [
+                "T Takeuchi",
+                "S Kamiyama",
+                "M Iwaya\u2026"
+            ],
+            "abstract": "\u2026 semiconductor-based distributed Bragg reflectors (DBRs) consisting of n-type AlGaAs with a \u2026 AlGaAs/AlGaAs on a GaAs substrate is available. Coincidentally, AlAs is lattice-matched to \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Reports on Progress in \u2026",
+            "id": "Ih69eA01-tQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6633/aad3e9/meta",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 77,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15346637012194893346&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "T Takeuchi, S Kamiyama, M Iwaya\u2026\u00a0- Reports on Progress in\u00a0\u2026, 2019 - iopscience.iop.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15346637012194893346&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "15346637012194893346"
+                },
+                "cited_by": {
+                    "total": "Cited by 77",
+                    "link": "https://scholar.google.com/scholar?cites=15346637012194893346&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Ih69eA01-tQJ:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Distributed Bragg reflectors for vertical-cavity surface-emitting lasers",
+            "authors": [
+                "WG Breiland",
+                "AA Allerman",
+                "JF Klem",
+                "KE Waldrip"
+            ],
+            "abstract": "\u2026 The distributed Bragg reflector (DBR) is used primarily in \u2026 high-quality DBR mirrors that are possible in the AlGaAs material \u2026 DBR material is normally GaAs, and the low-index material is \u2026",
+            "publication_year": "2002",
+            "publication_journal": "MRS bulletin",
+            "id": "TYwBlnsflS0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1557/mrs2002.170",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3284566118894767181&as_sdt=5,44&sciodt=0,44&hl=en&num=12",
+            "displayed_link": "WG Breiland, AA Allerman, JF Klem, KE Waldrip\u00a0- MRS bulletin, 2002 - Springer",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3284566118894767181&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "3284566118894767181"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=3284566118894767181&as_sdt=5,44&sciodt=0,44&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TYwBlnsflS0J:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vertical cavity surface emitting laser based on gallium arsenide/air-gap distributed Bragg reflectors: From concept to working devices",
+            "authors": [
+                "Q Mo"
+            ],
+            "abstract": "\u2026 Dielectric DBRs usually require complicated current injection \u2026 work, GaAs/AlGaAs is chosen because it is a mature DBR \u2026 air-gap DBRs and eventually led to the demonstration of the first \u2026",
+            "publication_year": "2004",
+            "publication_journal": "book",
+            "id": "h2-U0va1XP4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.proquest.com/openview/6d5d1591200da7ffde3cfe144bba7d8d/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "pdf_url": "https://repositories.lib.utexas.edu/bitstreams/075db2d7-0ee8-46f0-a07c-a3dad8b478ad/download",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:h2-U0va1XP4J:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1",
+            "displayed_link": "Q Mo - 2004 - search.proquest.com",
+            "resources": [
+                {
+                    "title": "utexas.edu",
+                    "type": "PDF",
+                    "link": "https://repositories.lib.utexas.edu/bitstreams/075db2d7-0ee8-46f0-a07c-a3dad8b478ad/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18328724655190601607&hl=en&num=12&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "18328724655190601607"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:h2-U0va1XP4J:scholar.google.com/&scioq=resonant+cavity+LED+DBR+distributed+Bragg+reflector+materials+AlGaAs+GaAs+dielectric+mirror&hl=en&num=12&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=18328724655190601607&hl=en&num=12&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

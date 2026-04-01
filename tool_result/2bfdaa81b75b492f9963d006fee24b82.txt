@@ -1,0 +1,357 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T21:41:57.185678
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\u97e9\u56fd\u9ec4\u79b9\u9521 \u5e72\u7ec6\u80de \u9020\u5047 \u79d1\u7814\u4f26\u7406 \u6848\u4f8b",
+    "results": {
+        "total": 6,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "\u4e2d\u56fd\u79d1\u6280\u671f\u520a\u8981\u5b88\u536b\u79d1\u7814\u8bda\u4fe1\u548c\u5b66\u672f\u4f26\u7406\u7684\u751f\u547d\u7ebf",
+            "authors": [
+                "\u6731\u90a6\u82ac"
+            ],
+            "abstract": "\u2026 \u97e9\u56fd\u9ec4\u79b9\u9521\u56e0\u5b66\u672f\u4e0d\u7aef \u88ab\u5224\u5211,\u51fa\u72f1\u540e\u5374\u4e0e\u56fd\u5185\u535a\u96c5\u751f\u547d\u96c6\u56e2\u5408\u4f5c\u6210\u7acb\u8054 \u5408\u7814\u7a76\u4e2d\u5fc3,\u4e0e\u56fd\u5185\u4e00\u5bb6\u5e72\u7ec6\u80de\u2026 \u4e0d\u7aef\u884c\u4e3a,\u5bf9\u4e8e\u5b66\u672f\u4e0d\u7aef\u884c \u4e3a\u5e94\u5207\u5b9e\u505a\u5230\u201c\u96f6\u5bb9\u5fcd\u201d,\u5c24\u5176\u5bf9\u6709\u5e3d\u5b50,\u5f71\u54cd\u5927\u7684 \u5178\u578b\u6848\u4f8b.\u53e6\u4e00\u2026",
+            "publication_year": "2019",
+            "publication_journal": "\u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76",
+            "id": "Xshxk-i2iYEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=7585",
+            "pdf_url": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=7585",
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9334192812724439134&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "\u6731\u90a6\u82ac\u00a0- \u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76, 2019 - cjstp.cn",
+            "resources": [
+                {
+                    "title": "cjstp.cn",
+                    "type": "PDF",
+                    "link": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=7585"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9334192812724439134&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9334192812724439134"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=9334192812724439134&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Xshxk-i2iYEJ:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "\u5e72\u7ec6\u80de\u79fb\u690d\u5f15\u53d1\u7684\u4f26\u7406\u601d\u8003\u66a8\u89e3\u51b3\u4e4b\u9053",
+            "authors": [
+                "\u4efb\u6653\u660e\uff0c \u9ec4\u95ea\u95ea\uff0c \u9ad8\u709c"
+            ],
+            "abstract": "\u2026 \u5e72\u7ec6\u80de.\u53e6\u5916,\u5728\u201c\u81ea\u613f\u201d \u7684\u4f2a\u88c5\u4e0b,\u53ef\u80fd\u4f1a\u51fa\u73b0\u5375\u5b50\u5546\u54c1\u5316\u7684\u8d8b\u52bf,\u5982\u9ec4\u79b9 \u9521\u9020\u5047\u4e8b\u4ef6\u4e2d,\u97e9\u56fd\u7c73\u5179\u6885\u8fea\u533b\u9662\u4e3a\u9ec4\u79b9\u9521\u2026 \u4e0e\u6b64\u6765\u6e90\u76f8\u5173\u7684\u4f26\u7406\u95ee\u9898\u6709:\u4e3a\u7814\u7a76 \u76ee\u7684\u800c\u6350\u732e\u914d\u5b50\u4ea7\u751f\u80da\u80ce\u662f\u5426\u5408\u4e4e\u4f26\u7406\u9053\u5fb7\u2026",
+            "publication_year": "2012",
+            "publication_journal": "book",
+            "id": "5qg8zguLi38J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "http://clgsk.qks.cqut.edu.cn/CN/abstract/abstract2222.shtml",
+            "pdf_url": "http://clgsk.qks.cqut.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=2222",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9190592347400612070&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "\u4efb\u6653\u660e\uff0c \u9ec4\u95ea\u95ea\uff0c \u9ad8\u709c - 2012 - clgsk.qks.cqut.edu.cn",
+            "resources": [
+                {
+                    "title": "cqut.edu.cn",
+                    "type": "PDF",
+                    "link": "http://clgsk.qks.cqut.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=2222"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9190592347400612070&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9190592347400612070"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=9190592347400612070&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:5qg8zguLi38J:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "\u751f\u7269\u533b\u5b66\u7684\u53d1\u8868\u9053\u5fb7",
+            "authors": [
+                "\u94b1\u5bff\u521d"
+            ],
+            "abstract": "\u2026 \u4e8b\u5b9e\u4e0a,\u4f26\u7406\u95ee\u9898\u5df2\u4e0d\u53ea\u662f\u75c5 \u4eba,\u5fd7\u613f\u8005\u548c\u52a8\u7269\u7684\u6743\u5229\u548c\u4fdd\u62a4\u95ee\u9898,\u8fd9\u4e9b\u4ec5\u4ec5\u662f\u2026 \u6709\u4e0d\u5c11\u8fd9\u6837\u7684\u6848\u4f8b,\u5176\u5b9e\u9a8c\u7ed3\u679c\u662f\u62fc\u51d1\u51fa\u6765\u7684.\u6700\u51fa\u540d\u7684\u662f 20 \u4e16\u7eaa\u7f8e\u56fd\u7684\u5df4\u5c14\u7684\u6469\u6848\u548c2006 \u521d\u97e9\u56fd\u7684\u9ec4\u79b9\u9521\u5e72\u7ec6\u80de\u2026",
+            "publication_year": "2007",
+            "publication_journal": "\u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76",
+            "id": "gccMBymzUpgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cjstp.cn/CN/abstract/abstract3980.shtml",
+            "pdf_url": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=3980",
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10976032230648629121&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "\u94b1\u5bff\u521d\u00a0- \u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76, 2007 - cjstp.cn",
+            "resources": [
+                {
+                    "title": "cjstp.cn",
+                    "type": "PDF",
+                    "link": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=3980"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10976032230648629121&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10976032230648629121"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=10976032230648629121&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:gccMBymzUpgJ:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "\u4ece\u5e72\u7ec6\u80de\u7814\u7a76\u4e11\u95fb\u8c08\u79d1\u6280\u671f\u520a\u7684\u5c34\u5c2c",
+            "authors": [
+                "\u590f\u5e86\u6c11"
+            ],
+            "abstract": "\u2026 \u7814\u7a76\u7684\u8d28\u7591,\u6700\u521d\u8c34\u8d23\u7684\u662f\u4ed6\u5728\u5375\u5b50\u91c7\u96c6\u8fc7\u7a0b \u4e2d\u8fdd\u53cd\u4e86\u751f\u7269\u4f26\u7406\u2026 \u201c\u9ec4\u79b9\u9521\u9020\u5047\u4e8b\u4ef6\u201d\u662f\u56fd\u9645\u79d1\u6280\u754c\u8fd1\u5e74\u6765\u7f55\u89c1\u7684\u79d1\u7814\u9020 \u5047\u6848\u4f8b,\u5b83\u2026 ,\u64a4 \u9500\u97e9\u56fd\u9996\u5c14\u5927\u5b66\u79d1\u5b66\u5bb6\u9ec4\u79b9\u9521\u7b49\u4eba\u4e24\u7bc7\u88ab\u8ba4\u5b9a\u9020\u5047\u7684\u8bba\u6587, \u2026",
+            "publication_year": "2007",
+            "publication_journal": "\u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76",
+            "id": "La_gMw1bDX8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cjstp.cn/CN/Y2007/V18/I3/482",
+            "pdf_url": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=4124",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9155073729777151789&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "\u590f\u5e86\u6c11\u00a0- \u4e2d\u56fd\u79d1\u6280\u671f\u520a\u7814\u7a76, 2007 - cjstp.cn",
+            "resources": [
+                {
+                    "title": "cjstp.cn",
+                    "type": "PDF",
+                    "link": "https://www.cjstp.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=4124"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9155073729777151789&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9155073729777151789"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=9155073729777151789&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:La_gMw1bDX8J:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "\u56fd\u5916\u52a0\u5f3a\u79d1\u7814\u8bda\u4fe1\u5efa\u8bbe\u7684\u7ecf\u9a8c\u4e0e\u542f\u793a",
+            "authors": [
+                "\u8463\u5efa\u9f99\uff0c \u4efb\u6d2a\u6ce2"
+            ],
+            "abstract": "\u2026 \u97e9\u56fd\u9ec4\u79b9\u9521\u5e72\u7ec6\u80de\u7814\u7a76\u6b3a\u8bc8\u548c\u5a1c\u5a01\u533b\u5b66\u7814\u7a76\u4eba \u5458\u4f2a\u9020\u60a3\u8005\u4fe1\u606f\u2026 \u7814\u7a76\u884c\u4e3a, \u7814\u7a76\u4f26\u7406\u8303 \u7574\u7684\u6982\u5ff5\u8d8a\u6765\u8d8a\u591a\u5730\u88ab\u5f15\u5165\u79d1\u7814\u4e0d\u7aef\u884c\u4e3a\u7684\u2026 \u7684\u79d1\u7814\u4e0d\u7aef\u884c\u4e3a\u6848\u4f8b\u8f83\u5c11, \u4e5f\u6ca1 \u6709\u4ec0\u4e48\u592a\u4ee4\u4eba\u6ce8\u76ee\u7684\u6848\u4f8b\u66dd\u5149, \u2026",
+            "publication_year": "2007",
+            "publication_journal": "book",
+            "id": "TIXkTApcimoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nsfc.gov.cn/csc/20345/20348/pdf/2007/%E5%9B%BD%E5%A4%96%E5%8A%A0%E5%BC%BA%E7%A7%91%E7%A0%94%E8%AF%9A%E4%BF%A1%E5%BB%BA%E8%AE%BE%E7%9A%84%E7%BB%8F%E9%AA%8C%E4%B8%8E%E5%90%AF%E7%A4%BA.pdf",
+            "pdf_url": "https://www.nsfc.gov.cn/csc/20345/20348/pdf/2007/%E5%9B%BD%E5%A4%96%E5%8A%A0%E5%BC%BA%E7%A7%91%E7%A0%94%E8%AF%9A%E4%BF%A1%E5%BB%BA%E8%AE%BE%E7%9A%84%E7%BB%8F%E9%AA%8C%E4%B8%8E%E5%90%AF%E7%A4%BA.pdf",
+            "categories": [],
+            "cited_by_count": 41,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7677049714115904844&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "\u8463\u5efa\u9f99\uff0c \u4efb\u6d2a\u6ce2 - 2007 - nsfc.gov.cn",
+            "resources": [
+                {
+                    "title": "nsfc.gov.cn",
+                    "type": "PDF",
+                    "link": "https://www.nsfc.gov.cn/csc/20345/20348/pdf/2007/%E5%9B%BD%E5%A4%96%E5%8A%A0%E5%BC%BA%E7%A7%91%E7%A0%94%E8%AF%9A%E4%BF%A1%E5%BB%BA%E8%AE%BE%E7%9A%84%E7%BB%8F%E9%AA%8C%E4%B8%8E%E5%90%AF%E7%A4%BA.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7677049714115904844&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7677049714115904844"
+                },
+                "cited_by": {
+                    "total": "Cited by 41",
+                    "link": "https://scholar.google.com/scholar?cites=7677049714115904844&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TIXkTApcimoJ:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Biomedical Publication Ethics",
+            "authors": [
+                "Q ShouChu"
+            ],
+            "abstract": "\u2026 \u4e8b\u5b9e\u4e0a,\u4f26\u7406\u95ee\u9898\u5df2\u4e0d\u53ea\u662f\u75c5 \u4eba,\u5fd7\u613f\u8005\u548c\u52a8\u7269\u7684\u6743\u5229\u548c\u4fdd\u62a4\u95ee\u9898,\u8fd9\u4e9b\u4ec5\u4ec5\u662f\u2026 \u6709\u4e0d\u5c11\u8fd9\u6837\u7684\u6848\u4f8b,\u5176\u5b9e\u9a8c\u7ed3\u679c\u662f\u62fc\u51d1\u51fa\u6765\u7684.\u6700\u51fa\u540d\u7684\u662f 20 \u4e16\u7eaa\u7f8e\u56fd\u7684\u5df4\u5c14\u7684\u6469\u6848\u548c 2006 \u521d\u97e9\u56fd\u7684\u9ec4\u79b9\u9521\u5e72\u7ec6\u80de\u2026",
+            "publication_year": "2007",
+            "publication_journal": "Chinese Journal of Scientific and Technical Periodicals",
+            "id": "9dzb_HSWydsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.cjstp.cn/EN/Y2007/V18/I1/3",
+            "pdf_url": "https://www.cjstp.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=3980",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:9dzb_HSWydsJ:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1",
+            "displayed_link": "Q ShouChu\u00a0- Chinese Journal of Scientific and Technical Periodicals, 2007 - cjstp.cn",
+            "resources": [
+                {
+                    "title": "cjstp.cn",
+                    "type": "PDF",
+                    "link": "https://www.cjstp.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=3980"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:9dzb_HSWydsJ:scholar.google.com/&scioq=%E9%9F%A9%E5%9B%BD%E9%BB%84%E7%A6%B9%E9%94%A1+%E5%B9%B2%E7%BB%86%E8%83%9E+%E9%80%A0%E5%81%87+%E7%A7%91%E7%A0%94%E4%BC%A6%E7%90%86+%E6%A1%88%E4%BE%8B&hl=en&num=6&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

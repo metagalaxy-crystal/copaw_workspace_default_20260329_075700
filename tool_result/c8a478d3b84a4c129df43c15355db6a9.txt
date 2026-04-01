@@ -1,0 +1,590 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:44:24.493590
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "femtosecond pulse shaping spatial light modulator phase amplitude modulation frequency domain",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping using spatial light modulators",
+            "authors": [
+                "AM Weiner"
+            ],
+            "abstract": "\u2026 approach is described most naturally by means of this frequency domain point of view. \u2026 SLM can be calibrated by measuring its amplitude modulation response as a function of voltage, \u2026",
+            "publication_year": "2000",
+            "publication_journal": "Review of scientific instruments",
+            "id": "UBVAqZ1GlZgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/rsi/article-abstract/71/5/1929/436146",
+            "pdf_url": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 3165,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "AM Weiner\u00a0- Review of scientific instruments, 2000 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/rsi/article-pdf/71/5/1929/19187334/1929_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10994771708258293072&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10994771708258293072"
+                },
+                "cited_by": {
+                    "total": "Cited by 3165",
+                    "link": "https://scholar.google.com/scholar?cites=10994771708258293072&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UBVAqZ1GlZgJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Phase and amplitude pulse shaping with two-dimensional phase-only spatial light modulators",
+            "authors": [
+                "E Frumker",
+                "Y Silberberg"
+            ],
+            "abstract": "\u2026 , phase, and amplitude femtosecond pulse shaper based on \u2026 -crystal (LC) spatial light modulator (SLM). A new zero-order \u2026 only phase but also independent amplitude modulation \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Journal of the Optical Society of America B",
+            "id": "77bHtyjcn2AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=josab-24-12-2940",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=josab-24-12-2940&seq=0",
+            "categories": [],
+            "cited_by_count": 106,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6962525616378197743&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "E Frumker, Y Silberberg\u00a0- Journal of the Optical Society of America B, 2007 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=josab-24-12-2940&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6962525616378197743&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6962525616378197743"
+                },
+                "cited_by": {
+                    "total": "Cited by 106",
+                    "link": "https://scholar.google.com/scholar?cites=6962525616378197743&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:77bHtyjcn2AJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping using a two-dimensional liquid-crystal spatial light modulator",
+            "authors": [
+                "E Frumker",
+                "Y Silberberg"
+            ],
+            "abstract": "\u2026 scanning femtosecond pulse shaper based on a two-dimensional liquid crystal on a silicon spatial light modulator (\u2026 The parasitic amplitude modulation did not exceed 4% over the entire \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Optics letters",
+            "id": "xOfi5YTmhY4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-32-11-1384",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-32-11-1384",
+            "categories": [],
+            "cited_by_count": 114,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10269867983755208644&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "E Frumker, Y Silberberg\u00a0- Optics letters, 2007 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-32-11-1384"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 16 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10269867983755208644&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10269867983755208644"
+                },
+                "cited_by": {
+                    "total": "Cited by 114",
+                    "link": "https://scholar.google.com/scholar?cites=10269867983755208644&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:xOfi5YTmhY4J:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Two-dimensional phase-only spatial light modulators for dynamic phase and amplitude pulse shaping",
+            "authors": [
+                "E Frumker",
+                "Y Silberberg"
+            ],
+            "abstract": "\u2026 crystal spatial light modulator (SLM) for femtosecond pulse shaping. Novel shaping schemes \u2026 , we will achieve not only phase but also independent amplitude modulation control for the \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Journal of Modern Optics",
+            "id": "8hv2f3z_Z3wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.tandfonline.com/doi/abs/10.1080/09500340903199913",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8964414493492124658&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "E Frumker, Y Silberberg\u00a0- Journal of Modern Optics, 2009 - Taylor & Francis",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8964414493492124658&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8964414493492124658"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=8964414493492124658&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8hv2f3z_Z3wJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Review on principal and applications of temporal and spatial beam shaping for ultrafast pulsed laser",
+            "authors": [
+                "JH Kim",
+                "HW Choi"
+            ],
+            "abstract": "\u2026 coherence length in the frequency domain. This property allows \u2026 spatial light modulator with 6.3 kHz pulse-to-pulse spatial \u2026 pulse shaping technique utilizes spectral phase modulation \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Photonics",
+            "id": "pYUvtAEc0IwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/11/12/1140",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10146640754109285797&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "JH Kim, HW Choi\u00a0- Photonics, 2024 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/11/12/1140"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10146640754109285797&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10146640754109285797"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=10146640754109285797&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:pYUvtAEc0IwJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Programmable phase and amplitude femtosecond pulse shaping",
+            "authors": [
+                "MM Wefers",
+                "KA Nelson"
+            ],
+            "abstract": "\u2026 of programmable femtosecond pulse shaping that manipulates both temporal amplitude and phase. With two commercially available liquid-crystal spatial light modulators, our setup \u2026",
+            "publication_year": "1993",
+            "publication_journal": "Optics letters",
+            "id": "EALA1XsWtr8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-18-23-2032",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-18-23-2032",
+            "categories": [],
+            "cited_by_count": 270,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13814253628128494096&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "MM Wefers, KA Nelson\u00a0- Optics letters, 1993 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-18-23-2032"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13814253628128494096&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13814253628128494096"
+                },
+                "cited_by": {
+                    "total": "Cited by 270",
+                    "link": "https://scholar.google.com/scholar?cites=13814253628128494096&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:EALA1XsWtr8J:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-resolution, ultrafast laser pulse shaping and its applications",
+            "authors": [
+                "JX Tull",
+                "MA Dugan",
+                "WS Warren"
+            ],
+            "abstract": "\u2026 a spatial light modulator can alter the spectrum. When the \u2026 of pixels of amplitude modulation for the spatial pulse shaper is \u2026 Since linear phase in the frequency domain only results in a \u2026",
+            "publication_year": "1997",
+            "publication_journal": "Advances in magnetic and optical \u2026",
+            "id": "UxmCa6rC2JcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S1057273297800022",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 133,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10941709331900537171&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "JX Tull, MA Dugan, WS Warren\u00a0- Advances in magnetic and optical\u00a0\u2026, 1997 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10941709331900537171&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10941709331900537171"
+                },
+                "cited_by": {
+                    "total": "Cited by 133",
+                    "link": "https://scholar.google.com/scholar?cites=10941709331900537171&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UxmCa6rC2JcJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Intense femtosecond pulse shaping using a fused-silica spatial light modulator",
+            "authors": [
+                "Y Oishi",
+                "A Suda",
+                "F Kannari",
+                "K Midorikawa"
+            ],
+            "abstract": "\u2026 of a setup of a pulse shaper to be used for high-power femtosecond lasers. The pulse shaper is constructed from a high-damage threshold fused-silica spatial light modulator and a 4-f \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Optics communications",
+            "id": "Di4QJ0MlBtYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030401806009035",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15422054944325250574&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Y Oishi, A Suda, F Kannari, K Midorikawa\u00a0- Optics communications, 2007 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15422054944325250574&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15422054944325250574"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=15422054944325250574&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Di4QJ0MlBtYJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-precision laser beam shaping using a binary-amplitude spatial light modulator",
+            "authors": [
+                "J Liang",
+                "RN Kohn Jr",
+                "MF Becker",
+                "DJ Heinzen"
+            ],
+            "abstract": "\u2026 laser beam shaping by using a binary-amplitude spatial light modulator, a \u2026 frequency domain digital filter whose cutoff frequency was equal to the cutoff frequency of the pinhole spatial \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Applied optics",
+            "id": "RJDNv1ym3hEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-49-8-1323",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0",
+            "categories": [],
+            "cited_by_count": 102,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "J Liang, RN Kohn Jr, MF Becker, DJ Heinzen\u00a0- Applied optics, 2010 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-49-8-1323&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1287649460759662660&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1287649460759662660"
+                },
+                "cited_by": {
+                    "total": "Cited by 102",
+                    "link": "https://scholar.google.com/scholar?cites=1287649460759662660&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RJDNv1ym3hEJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Femtosecond pulse shaping for synthesis, processing, and time-to-space conversion of ultrafast optical waveforms",
+            "authors": [
+                "AM Weiner",
+                "AM Kan'an"
+            ],
+            "abstract": "\u2026 by parallel modulation in the frequency domain, which is \u2026 AM Weiner, \u201cA femtosecond pulse shaping apparatus containing microlens arrays for use with pixellated spatial light modulators\u2026",
+            "publication_year": "1998",
+            "publication_journal": "IEEE Journal of Selected Topics in \u2026",
+            "id": "kCnMb9MnkzYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/686738/",
+            "pdf_url": "https://www.researchgate.net/profile/Menna-Ayman-14/publication/3408769_Femtosecond_pulse_shaping_for_synthesis_processing_and_time-to-space_conversion_of_ultrafast_optical_waveforms/links/649b83c5b9ed6874a5df2012/Femtosecond-pulse-shaping-for-synthesis-processing-and-time-to-space-conversion-of-ultrafast-optical-waveforms.pdf",
+            "categories": [],
+            "cited_by_count": 122,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3932530688691808656&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "AM Weiner, AM Kan'an\u00a0- IEEE Journal of Selected Topics in\u00a0\u2026, 1998 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Menna-Ayman-14/publication/3408769_Femtosecond_pulse_shaping_for_synthesis_processing_and_time-to-space_conversion_of_ultrafast_optical_waveforms/links/649b83c5b9ed6874a5df2012/Femtosecond-pulse-shaping-for-synthesis-processing-and-time-to-space-conversion-of-ultrafast-optical-waveforms.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3932530688691808656&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3932530688691808656"
+                },
+                "cited_by": {
+                    "total": "Cited by 122",
+                    "link": "https://scholar.google.com/scholar?cites=3932530688691808656&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:kCnMb9MnkzYJ:scholar.google.com/&scioq=femtosecond+pulse+shaping+spatial+light+modulator+phase+amplitude+modulation+frequency+domain&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

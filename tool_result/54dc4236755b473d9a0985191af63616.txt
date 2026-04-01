@@ -1,0 +1,582 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T21:19:54.081754
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"staggered quantum well\" InGaN GaN LED efficiency non-radiative recombination 2021 2022 2023 2024",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "materials-driven efficiency limits in light-emitting diodes: defects, carrier dynamics, and structure\u2013property relationships",
+            "authors": [
+                "N Mustapha",
+                "M Hjiri"
+            ],
+            "abstract": "\u2026 shaping carrier confinement and recombination efficiency. Device \u2026 as GaN, InGaN, and AlGaN, this process is highly efficient \u2026 quantum well designs is therefore a central strategy in LED \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Materials Science",
+            "id": "s-3uHop7izIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s10853-026-12594-2",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:s-3uHop7izIJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "N Mustapha, M Hjiri\u00a0- Journal of Materials Science, 2026 - Springer",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:s-3uHop7izIJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Luminous efficiency of InGaN/GaN-based green micro-LED improved by n-side graded quantum wells",
+            "authors": [
+                "Z Wang",
+                "H Liu",
+                "D Yang",
+                "L Bao"
+            ],
+            "abstract": "\u2026 quantum wells (QWs) [12], graded QWs [13,14], staggered QWs [\u2026 In this study, a quantum well structure with n-side graded \u2026 -LED device, which reduces the non-radiative recombination \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Letters",
+            "id": "d-9CD09OKe4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-50-8-2614",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-50-8-2614",
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17161333956537413495&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Z Wang, H Liu, D Yang, L Bao\u00a0- Optics Letters, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-50-8-2614"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17161333956537413495&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "17161333956537413495"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=17161333956537413495&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:d-9CD09OKe4J:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design optimization of III\u2013V \u00b5LEDs: a review of computational modeling and simulation techniques for performance enhancement",
+            "authors": [
+                "S Ali",
+                "M Usman"
+            ],
+            "abstract": "\u2026 By comparing advanced designs such as optimized quantum wells/\u2026 large-surface LEDs, which exceed 200 \u00b5m in size; mini-LEDs, \u2026 non-radiative recombination, which reduces quantum \u2026",
+            "publication_year": "2025",
+            "publication_journal": "The European Physical Journal Plus",
+            "id": "hZoUyzRzb90J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1140/epjp/s13360-025-06948-z",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:hZoUyzRzb90J:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "S Ali, M Usman\u00a0- The European Physical Journal Plus, 2025 - Springer",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15956098675379575429&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "15956098675379575429"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:hZoUyzRzb90J:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=15956098675379575429&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-performance type-II InGaN-ZnGeN2-InGaN/GaN multiple quantum well blue LEDs: design and analysis",
+            "authors": [
+                "H Karan",
+                "A Biswas"
+            ],
+            "abstract": "\u2026 the LED's active region [6], non-radiative Auger recombination [\u2026 InGaN/GaN-based type-I LEDs is the reduction in efficiency \u2026 These include staggered InGaN quantum wells (QWs) [15, 16\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Physica Scripta",
+            "id": "JWhY8jkErS4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1402-4896/adc845/meta",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3363349143641155621&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "H Karan, A Biswas\u00a0- Physica Scripta, 2025 - iopscience.iop.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3363349143641155621&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "3363349143641155621"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=3363349143641155621&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JWhY8jkErS4J:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mitigating sidewall damage effects in GaN-based multi-quantum-well micro-LEDs prepared by top-down fabrication",
+            "authors": [
+                "IH Lee",
+                "AY Polyakov",
+                "TH Kim",
+                "YH Cho\u2026"
+            ],
+            "abstract": "\u2026 efficiency white LEDs light sources based on converting blue \u2026 totally suppressed non-radiative recombination caused by \u2026 -1 eV in GaN barriers to EC-0.7 eV in InGaN quantum wells. \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Physics D \u2026",
+            "id": "oAtWkZmv24wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae553e/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae553e/pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:oAtWkZmv24wJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "IH Lee, AY Polyakov, TH Kim, YH Cho\u2026\u00a0- Journal of Physics D\u00a0\u2026, 2026 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.org",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/1361-6463/ae553e/pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:oAtWkZmv24wJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 ) based blue resonant cavity micro-light-emitting diodes (RC-\u03bc-LEDs), focusing on the \u2026 The proposed RC-\u03bc-LEDs possess a three-layer staggered InGaN/GaN multiple quantum wells (\u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analysis of Optoelectronic Characteristics of GaN-Based Blue Light-Emitting Diodes",
+            "authors": [
+                "L Yang",
+                "Z Jiang",
+                "T Han",
+                "Z Han",
+                "T Wei",
+                "J Dao\u2026"
+            ],
+            "abstract": "\u2026 declines, and non-radiative recombination efficiency goes up\u2026 recombination efficiency in LEDs changes with quantum well \u2026 , Novel staggered quantum well design and in-surfactant GaN \u2026",
+            "publication_year": null,
+            "publication_journal": "Available at SSRN \u2026",
+            "id": "GFeUh0TBNrUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5901194",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5901194",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:GFeUh0TBNrUJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "L Yang, Z Jiang, T Han, Z Han, T Wei, J Dao\u2026\u00a0- Available at SSRN\u00a0\u2026 - papers.ssrn.com",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5901194"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:GFeUh0TBNrUJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Polarization Effects and Design Optimization of InGaN/GaN Coupled Dual Quantum Well Laser for Near-Ultraviolet Emission",
+            "authors": [
+                "R Sersar",
+                "H El Ghazi",
+                "R En-nadir",
+                "I Ez-zejari",
+                "W Belaid\u2026"
+            ],
+            "abstract": "\u2026 carrier escape and non-radiative recombination processes account \u2026 between these slightly staggered individual contributions. \u2026 electrical field across InGaN quantum wells in GaN LEDs,\" \u2026",
+            "publication_year": "2026",
+            "publication_journal": "book",
+            "id": "4R-bt7BLticJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchsquare.com/article/rs-8639726/latest",
+            "pdf_url": "https://www.researchsquare.com/article/rs-8639726/latest.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:4R-bt7BLticJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "R Sersar, H El Ghazi, R En-nadir, I Ez-zejari, W Belaid\u2026 - 2026 - researchsquare.com",
+            "resources": [
+                {
+                    "title": "researchsquare.com",
+                    "type": "PDF",
+                    "link": "https://www.researchsquare.com/article/rs-8639726/latest.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2861557835607252961&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "2861557835607252961"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:4R-bt7BLticJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=2861557835607252961&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of doping concentration to obtain high internal quantum efficiency and wavelength stability in An InGaN/GaN blue light-emitting diode",
+            "authors": [
+                "S Zarate-Galvez",
+                "A Garcia-Barrientos\u2026"
+            ],
+            "abstract": "\u2026 quantum efficiency (EQE) for InGaN blue LED structures on \u2026 between radiative and non-radiative processes in the active \u2026 states by electrons in the quantum wells, since more carriers are \u2026",
+            "publication_year": "2023",
+            "publication_journal": "ECS Journal of Solid \u2026",
+            "id": "9QyNeDHy2YcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1149/2162-8777/ace7c4/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1149/2162-8777/ace7c4/pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9789121559356312821&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "S Zarate-Galvez, A Garcia-Barrientos\u2026\u00a0- ECS Journal of Solid\u00a0\u2026, 2023 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.org",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1149/2162-8777/ace7c4/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9789121559356312821&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "9789121559356312821"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=9789121559356312821&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9QyNeDHy2YcJ:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of AlGaN-based deep ultraviolet light-emitting diodes with superlattice-doped staggered-stepped electron-blocking layers",
+            "authors": [
+                "A Zhang",
+                "J Yao",
+                "Z Xing",
+                "F Wang",
+                "JJ Liou\u2026"
+            ],
+            "abstract": "\u2026 multiple quantum wells, and increases the radiative recombination rate. \u2026 The increased non-radiative recombination not only \u2026 Heat generated in LEDs degrades device performance and \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optical \u2026",
+            "id": "oBfkSq4hob4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/optical-engineering/volume-64/issue-2/027103/Optimization-of-AlGaN-based-deep-ultraviolet-light-emitting-diodes-with/10.1117/1.OE.64.2.027103.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13736297370921211808&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "A Zhang, J Yao, Z Xing, F Wang, JJ Liou\u2026\u00a0- Optical\u00a0\u2026, 2025 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13736297370921211808&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13736297370921211808"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=13736297370921211808&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:oBfkSq4hob4J:scholar.google.com/&scioq=staggered+quantum+well+InGaN+GaN+LED+efficiency+non-radiative+recombination+2021+2022+2023+2024&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

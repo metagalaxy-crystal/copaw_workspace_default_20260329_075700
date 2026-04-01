@@ -1,0 +1,337 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T21:45:21.652991
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "biophotonics optical imaging misconduct case fraud",
+    "results": {
+        "total": 6,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "The application of photography in tackling emerging crime",
+            "authors": [
+                "PM Gilmour"
+            ],
+            "abstract": "\u2026 all the images that appear in this paper are my own except the ones that have been acknowledged, and permission to use these images \u2026 Remote sensing can aid in agricultural fraud \u2026",
+            "publication_year": "2017",
+            "publication_journal": "book",
+            "id": "Q_yZ1skOcv8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://researchportal.port.ac.uk/files/23255560/The_Application_of_Photography_in_Tackling_Emerging_Crime_by_Paul_Michael_Gilmour.pdf",
+            "pdf_url": "https://researchportal.port.ac.uk/files/23255560/The_Application_of_Photography_in_Tackling_Emerging_Crime_by_Paul_Michael_Gilmour.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18406790887068269635&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "PM Gilmour - 2017 - researchportal.port.ac.uk",
+            "resources": [
+                {
+                    "title": "port.ac.uk",
+                    "type": "PDF",
+                    "link": "https://researchportal.port.ac.uk/files/23255560/The_Application_of_Photography_in_Tackling_Emerging_Crime_by_Paul_Michael_Gilmour.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18406790887068269635&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18406790887068269635"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=18406790887068269635&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Q_yZ1skOcv8J:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Academic Publishing's Systematic Fraud: Legal Remedies for a Corrupted Enterprise",
+            "authors": [
+                "M Lissack"
+            ],
+            "abstract": "\u2026 Drawing parallels to successfully prosecuted frauds in other industries\u2014from hotels \u2026 The clearest fraud cases should be prosecuted first to establish precedent. Hindawi/Wiley presents \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Available at SSRN 5538638",
+            "id": "HOYw7_6XgiQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5538638",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5538638",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2630832253528237596&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "M Lissack\u00a0- Available at SSRN 5538638, 2025 - papers.ssrn.com",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5538638"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=2630832253528237596&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HOYw7_6XgiQJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Seeing the Big Picture\u2013Scientific Image Integrity under Inspection",
+            "authors": [
+                "J Brocher"
+            ],
+            "abstract": "\u2026 Popular misconduct cases unfortunately contributed to a certain consternation. Surely, they \u2026 scholars involved in scientific misconduct [1]. However, besides cases of clear fraud, it is of \u2026",
+            "publication_year": null,
+            "publication_journal": "researchgate.net",
+            "id": "jhfJ4agiL7AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Jan_Brocher/publication/349521202_Seeing_the_Big_Picture_-_Scientific_Image_Integrity_under_Inspection/links/6034cfbd92851c4ed58e52ec/Seeing-the-Big-Picture-Scientific-Image-Integrity-under-Inspection.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Jan_Brocher/publication/349521202_Seeing_the_Big_Picture_-_Scientific_Image_Integrity_under_Inspection/links/6034cfbd92851c4ed58e52ec/Seeing-the-Big-Picture-Scientific-Image-Integrity-under-Inspection.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:jhfJ4agiL7AJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1",
+            "displayed_link": "J Brocher - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Jan_Brocher/publication/349521202_Seeing_the_Big_Picture_-_Scientific_Image_Integrity_under_Inspection/links/6034cfbd92851c4ed58e52ec/Seeing-the-Big-Picture-Scientific-Image-Integrity-under-Inspection.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:jhfJ4agiL7AJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Public trust on the integrity of Royal Malaysia Police: better or worse",
+            "authors": [
+                "AH Yahya",
+                "KA Khamis\u2026"
+            ],
+            "abstract": "\u2026 Thus, in order to prevent misconduct such as fraud, corruption in every department \u2026 cases of inefficiency, fraud, and corruption 15,26,33 . Integrity can lead to failure in governance, fraud, \u2026",
+            "publication_year": "2023",
+            "publication_journal": "\u2026 on Mathematical and \u2026",
+            "id": "FczNlVUJl_oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12936/129360D/Public-trust-on-the-integrity-of-Royal-Malaysia-Police/10.1117/12.3011772.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:FczNlVUJl_oJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1",
+            "displayed_link": "AH Yahya, KA Khamis\u2026\u00a0- \u2026\u00a0on Mathematical and\u00a0\u2026, 2023 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18056911494155455509&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18056911494155455509"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:FczNlVUJl_oJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=18056911494155455509&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Research on telecom network fraud crime offenses and the optimization path of basic information gathering based on grounded theory",
+            "authors": [
+                "W Wang"
+            ],
+            "abstract": "\u2026 fraud, telecom network fraud 2 . In 2020, national public security agencies resolved 256,000 cases of telecom network fraud, but contactless fraud \u2026 of telecom network fraud crimes, \u2026",
+            "publication_year": "2023",
+            "publication_journal": "\u2026 on Algorithms, High Performance Computing, and \u2026",
+            "id": "Fy7ycYIDeYkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12941/129413X/Research-on-telecom-network-fraud-crime-offenses-and-the-optimization/10.1117/12.3011834.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9905952714170445335&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "W Wang\u00a0- \u2026\u00a0on Algorithms, High Performance Computing, and\u00a0\u2026, 2023 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9905952714170445335&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9905952714170445335"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=9905952714170445335&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Fy7ycYIDeYkJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Biometrics IRB best practices and data protection",
+            "authors": [
+                "C Boehnen",
+                "D Bolme",
+                "P Flynn"
+            ],
+            "abstract": "\u2026 Failure to secure this approval is viewed as an instance of research misconduct which is a \u2026 regulations pertaining to PII in an effort to combat fraud and identity theft. While much of this \u2026",
+            "publication_year": "2015",
+            "publication_journal": "Biometric and Surveillance \u2026",
+            "id": "hIkmPqsnS-AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9457/94570F/Biometrics-IRB-best-practices-and-data-protection/10.1117/12.2181981.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16162055304184760708&as_sdt=2005&sciodt=0,5&hl=en&num=6",
+            "displayed_link": "C Boehnen, D Bolme, P Flynn\u00a0- Biometric and Surveillance\u00a0\u2026, 2015 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16162055304184760708&hl=en&num=6&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16162055304184760708"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=16162055304184760708&as_sdt=2005&sciodt=0,5&hl=en&num=6"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:hIkmPqsnS-AJ:scholar.google.com/&scioq=biophotonics+optical+imaging+misconduct+case+fraud&hl=en&num=6&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

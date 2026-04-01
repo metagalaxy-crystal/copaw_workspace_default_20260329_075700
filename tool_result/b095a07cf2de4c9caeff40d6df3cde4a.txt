@@ -1,0 +1,596 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T19:27:14.973388
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "Pezeshki microLED optical interconnect chip-to-chip energy efficiency 2024 2025",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Micro-LED Data Interconnect for Scale-Up Networks with Record Energy Efficiency",
+            "authors": [
+                "B Pezeshki",
+                "A Tselikov",
+                "R Kalman\u2026"
+            ],
+            "abstract": "\u2026 \u2014provided a practical optical interconnect exists that meets \u2026 Photonic chip-to-chip interconnects have long been studied as \u2026 1 Tbps and sub-pJ per bit capability,\" 2024 Optical Fiber \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 Interconnects (HOTI)",
+            "id": "f-ebudRIoO8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11244769/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:f-ebudRIoO8J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "B Pezeshki, A Tselikov, R Kalman\u2026\u00a0- \u2026\u00a0Interconnects (HOTI), 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:f-ebudRIoO8J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "10Gbps NRZ per lane data links with transferred Micro-LEDs with record BER and energy efficiency",
+            "authors": [
+                "B Pezeshki",
+                "A Tselikov",
+                "R Kalman\u2026"
+            ],
+            "abstract": "\u2026 power consumption and density of chip-to-chip communications. \u2026 for a transferred microLED, and record energy efficiency and \u2026 2024, doi: 10.1109/LPT.2024.3451244. [8] \u201cAvicena \u2026",
+            "publication_year": "2025",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "guBnB2B2RlwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10930898/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 9,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6649132054672302210&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "B Pezeshki, A Tselikov, R Kalman\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6649132054672302210&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "6649132054672302210"
+                },
+                "cited_by": {
+                    "total": "Cited by 9",
+                    "link": "https://scholar.google.com/scholar?cites=6649132054672302210&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:guBnB2B2RlwJ:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Mosaic: Breaking the Optics versus Copper Trade-off with a Wide-and-Slow Architecture and MicroLEDs",
+            "authors": [
+                "K Benyahya",
+                "AG Diaz",
+                "J Liu",
+                "V Lyutsarev\u2026"
+            ],
+            "abstract": "\u2026 of existing copper and optical interconnects, and explain how \u2026 between channel speed and energy efficiency in pJ/bit (\u2026 rate of chip-to-chip interconnect to directly modulate microLEDs \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026 ACM SIGCOMM 2025 \u2026",
+            "id": "mBjzcBB_tcoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dl.acm.org/doi/abs/10.1145/3718958.3750510",
+            "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3718958.3750510",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14606720675037255832&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "K Benyahya, AG Diaz, J Liu, V Lyutsarev\u2026\u00a0- \u2026\u00a0ACM SIGCOMM 2025\u00a0\u2026, 2025 - dl.acm.org",
+            "resources": [
+                {
+                    "title": "acm.org",
+                    "type": "PDF",
+                    "link": "https://dl.acm.org/doi/pdf/10.1145/3718958.3750510"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14606720675037255832&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "14606720675037255832"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=14606720675037255832&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mBjzcBB_tcoJ:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Recent progress in GaN-based high-bandwidth micro-LEDs and photodetectors for high-speed visible light communication",
+            "authors": [
+                "H Xu",
+                "J Ai",
+                "T Deng",
+                "Y Ruan",
+                "D Sun",
+                "Y Liao",
+                "X Cui\u2026"
+            ],
+            "abstract": "\u2026 Optical interconnect technology based on micro-LED and \u2026 -LEDs, we also focus on the development of micro-LEDs in structured lighting positioning and optical interconnect technology. \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "AgQLAVJH040J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/7/730",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "H Xu, J Ai, T Deng, Y Ruan, D Sun, Y Liao, X Cui\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/7/730"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10219590396964176898&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "10219590396964176898"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AgQLAVJH040J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Micro-LED for short distance optical links with low power consumption",
+            "authors": [
+                "F Xu",
+                "R Zhao",
+                "T Tao",
+                "T Zhi",
+                "P Tian",
+                "G Deng",
+                "Z Zhuang\u2026"
+            ],
+            "abstract": "\u2026 -suited for high-speed data links in Micro-LED array applications. In addition, chip-to-chip high-speed optical interconnects based on Micro-LED arrays are expected to play an important \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Letters",
+            "id": "HqVVYyX65Z8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-50-10-3453",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-10-3453&seq=0",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11521890260184573214&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "F Xu, R Zhao, T Tao, T Zhi, P Tian, G Deng, Z Zhuang\u2026\u00a0- Optics Letters, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-10-3453&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11521890260184573214&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11521890260184573214"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=11521890260184573214&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HqVVYyX65Z8J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Modeling GaN-on-Si MicroLEDs and MicroPDs for Chip-to-Chip Optical Links",
+            "authors": [
+                "P Le Maitre",
+                "S El Badaoui",
+                "A Cibi\u00e9\u2026"
+            ],
+            "abstract": "\u2026 enable full system simulations of chip-to-chip optical interconnects. This work highlights the importance of device-level modeling for GaN technologies for optical communication. \u2026",
+            "publication_year": "2025",
+            "publication_journal": "2025 IEEE Photonics \u2026",
+            "id": "vXhOG9osKMMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11282170/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:vXhOG9osKMMJ:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "P Le Maitre, S El Badaoui, A Cibi\u00e9\u2026\u00a0- 2025 IEEE Photonics\u00a0\u2026, 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:vXhOG9osKMMJ:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Beyond 600 Gbps optical interconnect utilizing wavelength division multiplexed visible light laser communication",
+            "authors": [
+                "Y Zhou",
+                "X Lin",
+                "Z Xu",
+                "Z Lu",
+                "Y Huang",
+                "Z Luo\u2026"
+            ],
+            "abstract": "\u2026 Auger recombination due to higher Auger activation energy[9\u201311], \u2026 for chip-to-chip optical interconnects is that good performance can \u2026 In 2024, Cambridge University achieved an indoor \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Chinese Optics \u2026",
+            "id": "hjsxeqbGIGwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=col-23-5-050002",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 31,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7791445773667875718&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Y Zhou, X Lin, Z Xu, Z Lu, Y Huang, Z Luo\u2026\u00a0- Chinese Optics\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "researching.cn",
+                    "type": "HTML",
+                    "link": "https://www.researching.cn/EN/HPArticle/COL-24-1035"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7791445773667875718&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "7791445773667875718"
+                },
+                "cited_by": {
+                    "total": "Cited by 31",
+                    "link": "https://scholar.google.com/scholar?cites=7791445773667875718&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:hjsxeqbGIGwJ:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "How fast can a light-emitting diode be modulated?",
+            "authors": [
+                "BO LIU",
+                "X ZHANG",
+                "Z LI",
+                "Z HAO",
+                "C SUN",
+                "B XIONG\u2026"
+            ],
+            "abstract": "\u2026 as in-vehicle optical communication and chip-to-chip optical \u2026 for more efficient, low-power, and compact optical interconnect \u2026 In this paper, two high-speed QD micro-LED samples with \u2026",
+            "publication_year": null,
+            "publication_journal": "researchgate.net",
+            "id": "aS9YM2Yrdu0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:aS9YM2Yrdu0J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "BO LIU, X ZHANG, Z LI, Z HAO, C SUN, B XIONG\u2026 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Lai-Wang-8/publication/397477290_How_fast_can_a_light-emitting_diode_be_modulated/links/69a2a24e526cf241192ff749/How-fast-can-a-light-emitting-diode-be-modulated.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17110911552188854121&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "17110911552188854121"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:aS9YM2Yrdu0J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=17110911552188854121&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "When do we need Pbps photonic chips and what are the challenges?",
+            "authors": [
+                "Y Su",
+                "Y He",
+                "T Wang",
+                "X Guo",
+                "X Xiao",
+                "GQ Lo"
+            ],
+            "abstract": "\u2026 In particular, the chip-to-chip or rack-to-rack interconnects, either electrical or optical, are \u2026 of 1.6-Tbps optical interconnect modules. It is estimated that in 10 years, the bottom line of \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Applied Physics Letters",
+            "id": "Ebs_d6wVYYEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/125/23/230502/3323031",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9322756534112860945&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Y Su, Y He, T Wang, X Guo, X Xiao, GQ Lo\u00a0- Applied Physics Letters, 2024 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/125/23/230502/3323031"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9322756534112860945&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "9322756534112860945"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=9322756534112860945&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=dZ5sBHAAAAAJ&hl=en&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Insights from forward bias in GaN quantum well photodetectors",
+            "authors": [
+                "K Ahmed"
+            ],
+            "abstract": "\u2026 The model is calibrated using experimental data from state-of-the-art MicroLEDs and applied \u2026 emerging applications, such as off-package chip-to-chip visible light data communication. \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Gallium Nitride Materials and Devices XX",
+            "id": "7eMVZFZ_fI0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13366/1336607/Insights-from-forward-bias-in-GaN-quantum-well-photodetectors/10.1117/12.3045935.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:7eMVZFZ_fI0J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "K Ahmed\u00a0- Gallium Nitride Materials and Devices XX, 2025 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10195163665483031533&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "10195163665483031533"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:7eMVZFZ_fI0J:scholar.google.com/&scioq=Pezeshki+microLED+optical+interconnect+chip-to-chip+energy+efficiency+2024+2025&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=10195163665483031533&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

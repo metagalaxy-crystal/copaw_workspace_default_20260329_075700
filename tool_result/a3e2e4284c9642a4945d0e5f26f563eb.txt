@@ -1,0 +1,852 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T18:49:27.591003
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "quantum computing",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "A Steane"
+            ],
+            "abstract": "\u2026 (quantum error correction), and the use of controlled quantum evolution for efficient computation (quantum computation\u2026 is the use of quantum entanglement as a computational resource. \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Reports on Progress in Physics",
+            "id": "aRCT0jKYjgIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/0034-4885/61/2/002/meta",
+            "pdf_url": "https://arxiv.org/pdf/quant-ph/9708022",
+            "categories": [],
+            "cited_by_count": 2312,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=184251978817409129&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Steane\u00a0- Reports on Progress in Physics, 1998 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/quant-ph/9708022"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 27 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=184251978817409129&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "184251978817409129"
+                },
+                "cited_by": {
+                    "total": "Cited by 2312",
+                    "link": "https://scholar.google.com/scholar?cites=184251978817409129&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aRCT0jKYjgIJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical quantum computing",
+            "authors": [
+                "JL O'brien"
+            ],
+            "abstract": "\u2026 powerful future quantum technology is a quantum computer, which promises exponentially faster computation for particular tasks (1, 5). The quest to develop a quantum computer will \u2026",
+            "publication_year": "2007",
+            "publication_journal": "Science",
+            "id": "tIXO4GnPdDEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.science.org/doi/abs/10.1126/science.1142892",
+            "pdf_url": "https://arxiv.org/pdf/0803.1554",
+            "categories": [],
+            "cited_by_count": 1770,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3563701258807051700&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JL O'brien\u00a0- Science, 2007 - science.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/0803.1554"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 15 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3563701258807051700&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3563701258807051700"
+                },
+                "cited_by": {
+                    "total": "Cited by 1770",
+                    "link": "https://scholar.google.com/scholar?cites=3563701258807051700&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:tIXO4GnPdDEJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing: progress and prospects",
+            "authors": [
+                "M Horowitz",
+                "E Grumbling"
+            ],
+            "abstract": "\u2026 could solve this problem exponentially faster than a classical computer. While this result \u2026 element of a quantum computer, a quantum bit, or \u201cqubit,\u201d let alone a full quantum computer. But \u2026",
+            "publication_year": "2019",
+            "publication_journal": "book",
+            "id": "WwDjiqmP1pUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=jjiPDwAAQBAJ&oi=fnd&pg=PR1&dq=quantum+computing&ots=flV8vsSC7A&sig=jOm7bE26F9y7-B4GWpq4fr8wnyk",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 367,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10796975115009720411&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Horowitz, E Grumbling - 2019 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10796975115009720411&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10796975115009720411"
+                },
+                "cited_by": {
+                    "total": "Cited by 367",
+                    "link": "https://scholar.google.com/scholar?cites=10796975115009720411&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:WwDjiqmP1pUJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "PW Shor"
+            ],
+            "abstract": "\u2026 high dimensionality of quantum systems; \u2026 quantum computers now appear to be a counterexample. In the following section, I describe the quantum circuit model for quantum \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Proceedings of the International Congress of \u2026",
+            "id": "DP7Cj6Ky-ecJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ems.press/books/dms/246/4696",
+            "pdf_url": "https://ems.press/content/book-chapter-files/27117",
+            "categories": [],
+            "cited_by_count": 244,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16715587903228673548&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "PW Shor\u00a0- Proceedings of the International Congress of\u00a0\u2026, 1998 - ems.press",
+            "resources": [
+                {
+                    "title": "ems.press",
+                    "type": "PDF",
+                    "link": "https://ems.press/content/book-chapter-files/27117"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 22 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16715587903228673548&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16715587903228673548"
+                },
+                "cited_by": {
+                    "total": "Cited by 244",
+                    "link": "https://scholar.google.com/scholar?cites=16715587903228673548&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DP7Cj6Ky-ecJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "R Rietsche",
+                "C Dremel",
+                "S Bosch",
+                "L Steinacker\u2026"
+            ],
+            "abstract": "\u2026 of a quantum computer system and its three layers of a quantum computer: hardware, \u2026 Neumann architecture for classical computing and a quantum computer with its three layers \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Electronic Markets",
+            "id": "7U5sMu4Fr7kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/S12525-022-00570-Y",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12525-022-00570-y.pdf",
+            "categories": [],
+            "cited_by_count": 208,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13379919538547347181&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "R Rietsche, C Dremel, S Bosch, L Steinacker\u2026\u00a0- Electronic Markets, 2022 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1007/s12525-022-00570-y.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13379919538547347181&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13379919538547347181"
+                },
+                "cited_by": {
+                    "total": "Cited by 208",
+                    "link": "https://scholar.google.com/scholar?cites=13379919538547347181&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7U5sMu4Fr7kJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "J Gruska"
+            ],
+            "abstract": "\u2026 classical and quantum computers (information \u2026 computers, information is represented on a macroscopic level by bits, which can take one of two values 0 or 1. In quantum computers, \u2026",
+            "publication_year": "2008",
+            "publication_journal": "book",
+            "id": "QgJ7y0QAlikJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.fi.muni.cz/usr/gruska/survey2.ps",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1205,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2996582897533256258&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Gruska - 2008 - fi.muni.cz",
+            "resources": [
+                {
+                    "title": "muni.cz",
+                    "type": "PS",
+                    "link": "https://www.fi.muni.cz/usr/gruska/survey2.ps"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2996582897533256258&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2996582897533256258"
+                },
+                "cited_by": {
+                    "total": "Cited by 1205",
+                    "link": "https://scholar.google.com/scholar?cites=2996582897533256258&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:QgJ7y0QAlikJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "M Hirvensalo"
+            ],
+            "abstract": "\u2026 throughout this book to present quantum algorithms. Chapter 4 is \u2026 a quadratic speedup in quantum computation (with respect to \u2026 bounds for quantum computation in a restricted quantum \u2026",
+            "publication_year": "2013",
+            "publication_journal": "book",
+            "id": "GUUheU8JPocJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=lAmrCAAAQBAJ&oi=fnd&pg=PA1&dq=quantum+computing&ots=hVUniC3EX6&sig=PxtPEaXhgWpe5y2U9i-UdgYGT0c",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 627,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9745236880615621913&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Hirvensalo - 2013 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9745236880615621913&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9745236880615621913"
+                },
+                "cited_by": {
+                    "total": "Cited by 627",
+                    "link": "https://scholar.google.com/scholar?cites=9745236880615621913&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:GUUheU8JPocJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing: an introduction",
+            "authors": [
+                "T Hey"
+            ],
+            "abstract": "\u2026 of the quantum nature of media for information. The implications of this new field of quantum \u2026 However, to introduce quantum computing, we shall only need a few quantum concepts and \u2026",
+            "publication_year": "1999",
+            "publication_journal": "Computing and Control Engineering",
+            "id": "kglNLHxvmgQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://digital-library.theiet.org/doi/abs/10.1049/cce%3A19990303",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 447,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=331700101675026834&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Hey\u00a0- Computing and Control Engineering, 1999 - IET",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=331700101675026834&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "331700101675026834"
+                },
+                "cited_by": {
+                    "total": "Cited by 447",
+                    "link": "https://scholar.google.com/scholar?cites=331700101675026834&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:kglNLHxvmgQJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Explorations in quantum computing",
+            "authors": [
+                "CP Williams"
+            ],
+            "abstract": "\u2026 quantum computer hardware. Yet I find that a discussion of applications of quantum computers \u2026 algorithm for quantum search. As more and more books have been written on quantum \u2026",
+            "publication_year": "2010",
+            "publication_journal": "book",
+            "id": "qAB3mHqxIlQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=QE8S--WjIFwC&oi=fnd&pg=PR8&dq=quantum+computing&ots=BMJLTPVCYL&sig=BG7KTaxEwE8UrSXPK6nMCdB_6kM",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1239,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6062603188496171176&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "CP Williams - 2010 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6062603188496171176&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6062603188496171176"
+                },
+                "cited_by": {
+                    "total": "Cited by 1239",
+                    "link": "https://scholar.google.com/scholar?cites=6062603188496171176&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:qAB3mHqxIlQJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "An introduction to quantum computing for non-physicists",
+            "authors": [
+                "E Rieffel",
+                "W Polak"
+            ],
+            "abstract": "\u2026 is to guide computer scientists through \u2026 quantum computing from conventional computing. We introduce basic principles of quantum mechanics to explain where the power of quantum \u2026",
+            "publication_year": "2000",
+            "publication_journal": "ACM Computing Surveys (CSUR)",
+            "id": "XNAmGPDD8uIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dl.acm.org/doi/abs/10.1145/367701.367709",
+            "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/367701.367709",
+            "categories": [],
+            "cited_by_count": 782,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16353348632900456540&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Rieffel, W Polak\u00a0- ACM Computing Surveys (CSUR), 2000 - dl.acm.org",
+            "resources": [
+                {
+                    "title": "acm.org",
+                    "type": "PDF",
+                    "link": "https://dl.acm.org/doi/pdf/10.1145/367701.367709"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 53 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16353348632900456540&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16353348632900456540"
+                },
+                "cited_by": {
+                    "total": "Cited by 782",
+                    "link": "https://scholar.google.com/scholar?cites=16353348632900456540&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:XNAmGPDD8uIJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "G Brassard",
+                "I Chuang",
+                "S Lloyd",
+                "C Monroe"
+            ],
+            "abstract": "\u2026 allows any quantum computation to proceed. Experimental activity in trapped ion quantum computation is still in its infancy because only single-ion and two-ion quantum logic has been \u2026",
+            "publication_year": "1998",
+            "publication_journal": "Proceedings of the National \u2026",
+            "id": "WJBpwcERo38J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.pnas.org/doi/abs/10.1073/pnas.95.19.11032",
+            "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.95.19.11032",
+            "categories": [],
+            "cited_by_count": 122,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9197214387891966040&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Brassard, I Chuang, S Lloyd, C Monroe\u00a0- Proceedings of the National\u00a0\u2026, 1998 - pnas.org",
+            "resources": [
+                {
+                    "title": "pnas.orgFull View",
+                    "type": "PDF",
+                    "link": "https://www.pnas.org/doi/pdf/10.1073/pnas.95.19.11032"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9197214387891966040&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9197214387891966040"
+                },
+                "cited_by": {
+                    "total": "Cited by 122",
+                    "link": "https://scholar.google.com/scholar?cites=9197214387891966040&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=9rrnu-0AAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing in the NISQ era and beyond",
+            "authors": [
+                "J Preskill"
+            ],
+            "abstract": "\u2026 In this article I assess the current status and future potential of quantum computing. Because quantum computing technology is so different from the information technology we use now, \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Quantum",
+            "id": "QIeez5SWlWAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://quantum-journal.org/papers/q-2018-08-06-79/?ref=qmedia",
+            "pdf_url": "https://quantum-journal.org/papers/q-2018-08-06-79/pdf/",
+            "categories": [],
+            "cited_by_count": 13066,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6959634365053568832&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "J Preskill\u00a0- Quantum, 2018 - quantum-journal.org",
+            "resources": [
+                {
+                    "title": "quantum-journal.org",
+                    "type": "PDF",
+                    "link": "https://quantum-journal.org/papers/q-2018-08-06-79/pdf/"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 25 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6959634365053568832&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6959634365053568832"
+                },
+                "cited_by": {
+                    "total": "Cited by 13066",
+                    "link": "https://scholar.google.com/scholar?cites=6959634365053568832&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:QIeez5SWlWAJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing",
+            "authors": [
+                "E Knill"
+            ],
+            "abstract": "\u2026 Although quantum computing does \u2026 quantum computers powerful. There are notable examples of qubits, such as photon qubits, that are easy to entangle but hard to usefully quantum \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Nature",
+            "id": "rFCRqW035ZUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/463441a",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 181,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10801100225453838508&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "E Knill\u00a0- Nature, 2010 - nature.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10801100225453838508&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10801100225453838508"
+                },
+                "cited_by": {
+                    "total": "Cited by 181",
+                    "link": "https://scholar.google.com/scholar?cites=10801100225453838508&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rFCRqW035ZUJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing explained",
+            "authors": [
+                "D McMahon"
+            ],
+            "abstract": "\u2026 quantum computation to these nonstandard audiences. As a result the level of the book is a bit lower than that found in the standard quantum computation \u2026 level quantum computation \u2026",
+            "publication_year": "2008",
+            "publication_journal": "book",
+            "id": "wq8E54Gh48wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=bDXwFHJNKFAC&oi=fnd&pg=PR5&dq=quantum+computing&ots=iwrFYxiKIU&sig=BYBy83ZjAGBdh57x3Z_svgx-rIY",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 537,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14763821582749315010&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "D McMahon - 2008 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14763821582749315010&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14763821582749315010"
+                },
+                "cited_by": {
+                    "total": "Cited by 537",
+                    "link": "https://scholar.google.com/scholar?cites=14763821582749315010&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wq8E54Gh48wJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum computing with Qiskit",
+            "authors": [
+                "A Javadi-Abhari",
+                "M Treinish",
+                "K Krsulich\u2026"
+            ],
+            "abstract": "\u2026 Abstract:We describe Qiskit, a software development kit for quantum information science. \u2026 problem in condensed matter physics on a quantum computer that serves to highlight some of \u2026",
+            "publication_year": "2024",
+            "publication_journal": "arXiv preprint arXiv \u2026",
+            "id": "2F4bIjpcXGkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://arxiv.org/abs/2405.08810",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1062,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7592044476589891288&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Javadi-Abhari, M Treinish, K Krsulich\u2026\u00a0- arXiv preprint arXiv\u00a0\u2026, 2024 - arxiv.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7592044476589891288&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7592044476589891288"
+                },
+                "cited_by": {
+                    "total": "Cited by 1062",
+                    "link": "https://scholar.google.com/scholar?cites=7592044476589891288&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2F4bIjpcXGkJ:scholar.google.com/&scioq=quantum+computing&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

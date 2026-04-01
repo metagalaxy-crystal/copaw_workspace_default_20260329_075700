@@ -1,0 +1,594 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:50.469157
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"staggered quantum well\" microLED resonant cavity efficiency 2023 2024 2025",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 performance analyses. The proposed RC-\u03bc-LEDs possess a three-layer staggered InGaN/GaN multiple quantum wells (\u2026 confinement within such a resonant cavity. A passivation layer \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,48&sciodt=0,48&hl=en",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,48&sciodt=0,48&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle of resonant cavity light-emitting diode based on multilayer DBR and microlens structure",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "KB Hong\u2026"
+            ],
+            "abstract": "\u2026 The fabrication process of an 8 \u03bcm resonant cavity micro-LED (RC-\u2026 A staggered multiple quantum well (SMQW) structure was \u2026 achieved enhanced optical performance through improved \u2026",
+            "publication_year": "2025",
+            "publication_journal": "CLEO: Fundamental \u2026",
+            "id": "0x361B_AtM0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=CLEO_FS-2025-JPS100_113",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:0x361B_AtM0J:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, KB Hong\u2026\u00a0- CLEO: Fundamental\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14822683516532825555&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "14822683516532825555"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:0x361B_AtM0J:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=14822683516532825555&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "materials-driven efficiency limits in light-emitting diodes: defects, carrier dynamics, and structure\u2013property relationships",
+            "authors": [
+                "N Mustapha",
+                "M Hjiri"
+            ],
+            "abstract": "\u2026 on heterostructures and quantum wells are analyzed in \u2026 of research activity from 2020 to 2025 based on Google Scholar \u2026 confinement mechanisms in a micro-LED active region. Under \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Materials Science",
+            "id": "s-3uHop7izIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s10853-026-12594-2",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:s-3uHop7izIJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1",
+            "displayed_link": "N Mustapha, M Hjiri\u00a0- Journal of Materials Science, 2026 - Springer",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:s-3uHop7izIJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Full-color micro-LED displays based on quantum dot color converters",
+            "authors": [
+                "Y Zeng",
+                "W Qian",
+                "R Long",
+                "X Zhang",
+                "F Ma",
+                "J Luo\u2026"
+            ],
+            "abstract": "\u2026 quantum wells (MQWs), resulting in a pronounced quantum-\u2026 In 2023, our group developed a strategy to fabricate high-\u2026 dielectric materials grown in a staggered fashion to achieve high \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nano \u2026",
+            "id": "Egb8jo3ynDkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciopen.com/article/10.26599/NR.2025.94907390",
+            "pdf_url": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2025.94907390.pdf",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4151459646331946514&as_sdt=5,48&sciodt=0,48&hl=en",
+            "displayed_link": "Y Zeng, W Qian, R Long, X Zhang, F Ma, J Luo\u2026\u00a0- Nano\u00a0\u2026, 2024 - sciopen.com",
+            "resources": [
+                {
+                    "title": "sciopen.com",
+                    "type": "PDF",
+                    "link": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2025.94907390.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4151459646331946514&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "4151459646331946514"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=4151459646331946514&as_sdt=5,48&sciodt=0,48&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Egb8jo3ynDkJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN blue resonant cavity micro-LED with RGY quantum dot layer for broad gamut, efficient displays",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "YY Hung",
+                "FC Chen",
+                "YH Hong\u2026"
+            ],
+            "abstract": "\u2026 micro-RCLED array with staggered quantum wells (QWs) grown \u2026 staggered QWs arrangements, the overlap of wave functions can be enhanced, thereby achieving improved efficiency \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Discover Nano",
+            "id": "ioi2uk7SbVsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-024-04018-4",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-024-04018-4.pdf",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6588153065494710410&as_sdt=5,48&sciodt=0,48&hl=en",
+            "displayed_link": "TY Lee, CC Huang, YY Hung, FC Chen, YH Hong\u2026\u00a0- Discover Nano, 2024 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-024-04018-4.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6588153065494710410&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "6588153065494710410"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=6588153065494710410&as_sdt=5,48&sciodt=0,48&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ioi2uk7SbVsJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GaN-based Resonant Cavity LEDs Fabricated by Photo-Electrochemical Etching and Micro-Transfer Printing",
+            "authors": [
+                "H Chen",
+                "Z Li",
+                "M Lei",
+                "M Genc",
+                "L Meng",
+                "B Roycroft\u2026"
+            ],
+            "abstract": "\u2026 cavity and the quantum well exciton modes. This scalable approach is highly promising for the realization of compact resonant cavity \u2026 been widely used in micro-LED processes and is \u2026",
+            "publication_year": "2025",
+            "publication_journal": "arXiv preprint arXiv \u2026",
+            "id": "1WHTlWkyR_UJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://arxiv.org/abs/2510.18507",
+            "pdf_url": "https://arxiv.org/pdf/2510.18507",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17674150691705414101&as_sdt=5,48&sciodt=0,48&hl=en",
+            "displayed_link": "H Chen, Z Li, M Lei, M Genc, L Meng, B Roycroft\u2026\u00a0- arXiv preprint arXiv\u00a0\u2026, 2025 - arxiv.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2510.18507"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17674150691705414101&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "17674150691705414101"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=17674150691705414101&as_sdt=5,48&sciodt=0,48&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1WHTlWkyR_UJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Semiconductor Quantum Dots for Quantum Information Processing",
+            "authors": [
+                "A CHELLU"
+            ],
+            "abstract": "\u2026 repetition rates and transmitted efficiently over long distances\u2026 allowing to achieve QDcavity resonance without employing \u2026 order of \ud835\udf06\ud835\udc51\ud835\udc52\ud835\udc35 results in a quantum well (QW) structure, which \u2026",
+            "publication_year": null,
+            "publication_journal": "trepo.tuni.fi",
+            "id": "CRlJIu4-ABYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://trepo.tuni.fi/bitstream/handle/10024/226483/978-952-03-3940-1.pdf?sequence=2",
+            "pdf_url": "https://trepo.tuni.fi/bitstream/handle/10024/226483/978-952-03-3940-1.pdf?sequence=2",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:CRlJIu4-ABYJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1",
+            "displayed_link": "A CHELLU - trepo.tuni.fi",
+            "resources": [
+                {
+                    "title": "tuni.fi",
+                    "type": "PDF",
+                    "link": "https://trepo.tuni.fi/bitstream/handle/10024/226483/978-952-03-3940-1.pdf?sequence=2"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:CRlJIu4-ABYJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ultra-directional and high-efficiency \u00b5LEDs via gradient index filled micro-horn collimators",
+            "authors": [
+                "A Luce",
+                "R Alaee",
+                "A Abass"
+            ],
+            "abstract": "\u2026 efficiency of a LED or \u00b5LED, typical approaches involve utilizing resonant/lossy cavities with \u2026 indicates that the light extraction efficiency throughout the quantum well was improved, we \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Scientific Reports",
+            "id": "Nvu--G87p_oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41598-026-39920-7",
+            "pdf_url": "https://www.nature.com/articles/s41598-026-39920-7_reference.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:Nvu--G87p_oJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1",
+            "displayed_link": "A Luce, R Alaee, A Abass\u00a0- Scientific Reports, 2026 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41598-026-39920-7_reference.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18061470182693337910&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "18061470182693337910"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:Nvu--G87p_oJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=18061470182693337910&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle in resonant cavity micro-light-emitting diode using multilayer DBR and microlens structures",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "CW Sher",
+                "GR Lin\u2026"
+            ],
+            "abstract": "\u2026 corresponding performance characteristics of resonant cavity micro\u2026 For instance, Micro-LED displays, which are rapidly \u2026 (RC-\u03bc-LEDs) using a staggered multiple quantum well (SMQWs) \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Discover Nano",
+            "id": "mCsjagF2KfkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-025-04219-5",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=5,48&sciodt=0,48&hl=en",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, CW Sher, GR Lin\u2026\u00a0- Discover Nano, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17954011137936927640&hl=en&as_sdt=0,48&as_vis=1",
+                    "cluster_id": "17954011137936927640"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=5,48&sciodt=0,48&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mCsjagF2KfkJ:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and Optimization of Epitaxial and Chip Structures in AlGaN-Based Deep-Ultraviolet LEDs: Toward Enhanced Efficiency and Reliability",
+            "authors": [
+                "Y Chen",
+                "Q Lv",
+                "T Yang",
+                "T Mi",
+                "X Wang",
+                "J Liu"
+            ],
+            "abstract": "\u2026 quantum wells cause spatial separation of electron and hole wave functions, reducing radiative recombination efficiency\u2026 engineering, such as the use of staggered or graded QWs, have \u2026",
+            "publication_year": "2026",
+            "publication_journal": "ACS Photonics",
+            "id": "JkuYESXJJT0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.5c02187",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:JkuYESXJJT0J:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1",
+            "displayed_link": "Y Chen, Q Lv, T Yang, T Mi, X Wang, J Liu\u00a0- ACS Photonics, 2026 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:JkuYESXJJT0J:scholar.google.com/&scioq=staggered+quantum+well+microLED+resonant+cavity+efficiency+2023+2024+2025&hl=en&as_sdt=0,48&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

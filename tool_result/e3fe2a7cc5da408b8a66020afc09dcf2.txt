@@ -1,0 +1,460 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-22T21:41:42.714253
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "scientific research ethics case study academic misconduct",
+    "results": {
+        "total": 8,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Academic misconduct and plagiarism: Case studies from universities around the world",
+            "authors": [
+                "P Cavaliere",
+                "D De Souza",
+                "AL Fenton",
+                "B Giridharan\u2026"
+            ],
+            "abstract": "\u2026 This book discusses the issue of academic misconduct and publication ethics in general and plagiarism in particular, with a focus on case studies in various universities around the \u2026",
+            "publication_year": "2020",
+            "publication_journal": "book",
+            "id": "vBntPGvWc-AJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=GZsAEAAAQBAJ&oi=fnd&pg=PR5&dq=scientific+research+ethics+case+study+academic+misconduct&ots=OvtkaRHELR&sig=EO9FhqtUPF9BZbpqSyT6SJXphC4",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16173506442889599420&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "P Cavaliere, D De Souza, AL Fenton, B Giridharan\u2026 - 2020 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16173506442889599420&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16173506442889599420"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=16173506442889599420&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:vBntPGvWc-AJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "How metrics-based academic evaluation could systematically induce academic misconduct: A case study",
+            "authors": [
+                "J Han",
+                "Z Li"
+            ],
+            "abstract": "\u2026 misconduct, which concerns fraudulent ways of producing scholarly publications, postproduction misconduct \u2026 transformation of academic misconduct is the shift of our academic culture, \u2026",
+            "publication_year": "2018",
+            "publication_journal": "East Asian Science, Technology and Society: An \u2026",
+            "id": "rdWvwWA1ThMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.tandfonline.com/doi/abs/10.1215/18752160-4275144",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1391108024586720685&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "J Han, Z Li\u00a0- East Asian Science, Technology and Society: An\u00a0\u2026, 2018 - Taylor & Francis",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1391108024586720685&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1391108024586720685"
+                },
+                "cited_by": {
+                    "total": "Cited by 18",
+                    "link": "https://scholar.google.com/scholar?cites=1391108024586720685&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rdWvwWA1ThMJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ethics in science: Ethical misconduct in scientific research",
+            "authors": [
+                "J D'angelo"
+            ],
+            "abstract": "\u2026 discussion of why ethical violations in science occur and before ultimately performing a case study of ethical violations in science, we must first identify just what scientific misconduct is. \u2026",
+            "publication_year": "2018",
+            "publication_journal": "book",
+            "id": "bcRQXBtimZkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://api.taylorfrancis.com/content/books/mono/download?identifierName=doi&identifierValue=10.1201/9781315267968&type=googlepdf",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 80,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11067985428892140653&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "J D'angelo - 2018 - api.taylorfrancis.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11067985428892140653&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11067985428892140653"
+                },
+                "cited_by": {
+                    "total": "Cited by 80",
+                    "link": "https://scholar.google.com/scholar?cites=11067985428892140653&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:bcRQXBtimZkJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Academic misconduct\u2013What students think and a few case studies",
+            "authors": [
+                "A Khalid",
+                "B Stutzmann",
+                "ML Lowder\u2026"
+            ],
+            "abstract": "\u2026 such misconduct is counterproductive to the ethics \u2026 the anecdotal accounts of academic misconduct conducted by students \u2026 faculty can use to prevent academic misconduct in both face-\u2026",
+            "publication_year": "2014",
+            "publication_journal": "2014 ASEE Annual \u2026",
+            "id": "AxwM8vtst7UJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://peer.asee.org/academic-misconduct-what-students-think-and-a-few-case-studies",
+            "pdf_url": "https://peer.asee.org/20019.pdf",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13094054270956477443&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "A Khalid, B Stutzmann, ML Lowder\u2026\u00a0- 2014 ASEE Annual\u00a0\u2026, 2014 - peer.asee.org",
+            "resources": [
+                {
+                    "title": "asee.org",
+                    "type": "PDF",
+                    "link": "https://peer.asee.org/20019.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=13094054270956477443&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AxwM8vtst7UJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Scientific misconduct and science ethics: a case study based approach",
+            "authors": [
+                "L Consoli"
+            ],
+            "abstract": "\u2026 For a case study of how media influence the public perception of science, see Gregory J. (2003) The popularization and excommunication of Fred Hoyle's \u2018lifefrom-space\u2019 theory. Public \u2026",
+            "publication_year": "2006",
+            "publication_journal": "Science and Engineering Ethics",
+            "id": "WYv8w5Ww144J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s11948-006-0051-6",
+            "pdf_url": "https://repository.ubn.ru.nl/bitstream/handle/2066/35421/35421.pdf?sequence=1",
+            "categories": [],
+            "cited_by_count": 31,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10292889630663281497&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "L Consoli\u00a0- Science and Engineering Ethics, 2006 - Springer",
+            "resources": [
+                {
+                    "title": "ru.nl",
+                    "type": "PDF",
+                    "link": "https://repository.ubn.ru.nl/bitstream/handle/2066/35421/35421.pdf?sequence=1"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10292889630663281497&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "10292889630663281497"
+                },
+                "cited_by": {
+                    "total": "Cited by 31",
+                    "link": "https://scholar.google.com/scholar?cites=10292889630663281497&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:WYv8w5Ww144J:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Systemic obstacles to addressing research misconduct in higher education: A case study",
+            "authors": [
+                "J Golden",
+                "CM Mazzotta",
+                "K Zittel-Barr"
+            ],
+            "abstract": "\u2026 unintentionally incentivizes research misconduct and disincentivizes transparency in response to incidences of academic misconduct. The prevalence of misconduct, specifically the \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Journal of Academic Ethics",
+            "id": "_RZLcEm2B2cJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s10805-021-09438-w",
+            "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403249/pdf/10805_2021_Article_9438.pdf",
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7424102937276389117&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "J Golden, CM Mazzotta, K Zittel-Barr\u00a0- Journal of Academic Ethics, 2023 - Springer",
+            "resources": [
+                {
+                    "title": "nih.gov",
+                    "type": "PDF",
+                    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8403249/pdf/10805_2021_Article_9438.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7424102937276389117&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "7424102937276389117"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=7424102937276389117&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:_RZLcEm2B2cJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Research misconduct as a challenge for academic institutions and scientific journals",
+            "authors": [
+                "C Candal-Pedreira",
+                "JS Ross",
+                "A Maru\u0161i\u0107\u2026"
+            ],
+            "abstract": "\u2026 funders is needed to identify and prevent research misconduct. In this paper, we will \u2026 research misconduct. The focus of this paper will be on the actions taken by academic institutions, \u2026",
+            "publication_year": "2024",
+            "publication_journal": "J Epidemiol \u2026",
+            "id": "YMrBBc8QPtsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://jech.bmj.com/content/78/1/61.abstract",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 10,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15798083024203139680&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "C Candal-Pedreira, JS Ross, A Maru\u0161i\u0107\u2026\u00a0- J Epidemiol\u00a0\u2026, 2024 - jech.bmj.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15798083024203139680&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "15798083024203139680"
+                },
+                "cited_by": {
+                    "total": "Cited by 10",
+                    "link": "https://scholar.google.com/scholar?cites=15798083024203139680&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YMrBBc8QPtsJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A Case of Academic Misconduct: Does Self\u2010Interest Rule?",
+            "authors": [
+                "J Jones",
+                "G Spraakman"
+            ],
+            "abstract": "\u2026 of academic misconduct focus on students\u2019 integrity and what is \u2026 This article presents an unusual case of academic misconduct that \u2026 The case is unusual in that the instructor initiated and \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Accounting Perspectives",
+            "id": "TYrEu7aX6QkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1911-3838.2011.00017.x",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1534235",
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=714268827004996173&as_sdt=5,33&sciodt=0,33&hl=en&num=8",
+            "displayed_link": "J Jones, G Spraakman\u00a0- Accounting Perspectives, 2011 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1534235"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=714268827004996173&hl=en&num=8&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "714268827004996173"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=714268827004996173&as_sdt=5,33&sciodt=0,33&hl=en&num=8"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:TYrEu7aX6QkJ:scholar.google.com/&scioq=scientific+research+ethics+case+study+academic+misconduct&hl=en&num=8&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

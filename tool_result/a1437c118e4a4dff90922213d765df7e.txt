@@ -1,0 +1,882 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:43:57.921712
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "phase-only spatial light modulator holographic display kinoform Gerchberg Saxton algorithm",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Enhancement of image quality utilizing time multiplexing phase only holograms",
+            "authors": [
+                "H Schr\u00f6der",
+                "M Kazhura"
+            ],
+            "abstract": "\u2026 with holograms generated using the Gerchberg-Saxton algorithm for computer-generated \u2026 light modulators use phase-only holograms (so-called kinoforms) to generate the desired light \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Emerging Digital Micromirror Device \u2026",
+            "id": "L6Wx_2PHRjAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12435/124350F/Enhancement-of-image-quality-utilizing-time-multiplexing-phase-only-holograms/10.1117/12.2655443.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:L6Wx_2PHRjAJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1",
+            "displayed_link": "H Schr\u00f6der, M Kazhura\u00a0- Emerging Digital Micromirror Device\u00a0\u2026, 2023 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3478686994495808815&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "3478686994495808815"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:L6Wx_2PHRjAJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=3478686994495808815&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A speckle noise suppression method in phase-only holographic display based on an improved Gerchberg\u2013Saxton algorithm",
+            "authors": [
+                "M Hua",
+                "Y Chen",
+                "T Zhang",
+                "M Zhou",
+                "W Zou",
+                "J Wu"
+            ],
+            "abstract": "A speckle noise suppression method in phase-only holographic display based on an improved Gerchberg\u2013Saxton algorithm - \u2026 based on an improved Gerchberg\u2013Saxton algorithm \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Optik",
+            "id": "q2vjkSsaDw4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030402621019136",
+            "pdf_url": "https://drive.google.com/file/d/1YEgP1Dx64WtdIvOXknWJhMFbpwS5mgDX/view",
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1013057215615167403&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "M Hua, Y Chen, T Zhang, M Zhou, W Zou, J Wu\u00a0- Optik, 2022 - Elsevier",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/1YEgP1Dx64WtdIvOXknWJhMFbpwS5mgDX/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1013057215615167403&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "1013057215615167403"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=1013057215615167403&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:q2vjkSsaDw4J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Active optical tracking with spatial light modulators",
+            "authors": [
+                "S Mawhorter"
+            ],
+            "abstract": "\u2026 A Gerchberg-Saxton algorithm will subsequently use the detected \u2026 Gerchberg-Saxton algorithm yields a phase only map for multiple spot beam steering which is called the holographic \u2026",
+            "publication_year": "2005",
+            "publication_journal": "book",
+            "id": "nmrBL7JFxpEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://apps.dtic.mil/sti/html/tr/ADA450037/",
+            "pdf_url": "https://apps.dtic.mil/sti/tr/pdf/ADA450037.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10504159812495960734&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "S Mawhorter - 2005 - apps.dtic.mil",
+            "resources": [
+                {
+                    "title": "dtic.mil",
+                    "type": "PDF",
+                    "link": "https://apps.dtic.mil/sti/tr/pdf/ADA450037.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=10504159812495960734&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:nmrBL7JFxpEJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Time multiplex phase only sub holograms",
+            "authors": [
+                "H Schroeder",
+                "R Danov"
+            ],
+            "abstract": "\u2026 \u2019s spatial light modulators. The phase-only holograms (also referred to as a kinoform) used in \u2026 Holographic displays require a phase shift of 2\u03c0 for an efficient image generation. Such an \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Emerging Digital Micromirror Device \u2026",
+            "id": "JGZxfkwJrL4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11698/116980P/Time-multiplex-phase-only-sub-holograms/10.1117/12.2584321.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13739366787344066084&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "H Schroeder, R Danov\u00a0- Emerging Digital Micromirror Device\u00a0\u2026, 2021 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13739366787344066084&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "13739366787344066084"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=13739366787344066084&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:JGZxfkwJrL4J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic reconstructions using phase-only spatial light modulators",
+            "authors": [
+                "F Yaras",
+                "M Kovachev",
+                "R Ilieva\u2026"
+            ],
+            "abstract": "\u2026 of holographic reconstructions using phase-only SLMs. In our experiments Gerchberg-Saxton iterative algorithm was \u2026 of the Gerchberg-Saxton algorithm for producing phase holograms \u2026",
+            "publication_year": "2008",
+            "publication_journal": "\u2026 Display of 3D Video",
+            "id": "rQYNIbKkEigJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/4569826/",
+            "pdf_url": "https://www.researchgate.net/profile/Mostafa-Agour/publication/4343277_Holographic_Reconstructions_Using_Phase-Only_Spatial_Light_Modulators/links/0deec51b723622131e000000/Holographic-Reconstructions-Using-Phase-Only-Spatial-Light-Modulators.pdf",
+            "categories": [],
+            "cited_by_count": 23,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2887551396063545005&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "F Yaras, M Kovachev, R Ilieva\u2026\u00a0- \u2026\u00a0Display of 3D Video, 2008 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Mostafa-Agour/publication/4343277_Holographic_Reconstructions_Using_Phase-Only_Spatial_Light_Modulators/links/0deec51b723622131e000000/Holographic-Reconstructions-Using-Phase-Only-Spatial-Light-Modulators.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2887551396063545005&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "2887551396063545005"
+                },
+                "cited_by": {
+                    "total": "Cited by 23",
+                    "link": "https://scholar.google.com/scholar?cites=2887551396063545005&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rQYNIbKkEigJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "RECONSTRUCTION OF MULTIPLE POINT SOURCES BY EMPLOYING A MODIFIED GERCHBERG-SAXTON ITERATIVE ALGORITHM",
+            "authors": [
+                "HALS MAITHAM"
+            ],
+            "abstract": "\u2026 to a spatial light modulator (SLM). This provides digital \u2026 We determine a phase-only digital hologram calculation \u2026 is the kinoform method which is a special hologram encoding \u2026",
+            "publication_year": "2018",
+            "publication_journal": "book",
+            "id": "EqHxiQb1oTEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/125181194/161773076.pdf",
+            "pdf_url": "https://www.academia.edu/download/125181194/161773076.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:EqHxiQb1oTEJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1",
+            "displayed_link": "HALS MAITHAM - 2018 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/125181194/161773076.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3576408987541807378&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "3576408987541807378"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:EqHxiQb1oTEJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=3576408987541807378&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Reconstruction of multiple point sources by employing a modified Gerchberg-Saxton iterative algorithm",
+            "authors": [
+                "M Habool Al-Shamery"
+            ],
+            "abstract": "\u2026 to a spatial light modulator (SLM). This provides digital \u2026 We determine a phase-only digital hologram calculation \u2026 is the kinoform method which is a special hologram encoding \u2026",
+            "publication_year": "2018",
+            "publication_journal": "book",
+            "id": "n-5AOwfAmL8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://sussex.figshare.com/articles/thesis/Reconstruction_of_multiple_point_sources_by_employing_a_modified_Gerchberg-Saxton_iterative_algorithm/23463230",
+            "pdf_url": "https://sussex.figshare.com/articles/thesis/Reconstruction_of_multiple_point_sources_by_employing_a_modified_Gerchberg-Saxton_iterative_algorithm/23463230/1/files/41171840.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:n-5AOwfAmL8J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1",
+            "displayed_link": "M Habool Al-Shamery - 2018 - sussex.figshare.com",
+            "resources": [
+                {
+                    "title": "figshare.com",
+                    "type": "PDF",
+                    "link": "https://sussex.figshare.com/articles/thesis/Reconstruction_of_multiple_point_sources_by_employing_a_modified_Gerchberg-Saxton_iterative_algorithm/23463230/1/files/41171840.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13805995794995670687&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "13805995794995670687"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:n-5AOwfAmL8J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=13805995794995670687&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic near-eye display system based on double-convergence light Gerchberg-Saxton algorithm",
+            "authors": [
+                "P Sun",
+                "S Chang",
+                "S Liu",
+                "X Tao",
+                "C Wang",
+                "Z Zheng"
+            ],
+            "abstract": "\u2026 factors, and spatial light modulator encodings to achieve full \u2026 realize 3D display, we utilize a phase-only Liquid Crystal on \u2026 and 3D holographic display based on DCL-GS algorithm. The \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Optics Express",
+            "id": "PVzTrlgbxBMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-26-8-10140",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-26-8-10140&seq=0",
+            "categories": [],
+            "cited_by_count": 91,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1424293449860078653&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "P Sun, S Chang, S Liu, X Tao, C Wang, Z Zheng\u00a0- Optics Express, 2018 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-26-8-10140&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1424293449860078653&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "1424293449860078653"
+                },
+                "cited_by": {
+                    "total": "Cited by 91",
+                    "link": "https://scholar.google.com/scholar?cites=1424293449860078653&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:PVzTrlgbxBMJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "On the Effectiveness of Kinoform Operations in Holography",
+            "authors": [
+                "Z Zhang",
+                "C Dong"
+            ],
+            "abstract": "\u2026 to design a phase-only hologram and the spatial light modulator (\u2026 display and guarantee high diffraction efficiency. We also show the kinoform operation of two superposed phase-only \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Proceedings of the 3rd International Conference on \u2026",
+            "id": "c1w3ojW-pHkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://dl.acm.org/doi/abs/10.1145/3403746.3403913",
+            "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3403746.3403913",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8765339912333909107&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "Z Zhang, C Dong\u00a0- Proceedings of the 3rd International Conference on\u00a0\u2026, 2020 - dl.acm.org",
+            "resources": [
+                {
+                    "title": "acm.org",
+                    "type": "PDF",
+                    "link": "https://dl.acm.org/doi/pdf/10.1145/3403746.3403913"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=8765339912333909107&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:c1w3ojW-pHkJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-quality and efficient phase-only hologram generation method based on complex amplitude constrained Gerchberg-Saxton algorithm",
+            "authors": [
+                "YH Hou",
+                "ZS Li",
+                "YW Zheng",
+                "Q Huang",
+                "YL Li",
+                "D Wang\u2026"
+            ],
+            "abstract": "\u2026 The holographic display garners widespread attention for its \u2026 phase-only hologram generation method is proposed based on the complex amplitude constrained GS (CAC-GS) algorithm\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Displays",
+            "id": "rDnLkdGuhtsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0141938225000022",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15818522956302858668&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "YH Hou, ZS Li, YW Zheng, Q Huang, YL Li, D Wang\u2026\u00a0- Displays, 2025 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15818522956302858668&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "15818522956302858668"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=15818522956302858668&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:rDnLkdGuhtsJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Speckle-suppressed phase-only holographic three-dimensional display based on double-constraint Gerchberg\u2013Saxton algorithm",
+            "authors": [
+                "C Chang",
+                "J Xia",
+                "L Yang",
+                "W Lei",
+                "Z Yang",
+                "J Chen"
+            ],
+            "abstract": "\u2026 method to suppress speckle by modulating the amplitude and phase \u2026 phase-only spatial light modulators (SLMs) [6]. Li proposed a method to reduce the speckle in holographic displays \u2026",
+            "publication_year": "2015",
+            "publication_journal": "Applied optics",
+            "id": "mYIEEK05xnsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-54-23-6994",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-54-23-6994&seq=0",
+            "categories": [],
+            "cited_by_count": 191,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8918879527514702489&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "C Chang, J Xia, L Yang, W Lei, Z Yang, J Chen\u00a0- Applied optics, 2015 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-54-23-6994&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8918879527514702489&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "8918879527514702489"
+                },
+                "cited_by": {
+                    "total": "Cited by 191",
+                    "link": "https://scholar.google.com/scholar?cites=8918879527514702489&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mYIEEK05xnsJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Exposure Tool for Lithography on Tilted and Curved Surfaces Using Spatial Light Modulator",
+            "authors": [
+                "JR Gatabi"
+            ],
+            "abstract": "\u2026 Gerchberg Saxton algorithm that was developed for Fraunhofer diffraction was adapted for finite projection \u2026 part of the project using a phase only spatial light modulator (SLM). Three \u2026",
+            "publication_year": "2013",
+            "publication_journal": "book",
+            "id": "zFZGyybfOQ4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://digital.library.txstate.edu/bitstreams/39a412f7-596b-4996-b684-e28a62044bd0/download",
+            "pdf_url": "https://digital.library.txstate.edu/bitstreams/39a412f7-596b-4996-b684-e28a62044bd0/download",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:zFZGyybfOQ4J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1",
+            "displayed_link": "JR Gatabi - 2013 - digital.library.txstate.edu",
+            "resources": [
+                {
+                    "title": "txstate.edu",
+                    "type": "PDF",
+                    "link": "https://digital.library.txstate.edu/bitstreams/39a412f7-596b-4996-b684-e28a62044bd0/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1025095747915634380&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "1025095747915634380"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:zFZGyybfOQ4J:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=1025095747915634380&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "3-D modified Gerchberg\u2013Saxton algorithm developed for panoramic computer-generated phase-only holographic display",
+            "authors": [
+                "CY Chen",
+                "WC Li",
+                "HT Chang",
+                "CH Chuang\u2026"
+            ],
+            "abstract": "\u2026 a stereoscopic image with spatial light modulators (SLMs) and laser illumination [3]. Nevertheless, there are still problems in these applications, such as the zero-order light, high \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Journal of the Optical \u2026",
+            "id": "hH_5WUuNBwsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=josab-34-5-B42",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=josab-34-5-B42&seq=0",
+            "categories": [],
+            "cited_by_count": 38,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=794759214025768836&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "CY Chen, WC Li, HT Chang, CH Chuang\u2026\u00a0- Journal of the Optical\u00a0\u2026, 2017 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=josab-34-5-B42&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=794759214025768836&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "794759214025768836"
+                },
+                "cited_by": {
+                    "total": "Cited by 38",
+                    "link": "https://scholar.google.com/scholar?cites=794759214025768836&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:hH_5WUuNBwsJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Kinoform synthesis using phase Fourier hologram as basis for iterative algorithm",
+            "authors": [
+                "PA Cheremkhin",
+                "NN Evtikhiev\u2026"
+            ],
+            "abstract": "\u2026 spatial light modulators phase fluctuations there is a zero diffraction order often present which leads to necessity of spatial \u2026 For kinoform synthesis modified Gerchberg-Saxton algorithm \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Practical Holography \u2026",
+            "id": "WRIW29QvuUIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/10558/105580X/Kinoform-synthesis-using-phase-Fourier-hologram-as-basis-for-iterative/10.1117/12.2289989.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:WRIW29QvuUIJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1",
+            "displayed_link": "PA Cheremkhin, NN Evtikhiev\u2026\u00a0- Practical Holography\u00a0\u2026, 2018 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4807926668449944153&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "4807926668449944153"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:WRIW29QvuUIJ:scholar.google.com/&scioq=phase-only+spatial+light+modulator+holographic+display+kinoform+Gerchberg+Saxton+algorithm&hl=en&num=15&as_sdt=0,44&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=4807926668449944153&hl=en&num=15&as_sdt=0,44&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dynamic compensatory Gerchberg\u2013Saxton algorithm for multiple-plane reconstruction in holographic displays",
+            "authors": [
+                "P Zhou",
+                "Y Li",
+                "S Liu",
+                "Y Su"
+            ],
+            "abstract": "\u2026 used for phase-only computer-generated holograms. \u2026 A holographic display is generally realized by loading a computer-generated hologram (CGH) [5\u20139] onto a spatial light modulator, \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Optics Express",
+            "id": "cQIX2djk35MJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-27-6-8958",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-27-6-8958&seq=0",
+            "categories": [],
+            "cited_by_count": 54,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10655486863388115569&as_sdt=5,44&sciodt=0,44&hl=en&num=15",
+            "displayed_link": "P Zhou, Y Li, S Liu, Y Su\u00a0- Optics Express, 2019 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-27-6-8958&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10655486863388115569&hl=en&num=15&as_sdt=0,44&as_vis=1",
+                    "cluster_id": "10655486863388115569"
+                },
+                "cited_by": {
+                    "total": "Cited by 54",
+                    "link": "https://scholar.google.com/scholar?cites=10655486863388115569&as_sdt=5,44&sciodt=0,44&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=KymeuHAAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

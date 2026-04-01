@@ -1,0 +1,853 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:35.337186
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "vertical cavity surface emitting laser VCSEL fiber coupling efficiency divergence",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Chip-level integrated diffractive optical microlenses for multimode vertical-cavity surface-emitting laser to fiber coupling",
+            "authors": [
+                "T Ammer",
+                "MT Gale",
+                "M Rossi"
+            ],
+            "abstract": "\u2026 for coupling lenses replicated of single device VCSEL chips. For the measurements of the \u2026 coupling efficiency decreases with the VCSEL current, due to the increasing beam divergence\u2026",
+            "publication_year": "2002",
+            "publication_journal": "Optical Engineering",
+            "id": "6HKVqEqWFNcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/Optical-Engineering/volume-41/issue-12/0000/Chip-level-integrated-diffractive-optical-micro-lenses-for-multimode-vertical/10.1117/1.1518994.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 12,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15498177465088832232&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Ammer, MT Gale, M Rossi\u00a0- Optical Engineering, 2002 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15498177465088832232&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15498177465088832232"
+                },
+                "cited_by": {
+                    "total": "Cited by 12",
+                    "link": "https://scholar.google.com/scholar?cites=15498177465088832232&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6HKVqEqWFNcJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analysis of vertical cavity surface emitting laser diodes (VCSEL)",
+            "authors": [
+                "KJ Ebeling"
+            ],
+            "abstract": "\u2026 where R&\u00ab denotes the reflectivity of the external cavity and rjc is the coupling efficiency from VCSEL and fibre. Above a critical feedback level, chaotic oscillation in the coupled \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Semiconductor Quantum Optoelectronics",
+            "id": "0ZY9ot7F3toJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.1201/9781003072829-9&type=chapterpdf",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15771260505093412561&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "KJ Ebeling\u00a0- Semiconductor Quantum Optoelectronics, 2020 - api.taylorfrancis.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15771260505093412561&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15771260505093412561"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=15771260505093412561&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:0ZY9ot7F3toJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vertical cavity surface emitting lasers (VCSELs)",
+            "authors": [
+                "KD Choquette"
+            ],
+            "abstract": "\u2026 Finally, two-dimensional VCSEL arrays are introduced, and the \u2026 of the future trends in VCSEL development and performance. \u2026 are their excellent coupling to optical fiber, low operation \u2026",
+            "publication_year": "2013",
+            "publication_journal": "Semiconductor Lasers",
+            "id": "mvzgJdstpxUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/B9780857091215500084",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 13,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1560266215163755674&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "KD Choquette\u00a0- Semiconductor Lasers, 2013 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1560266215163755674&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1560266215163755674"
+                },
+                "cited_by": {
+                    "total": "Cited by 13",
+                    "link": "https://scholar.google.com/scholar?cites=1560266215163755674&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mvzgJdstpxUJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Low divergence coherently coupled vertical cavity surface emitting laser ring arrays",
+            "authors": [
+                "N Jahan",
+                "KA Lakomy",
+                "P Strzebonski\u2026"
+            ],
+            "abstract": "\u2026 a method to reduce beam divergence from coherently-coupled ring arrays of photonic crystal vertical cavity surface emitting lasers (VCSELs). The photonic crystal etched into the top \u2026",
+            "publication_year": "2022",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "HPhu-k4wkbYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/9767675/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/4563994/9758988/09767675.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13155349102293088284&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "N Jahan, KA Lakomy, P Strzebonski\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2022 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/4563994/9758988/09767675.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13155349102293088284&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13155349102293088284"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=13155349102293088284&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HPhu-k4wkbYJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vertical-cavity surface-emitting laser arrays",
+            "authors": [
+                "RA Morgan",
+                "MK Hibbs-Brenner"
+            ],
+            "abstract": "\u2026 applications for VCSELs (particularly at 980 nm) for fiber amplifier pumps, illuminators, etc. \u2026 in divergence occurs in these hybrid-DBR spatially filtered VCSELs; the divergence varies \u2026",
+            "publication_year": "1995",
+            "publication_journal": "\u2026 -Grating Light-Emitting \u2026",
+            "id": "MTwlW_64LFIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/2398/0000/Vertical-cavity-surface-emitting-laser-arrays/10.1117/12.206347.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 34,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5921311012675730481&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "RA Morgan, MK Hibbs-Brenner\u00a0- \u2026\u00a0-Grating Light-Emitting\u00a0\u2026, 1995 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5921311012675730481&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "5921311012675730481"
+                },
+                "cited_by": {
+                    "total": "Cited by 34",
+                    "link": "https://scholar.google.com/scholar?cites=5921311012675730481&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:MTwlW_64LFIJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical feedback in vertical-cavity surface-emitting lasers",
+            "authors": [
+                "A Hsu",
+                "JFP Seurin",
+                "SL Chuang\u2026"
+            ],
+            "abstract": "\u2026 operation and a 2 2 vector propagation matrix method used to model a combined VCSEL and fiber structure. In Section III, we present the experimental results and compare these \u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE journal of \u2026",
+            "id": "4vh9U-xJIlcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/970912/",
+            "pdf_url": "http://vcsel.mntl.illinois.edu/publications/journals/2001_JQE_Hsu.pdf",
+            "categories": [],
+            "cited_by_count": 38,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6278662109869766882&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Hsu, JFP Seurin, SL Chuang\u2026\u00a0- IEEE journal of\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "illinois.edu",
+                    "type": "PDF",
+                    "link": "http://vcsel.mntl.illinois.edu/publications/journals/2001_JQE_Hsu.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6278662109869766882&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6278662109869766882"
+                },
+                "cited_by": {
+                    "total": "Cited by 38",
+                    "link": "https://scholar.google.com/scholar?cites=6278662109869766882&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4vh9U-xJIlcJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced performance of 32 GHz up to 200 km vertical cavity surface emitting laser (VCSEL) for fronthaul radio over fiber system",
+            "authors": [
+                "SK Jalal",
+                "RZY Al-Maqdici"
+            ],
+            "abstract": "\u2026 sources with narrow spectrum bandwidth have high immunity against fiber impairments and \u2026 vertical cavity surface emitting laser (VCSEL) source in fronthaul radio over fiber (ROF) \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Arabian Journal for Science and Engineering",
+            "id": "HFvM6qdCZg0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1007/s13369-022-07225-2",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=965532459083782940&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "SK Jalal, RZY Al-Maqdici\u00a0- Arabian Journal for Science and Engineering, 2023 - Springer",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=965532459083782940&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "965532459083782940"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=965532459083782940&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:HFvM6qdCZg0J:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Impact of waveguide input coupling on vertical cavity surface emitting laser diodes",
+            "authors": [
+                "S Schwarz"
+            ],
+            "abstract": "\u2026 the basics of vertical cavity surface emitting laser (VCSEL) \u2026 has low divergence compared to edge emitting laser diodes, \u2026 be a change in fiber coupling efficiency of the different modes. \u2026",
+            "publication_year": "2009",
+            "publication_journal": "book",
+            "id": "o4XLCcHoibEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://repositum.tuwien.at/handle/20.500.12708/13001",
+            "pdf_url": "https://repositum.tuwien.at/bitstream/20.500.12708/13001/2/Schwarz%20Stefan%20-%202009%20-%20Impact%20of%20waveguide%20input%20coupling%20on%20vertical%20cavity...pdf",
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12793012132313269667&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Schwarz - 2009 - repositum.tuwien.at",
+            "resources": [
+                {
+                    "title": "tuwien.at",
+                    "type": "PDF",
+                    "link": "https://repositum.tuwien.at/bitstream/20.500.12708/13001/2/Schwarz%20Stefan%20-%202009%20-%20Impact%20of%20waveguide%20input%20coupling%20on%20vertical%20cavity...pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=12793012132313269667&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:o4XLCcHoibEJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Antireflective vertical-cavity surface-emitting laser for LiDAR",
+            "authors": [
+                "C Zhang",
+                "H Li",
+                "D Liang"
+            ],
+            "abstract": "\u2026 vertical-cavity surface-emitting laser (AR-VCSEL) and demonstrate multijunction AR-VCSEL arrays with ultrasmall divergence \u2026 the emission of one specific emitter into an optical fiber (\u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nature Communications",
+            "id": "krY6uEc7kFgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41467-024-44754-w",
+            "pdf_url": "https://www.nature.com/articles/s41467-024-44754-w.pdf",
+            "categories": [],
+            "cited_by_count": 53,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6381665851203565202&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Zhang, H Li, D Liang\u00a0- Nature Communications, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41467-024-44754-w.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6381665851203565202&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6381665851203565202"
+                },
+                "cited_by": {
+                    "total": "Cited by 53",
+                    "link": "https://scholar.google.com/scholar?cites=6381665851203565202&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:krY6uEc7kFgJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Coherent coupling of vertical-cavity surface-emitting laser arrays",
+            "authors": [
+                "DF Siriani",
+                "KD Choquette"
+            ],
+            "abstract": "\u2026 coupling in two-dimensional vertical-cavity surface-emitting \u2026 -coupling physics for each method will be supplemented by specific examples of two-dimensional VCSEL array coupling. \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Semiconductors and Semimetals",
+            "id": "IYm41-Q2bOUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/B978012391066000006X",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16531648688669886753&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "DF Siriani, KD Choquette\u00a0- Semiconductors and Semimetals, 2012 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16531648688669886753&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16531648688669886753"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=16531648688669886753&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:IYm41-Q2bOUJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Topological-cavity surface-emitting laser",
+            "authors": [
+                "L Yang",
+                "G Li",
+                "X Gao",
+                "L Lu"
+            ],
+            "abstract": "\u2026 condition by a 1,064 nm fibre laser. The lasing spectrum is \u2026 , a commercial VCSEL has a typical divergence angle of 20 (\u2026 Both limitations are tied to the fact that the vertical cavities are \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Nature Photonics",
+            "id": "9zywEIeVDhIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41566-022-00972-6",
+            "pdf_url": "https://l01.iphy.ac.cn/linglu/pdf/2022_TCSEL.pdf",
+            "categories": [],
+            "cited_by_count": 228,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1301141749689761015&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Yang, G Li, X Gao, L Lu\u00a0- Nature Photonics, 2022 - nature.com",
+            "resources": [
+                {
+                    "title": "iphy.ac.cn",
+                    "type": "PDF",
+                    "link": "https://l01.iphy.ac.cn/linglu/pdf/2022_TCSEL.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1301141749689761015&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1301141749689761015"
+                },
+                "cited_by": {
+                    "total": "Cited by 228",
+                    "link": "https://scholar.google.com/scholar?cites=1301141749689761015&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:9zywEIeVDhIJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Simulation studies on polarization modulated vertical cavity surface emitting laser for combined fiber and free space optical links",
+            "authors": [
+                "KM Krishna",
+                "MG Madhan",
+                "P Ashok"
+            ],
+            "abstract": "\u2026 VCSELs are the cost effective, low power laser diodes that \u2026 Also, VCSEL\u2019s circular cross section aperture and low divergence \u2026 with VCSEL as in [1] for controlling the laser beam profiles, \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Optik",
+            "id": "zTKfo9Zh1XsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030402620308548",
+            "pdf_url": "https://www.academia.edu/download/115240463/j.ijleo.2020.16501820240524-1-wav4b.pdf",
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8923145811200520909&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "KM Krishna, MG Madhan, P Ashok\u00a0- Optik, 2020 - Elsevier",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/115240463/j.ijleo.2020.16501820240524-1-wav4b.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8923145811200520909&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8923145811200520909"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=8923145811200520909&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:zTKfo9Zh1XsJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vertical External Cavity Surface Emitting Lasers: VECSEL Technology and Applications",
+            "authors": [
+                "M Jetter",
+                "P Michler"
+            ],
+            "abstract": "\u2026 vertical cavity laser structures with grown multilayer \u2026 These developments enabled diode VCSELs in the late 1980s\u2026 ~200 mW in single mode fiber. We started to look into ways \u2026",
+            "publication_year": "2021",
+            "publication_journal": "book",
+            "id": "BzH-V5MTqAgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=v5dDEAAAQBAJ&oi=fnd&pg=PT21&dq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&ots=BfSSN-pXag&sig=OaCmy-niHggMMlArIP2uXJL8rPA",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 24,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=623770071948210439&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Jetter, P Michler - 2021 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=623770071948210439&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "623770071948210439"
+                },
+                "cited_by": {
+                    "total": "Cited by 24",
+                    "link": "https://scholar.google.com/scholar?cites=623770071948210439&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:BzH-V5MTqAgJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "850 nm vertical-cavity surface-emitting laser arrays with enhanced high-speed transmission performance over a standard multimode fiber",
+            "authors": [
+                "JL Yen",
+                "XN Chen",
+                "KL Chi",
+                "J Chen\u2026"
+            ],
+            "abstract": "\u2026 allow a reasonable coupling efficiency with a single-core MMF. The use of VCSEL units with Zn-\u2026 Nevertheless, the measured output optical spectra and far-field divergence angles of our \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "gbi-_e1TCAAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-35-15-3242",
+            "pdf_url": "https://staff.ee.ncu.edu.tw/jwshi/public_html/downloadfile/i503.pdf",
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2344081443174529&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "JL Yen, XN Chen, KL Chi, J Chen\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2017 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "ncu.edu.tw",
+                    "type": "PDF",
+                    "link": "https://staff.ee.ncu.edu.tw/jwshi/public_html/downloadfile/i503.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2344081443174529&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2344081443174529"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=2344081443174529&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:gbi-_e1TCAAJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vertical cavity surface emitting laser based hybrid fiber-free space optic link for passive optical network applications",
+            "authors": [
+                "KM Krishna",
+                "MG Madhan"
+            ],
+            "abstract": "\u2026 employing Vertical Cavity Surface Emitting Laser (VCSEL) based Single Mode Fiber (SMF) link followed by Free Space Optic (FSO) transmission, is investigated. The VCSEL is biased \u2026",
+            "publication_year": "2018",
+            "publication_journal": "Optik",
+            "id": "1WS0m9eRLuYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/88011152/j.ijleo.2018.06.07920220627-1-1psmo6b.pdf",
+            "pdf_url": "https://www.academia.edu/download/88011152/j.ijleo.2018.06.07920220627-1-1psmo6b.pdf",
+            "categories": [],
+            "cited_by_count": 36,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16586354832868402389&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "KM Krishna, MG Madhan\u00a0- Optik, 2018 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/88011152/j.ijleo.2018.06.07920220627-1-1psmo6b.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 36",
+                    "link": "https://scholar.google.com/scholar?cites=16586354832868402389&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:1WS0m9eRLuYJ:scholar.google.com/&scioq=vertical+cavity+surface+emitting+laser+VCSEL+fiber+coupling+efficiency+divergence&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

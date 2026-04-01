@@ -1,0 +1,911 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:44:30.771621
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "orbital angular momentum OAM optical vortex spatial light modulator generation requirements",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Probing the limits of orbital angular momentum generation and detection with spatial light modulators",
+            "authors": [
+                "J Pinnell",
+                "V Rodriguez-Fajardo",
+                "A Forbes"
+            ],
+            "abstract": "\u2026 beams carrying orbital angular momentum (OAM). Our main \u2026 optical vortex mode with topological charge $\\ell = 600$ \u2026 and very small numbers required for the generation of the digital \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Journal of Optics",
+            "id": "8_4uiQMBfOgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/2040-8986/abcd02/meta",
+            "pdf_url": "https://arxiv.org/pdf/2009.06605",
+            "categories": [],
+            "cited_by_count": 54,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16752265828609490675&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "J Pinnell, V Rodriguez-Fajardo, A Forbes\u00a0- Journal of Optics, 2021 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2009.06605"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16752265828609490675&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16752265828609490675"
+                },
+                "cited_by": {
+                    "total": "Cited by 54",
+                    "link": "https://scholar.google.com/scholar?cites=16752265828609490675&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8_4uiQMBfOgJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dynamic generation and detection of optical vortices by means of spatial light modulators",
+            "authors": [
+                "R DE VALLIER"
+            ],
+            "abstract": "\u2026 of light beams carrying orbital angular momentum (OAM) is \u2026 forms of light beams carrying orbital angular momentum, that \u2026 At this point, having the required theoretical knowledge, it has \u2026",
+            "publication_year": null,
+            "publication_journal": "thesis.unipd.it",
+            "id": "AQJn2gmgpgkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://thesis.unipd.it/handle/20.500.12608/41586",
+            "pdf_url": "https://thesis.unipd.it/bitstream/20.500.12608/41586/1/DeVallier_Rugiada.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:AQJn2gmgpgkJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "R DE VALLIER - thesis.unipd.it",
+            "resources": [
+                {
+                    "title": "unipd.it",
+                    "type": "PDF",
+                    "link": "https://thesis.unipd.it/bitstream/20.500.12608/41586/1/DeVallier_Rugiada.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=695419156654653953&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "695419156654653953"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:AQJn2gmgpgkJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=695419156654653953&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Potential of vortex beams with orbital angular momentum modulation for deep-space optical communication",
+            "authors": [
+                "X Wang",
+                "Y Liu",
+                "L Guo",
+                "H Li"
+            ],
+            "abstract": "\u2026 OAM states of single photon. The transceiver units are based on spatial light modulators to perform the modulation \u2026 as vortex beams or optical vortices, which imply that the light wave\u2019s \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Optical Engineering",
+            "id": "8Mkv6fa3WbwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/optical-engineering/volume-53/issue-5/056107/Potential-of-vortex-beams-with-orbital-angular-momentum-modulation-for/10.1117/1.OE.53.5.056107.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13572081223159761392&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "X Wang, Y Liu, L Guo, H Li\u00a0- Optical Engineering, 2014 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13572081223159761392&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13572081223159761392"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=13572081223159761392&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8Mkv6fa3WbwJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Generation of photon orbital angular momentum and its application in space division multiplexing",
+            "authors": [
+                "TM Olaleye",
+                "PA Ribeiro",
+                "M Raposo"
+            ],
+            "abstract": "\u2026 three decades, light\u2019s orbital angular momentum (OAM) has \u2026 in the creation and detection of optical vortex as well as some \u2026 -wave plate; SLM\u2014spatial light modulator; Col\u2014collimator; \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Photonics",
+            "id": "whsBXloumcoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/10/6/664",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14598750632757238722&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "TM Olaleye, PA Ribeiro, M Raposo\u00a0- Photonics, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/10/6/664"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14598750632757238722&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "14598750632757238722"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=14598750632757238722&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:whsBXloumcoJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spatiotemporal optical vortices: Toward tailoring orbital angular momentum of light in full space-time",
+            "authors": [
+                "W Chen",
+                "Y Liu",
+                "YQ Lu"
+            ],
+            "abstract": "\u2026 angle) carries orbital angular momentum (OAM) with a value \u2026 a phase device (eg, a spatial light modulator). In this process, \u2026 OAM generator under irradiating vertically by optical pulses. \u2026",
+            "publication_year": "2023",
+            "publication_journal": "ACS Photonics",
+            "id": "iGXo2ZdkNZwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.2c01524",
+            "pdf_url": "https://drive.google.com/file/d/1YbfBlNRlUXYlfNg7YAjZHvRV67cq0pqH/view",
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11256013447041148296&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "W Chen, Y Liu, YQ Lu\u00a0- ACS Photonics, 2023 - ACS Publications",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/1YbfBlNRlUXYlfNg7YAjZHvRV67cq0pqH/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11256013447041148296&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11256013447041148296"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=11256013447041148296&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:iGXo2ZdkNZwJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-quality tunable optical vortex arrays with multiple states of orbital angular momentum",
+            "authors": [
+                "C Xu",
+                "X Chen",
+                "Y Cai",
+                "Y Wang"
+            ],
+            "abstract": "\u2026 orbital angular momentum (OAM) by uploading computer-generated holograms that are specially designed onto a liquid crystal spatial light modulator\u2026 function is required to incorporate \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Optics & Laser Technology",
+            "id": "f-OMLH_aaMsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030399223009222",
+            "pdf_url": "https://drive.google.com/file/d/18sF751QJ4ScQqxgCrK0BXwZOE4qEOMhd/view",
+            "categories": [],
+            "cited_by_count": 12,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14657205227020411775&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "C Xu, X Chen, Y Cai, Y Wang\u00a0- Optics & Laser Technology, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/18sF751QJ4ScQqxgCrK0BXwZOE4qEOMhd/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14657205227020411775&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "14657205227020411775"
+                },
+                "cited_by": {
+                    "total": "Cited by 12",
+                    "link": "https://scholar.google.com/scholar?cites=14657205227020411775&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:f-OMLH_aaMsJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Vortex beam: generation and detection of orbital angular momentum",
+            "authors": [
+                "Y Bai",
+                "H Lv",
+                "X Fu",
+                "Y Yang"
+            ],
+            "abstract": "\u2026 ], digital devices [such as spatial light modulator (SLM) and digital \u2026 SPP is only for the generation of optical vortices with specific \u2026 the methods for generating and detecting the OAM in a \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Chinese Optics Letters",
+            "id": "n7YZ6iHVnEUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=col-20-1-012601",
+            "pdf_url": "https://www.researching.cn/HiringPubPDF/COL-21-0505.pdf",
+            "categories": [],
+            "cited_by_count": 199,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5016118426622080671&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "Y Bai, H Lv, X Fu, Y Yang\u00a0- Chinese Optics Letters, 2022 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "researching.cn",
+                    "type": "PDF",
+                    "link": "https://www.researching.cn/HiringPubPDF/COL-21-0505.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5016118426622080671&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5016118426622080671"
+                },
+                "cited_by": {
+                    "total": "Cited by 199",
+                    "link": "https://scholar.google.com/scholar?cites=5016118426622080671&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:n7YZ6iHVnEUJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Generation of spatiotemporal optical vortices with controllable transverse orbital angular momentum",
+            "authors": [
+                "A Chong",
+                "C Wan",
+                "J Chen",
+                "Q Zhan"
+            ],
+            "abstract": "\u2026 (ST) optical vortex with a controllable purely transverse OAM. \u2026 Even though the result is remarkable, it required a \u2026 , a pulse shaper 21 with a 2D spatial light modulator (SLM) with a \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Nature Photonics",
+            "id": "sMAEHfea0zcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41566-020-0587-z",
+            "pdf_url": "https://arxiv.org/pdf/1909.00275",
+            "categories": [],
+            "cited_by_count": 601,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4022729278306435248&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "A Chong, C Wan, J Chen, Q Zhan\u00a0- Nature Photonics, 2020 - nature.com",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/1909.00275"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4022729278306435248&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "4022729278306435248"
+                },
+                "cited_by": {
+                    "total": "Cited by 601",
+                    "link": "https://scholar.google.com/scholar?cites=4022729278306435248&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sMAEHfea0zcJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "A review of orbital angular momentum vortex waves for the next generation wireless communications",
+            "authors": [
+                "SK Noor",
+                "MNM Yasin",
+                "AM Ismail",
+                "MN Osman\u2026"
+            ],
+            "abstract": "\u2026 bandwidth or cell size is required. Radio Frequency (RF) \u2026 , Orbital Angular Momentum Vortex waves is referred as OAM waves throughout this paper. There are infinitely many OAM-\u2026",
+            "publication_year": "2022",
+            "publication_journal": "Ieee \u2026",
+            "id": "7YdiyVtBa0YJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/9852436/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel7/6287639/6514899/09852436.pdf",
+            "categories": [],
+            "cited_by_count": 107,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5074221267639502829&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "SK Noor, MNM Yasin, AM Ismail, MN Osman\u2026\u00a0- Ieee\u00a0\u2026, 2022 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel7/6287639/6514899/09852436.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5074221267639502829&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5074221267639502829"
+                },
+                "cited_by": {
+                    "total": "Cited by 107",
+                    "link": "https://scholar.google.com/scholar?cites=5074221267639502829&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7YdiyVtBa0YJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Free-space optical communication link using perfect vortex beams carrying orbital angular momentum (OAM)",
+            "authors": [
+                "F Zhu",
+                "S Huang",
+                "W Shao",
+                "J Zhang",
+                "M Chen\u2026"
+            ],
+            "abstract": "\u2026 an optical vortex beam, the Laguerre-Gaussian (LG) vortex \u2026 perfect vortex beams by using a spatial light modulator loaded \u2026 the process of the generation of perfect vortex beams, we \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Optics \u2026",
+            "id": "oH6boDUMaf8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030401817301864",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 123,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18404254776693587616&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "F Zhu, S Huang, W Shao, J Zhang, M Chen\u2026\u00a0- Optics\u00a0\u2026, 2017 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18404254776693587616&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "18404254776693587616"
+                },
+                "cited_by": {
+                    "total": "Cited by 123",
+                    "link": "https://scholar.google.com/scholar?cites=18404254776693587616&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:oH6boDUMaf8J:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spatial-light-modulator-based multichannel data transmission by vortex beams of various orders",
+            "authors": [
+                "SN Khonina",
+                "SV Karpeev",
+                "MA Butt"
+            ],
+            "abstract": "\u2026 optical vortices (OVs), where m is the order of the optical \u2026 (TC), have the orbital angular momentum (OAM) proportional to m. \u2026 The optical fiber should also support the required number of \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Sensors",
+            "id": "Fn2qM2eujmoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/1424-8220/21/9/2988",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 104,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7678266172984950038&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "SN Khonina, SV Karpeev, MA Butt\u00a0- Sensors, 2021 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/1424-8220/21/9/2988"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7678266172984950038&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "7678266172984950038"
+                },
+                "cited_by": {
+                    "total": "Cited by 104",
+                    "link": "https://scholar.google.com/scholar?cites=7678266172984950038&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Fn2qM2eujmoJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Orbital angular momentum and beyond in free-space optical communications",
+            "authors": [
+                "J Wang",
+                "J Liu",
+                "S Li",
+                "Y Zhao",
+                "J Du",
+                "L Zhu"
+            ],
+            "abstract": "\u2026 and beyond, as well as generation and detection of OAM \u2026 to generate OAM beams, including spatial light modulator (SLM\u2026 to channel models were required to simulate the effects of \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Nanophotonics",
+            "id": "6hBDkrFrM9gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2021-0527/html",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 388,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15578913946411929834&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "J Wang, J Liu, S Li, Y Zhao, J Du, L Zhu\u00a0- Nanophotonics, 2022 - degruyterbrill.com",
+            "resources": [
+                {
+                    "title": "degruyterbrill.com",
+                    "type": "HTML",
+                    "link": "https://www.degruyterbrill.com/document/doi/10.1515/nanoph-2021-0527/html"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15578913946411929834&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "15578913946411929834"
+                },
+                "cited_by": {
+                    "total": "Cited by 388",
+                    "link": "https://scholar.google.com/scholar?cites=15578913946411929834&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=ks-ZUZkAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Orbital angular momentum lasers",
+            "authors": [
+                "A Forbes",
+                "L Mkhumbuza",
+                "L Feng"
+            ],
+            "abstract": "\u2026 Intracavity generation of OAM rather than external generation \u2026 spatial light modulator was used for OAM control and optical \u2026 bulk OAM lasers, on-chip OAM light sources similarly require \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nature Reviews Physics",
+            "id": "aEuantibrKEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s42254-024-00715-2",
+            "pdf_url": "https://www.researchgate.net/profile/Light-Mkhumbuza/publication/379883018_Orbital_angular_momentum_lasers/links/665dec25d59c846ad42eb331/Orbital-angular-momentum-lasers.pdf",
+            "categories": [],
+            "cited_by_count": 117,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11649857690776783720&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "A Forbes, L Mkhumbuza, L Feng\u00a0- Nature Reviews Physics, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Light-Mkhumbuza/publication/379883018_Orbital_angular_momentum_lasers/links/665dec25d59c846ad42eb331/Orbital-angular-momentum-lasers.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11649857690776783720&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11649857690776783720"
+                },
+                "cited_by": {
+                    "total": "Cited by 117",
+                    "link": "https://scholar.google.com/scholar?cites=11649857690776783720&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:aEuantibrKEJ:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Orbital angular momentum of light for communications",
+            "authors": [
+                "AE Willner",
+                "K Pang",
+                "H Song",
+                "K Zou",
+                "H Zhou"
+            ],
+            "abstract": "\u2026 generation/detection and (de)multiplexing, (b) classical free-\u2026 Structured light\u201d\u2014especially orbital angular momentum (OAM\u2026 On a fundamental level, these two techniques require that \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Applied Physics Reviews",
+            "id": "EnuewNoAPxEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apr/article/8/4/041312/979966",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 445,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1242712961712028434&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "AE Willner, K Pang, H Song, K Zou, H Zhou\u00a0- Applied Physics Reviews, 2021 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.orgFull View",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apr/article/8/4/041312/979966"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1242712961712028434&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1242712961712028434"
+                },
+                "cited_by": {
+                    "total": "Cited by 445",
+                    "link": "https://scholar.google.com/scholar?cites=1242712961712028434&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=Upzof3QAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Generation and decomposition of scalar and vector modes carrying orbital angular momentum: a review",
+            "authors": [
+                "S Pachava",
+                "R Dharmavarapu\u2026"
+            ],
+            "abstract": "\u2026 on spatial light modulation based on interferometric, diffractive, or metaoptics to generate OAM \u2026 of the generation, detection, and manipulation of optical vortex beams (OVB) with an \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Optical \u2026",
+            "id": "SUClyUHEXp4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/optical-engineering/volume-59/issue-4/041205/Generation-and-decomposition-of-scalar-and-vector-modes-carrying-orbital/10.1117/1.OE.59.4.041205.short",
+            "pdf_url": "https://www.spiedigitallibrary.org/journals/Optical-Engineering/volume-59/issue-4/041205/Generation-and-decomposition-of-scalar-and-vector-modes-carrying-orbital/10.1117/1.OE.59.4.041205.pdf",
+            "categories": [],
+            "cited_by_count": 78,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11411774292638384201&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "S Pachava, R Dharmavarapu\u2026\u00a0- Optical\u00a0\u2026, 2020 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "spiedigitallibrary.org",
+                    "type": "PDF",
+                    "link": "https://www.spiedigitallibrary.org/journals/Optical-Engineering/volume-59/issue-4/041205/Generation-and-decomposition-of-scalar-and-vector-modes-carrying-orbital/10.1117/1.OE.59.4.041205.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11411774292638384201&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11411774292638384201"
+                },
+                "cited_by": {
+                    "total": "Cited by 78",
+                    "link": "https://scholar.google.com/scholar?cites=11411774292638384201&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:SUClyUHEXp4J:scholar.google.com/&scioq=orbital+angular+momentum+OAM+optical+vortex+spatial+light+modulator+generation+requirements&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

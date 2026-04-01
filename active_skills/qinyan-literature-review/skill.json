@@ -1,0 +1,8 @@
+{
+  "name": "qinyan-literature-review",
+  "version": "1.0.0",
+  "description": "沁言学术文献综述生成 - 基于沁言学术OpenAPI大量检索文献，自动生成结构化的文献综述报告，包括研究背景、研究现状分类梳理、研究趋势、研究不足与展望。支持中英文输出，可生成完整综述初稿。触发词：文献综述、综述生成、literature review、写综述、生成综述、研究综述、综述报告",
+  "author": "",
+  "type": "prompt",
+  "update_url": "https://skill.qinyanai.com/api/v1/skills/qinyan-literature-review/version"
+}

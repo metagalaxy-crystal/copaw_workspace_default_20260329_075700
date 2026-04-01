@@ -1,0 +1,47 @@
+# tool_name: read_file
+# created_at: 2026-03-22T15:56:21.821257
+# ---
+/home/junsheng/.copaw/workspaces/default/active_skills/perplexity-search/scripts/perplexity_search.py  (lines 35-75 of 278)
+
+
+def check_api_key() -> Optional[str]:
+    """Check if OpenRouter API key is configured."""
+    api_key = os.environ.get("OPENROUTER_API_KEY")
+    if not api_key:
+        print("Error: OPENROUTER_API_KEY environment variable is not set.", file=sys.stderr)
+        print("\nTo set up your API key:", file=sys.stderr)
+        print("1. Get an API key from https://openrouter.ai/keys", file=sys.stderr)
+        print("2. Set the environment variable:", file=sys.stderr)
+        print("   export OPENROUTER_API_KEY='your-api-key-here'", file=sys.stderr)
+        print("\nOr create a .env file with:", file=sys.stderr)
+        print("   OPENROUTER_API_KEY=your-api-key-here", file=sys.stderr)
+        return None
+    return api_key
+
+
+def search_with_perplexity(
+    query: str,
+    model: str = "openrouter/perplexity/sonar-pro",
+    max_tokens: int = 4000,
+    temperature: float = 0.2,
+    verbose: bool = False
+) -> Dict[str, Any]:
+    """
+    Perform a search using Perplexity models via LiteLLM and OpenRouter.
+
+    Args:
+        query: The search query
+        model: Model to use (default: sonar-pro)
+        max_tokens: Maximum tokens in response
+        temperature: Response temperature (0.0-1.0)
+        verbose: Print detailed information
+
+    Returns:
+        Dictionary containing the search results and metadata
+    """
+    try:
+        from litellm import completion
+    except ImportError:
+        return {
+
+[203 more lines. Use start_line=76 to continue.]

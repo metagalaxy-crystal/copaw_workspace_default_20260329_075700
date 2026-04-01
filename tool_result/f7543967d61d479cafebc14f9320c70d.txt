@@ -1,0 +1,914 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:33:52.881472
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "resonant cavity microLED design cavity length DBR parameters 2022 2023 2024",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Optimization of dispersion angle in resonant cavity micro-light-emitting diode using multilayer DBR and microlens structures",
+            "authors": [
+                "TY Lee",
+                "CC Huang",
+                "FH Hsiao",
+                "CW Sher",
+                "GR Lin\u2026"
+            ],
+            "abstract": "\u2026 In display applications, such as Micro-LED displays, the reduced \u2026 of the simulation region size. To achieve this, the NP-\u2026 nm, we selected a normalized parameter \u03b1 = 5.884 for the 1033.9 \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Discover Nano",
+            "id": "mCsjagF2KfkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/article/10.1186/s11671-025-04219-5",
+            "pdf_url": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "TY Lee, CC Huang, FH Hsiao, CW Sher, GR Lin\u2026\u00a0- Discover Nano, 2025 - Springer",
+            "resources": [
+                {
+                    "title": "springer.com",
+                    "type": "PDF",
+                    "link": "https://link.springer.com/content/pdf/10.1186/s11671-025-04219-5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17954011137936927640&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "17954011137936927640"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=17954011137936927640&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mCsjagF2KfkJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Exploring Strategies for Performance Enhancement in Micro\u2010LEDs: a Synoptic Review of III\u2010V Semiconductor Technology",
+            "authors": [
+                "D Mouloua",
+                "M Martin",
+                "M Beruete",
+                "C Jany\u2026"
+            ],
+            "abstract": "\u2026 As a result, MBE is primarily employed in research settings or \u2026 for our Micro-LED arrays incorporating with DBRs underneath. b) \u2026 [ 88 ] Copyright 2022, American Chemical Society. g) \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Advanced Optical \u2026",
+            "id": "ZPGCBmsQhOkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adom.202402777",
+            "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adom.202402777",
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16826592159619805540&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "D Mouloua, M Martin, M Beruete, C Jany\u2026\u00a0- Advanced Optical\u00a0\u2026, 2025 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.com",
+                    "type": "PDF",
+                    "link": "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adom.202402777"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16826592159619805540&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16826592159619805540"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=16826592159619805540&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ZPGCBmsQhOkJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Effect of Die Shape and Size on Performance of GaN-Based Resonator Micro-LEDs",
+            "authors": [
+                "C Lin",
+                "J Hu",
+                "H Yang",
+                "X Yi",
+                "J Li\u2026"
+            ],
+            "abstract": "\u2026 Our work should advance the application of Micro-LED, \u2026 in the position without DBR pattern and use EB-PVD to \u2026 , and the Ref Micro-LED, the FWHM values of these devices under an \u2026",
+            "publication_year": "2025",
+            "publication_journal": "IEEE Photonics \u2026",
+            "id": "yu7Wy-eoofYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/11268301/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:yu7Wy-eoofYJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "C Lin, J Hu, H Yang, X Yi, J Li\u2026\u00a0- IEEE Photonics\u00a0\u2026, 2025 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17771671318091460298&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "17771671318091460298"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:yu7Wy-eoofYJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=17771671318091460298&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Development of High-Performance Micro-LEDs from Epitaxial Growth to Advanced Integration",
+            "authors": [
+                "\ubc15\uc18c\ud604"
+            ],
+            "abstract": "\u2026 transfer reliability and chip size variation. The W-SNM structure was designed to address these \u2026 in micro-LED integration. The findings support scalable fabrication of high-performance \u2026",
+            "publication_year": "2025",
+            "publication_journal": "book",
+            "id": "8uei93tigIAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://s-space.snu.ac.kr/handle/10371/228608",
+            "pdf_url": "https://s-space.snu.ac.kr/bitstream/10371/228608/1/000000191759.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:8uei93tigIAJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "\ubc15\uc18c\ud604 - 2025 - s-space.snu.ac.kr",
+            "resources": [
+                {
+                    "title": "snu.ac.kr",
+                    "type": "PDF",
+                    "link": "https://s-space.snu.ac.kr/bitstream/10371/228608/1/000000191759.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:8uei93tigIAJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 Herein, we proposed a unique structural design for indium gallium nitride (InGaN) based \u2026 -DBRs) and the conventional DBRs, introducing light confinement within such a resonant cavity\u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing deflection efficiency of resonant cavity light-emitting diodes integrating with metagrating via the internal absorption effect",
+            "authors": [
+                "Y Wu",
+                "D Zhai",
+                "Z Liu",
+                "W Li",
+                "C Chu",
+                "K Tian",
+                "H Liu\u2026"
+            ],
+            "abstract": "\u2026 However, micro-LED display technology encounters \u2026 , the structure parameters for metagrating need to be designed to \u2026 , the designed metagrating is integrated on the upper DBR. All \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics \u2026",
+            "id": "4CzQccheZOIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-33-13-28022",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "Y Wu, D Zhai, Z Liu, W Li, C Chu, K Tian, H Liu\u2026\u00a0- Optics\u00a0\u2026, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-33-13-28022&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16313267965238717664&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "16313267965238717664"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=16313267965238717664&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:4CzQccheZOIJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Linearly polarized GaN micro-LED with adjustable directional emission integrated with a continuous metasurface",
+            "authors": [
+                "H Zhang",
+                "H Wang",
+                "J Du",
+                "W Chen",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 The design of the DBR of the resonant cavity is closely \u2026 Ensuring that the length of the resonant cavity aligns with the \u2026 with varying parameters on the emission surface (the top DBR) of \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Journal of Applied \u2026",
+            "id": "50XXjmCQTs8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/136/2/023106/3302906",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14938035758422246887&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "H Zhang, H Wang, J Du, W Chen, J Wang\u2026\u00a0- Journal of Applied\u00a0\u2026, 2024 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/136/2/023106/3302906"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14938035758422246887&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "14938035758422246887"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=14938035758422246887&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:50XXjmCQTs8J:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Dynamically tunable directional emission from GaN micro-LED enabled by a liquid crystal metasurface",
+            "authors": [
+                "C Wan",
+                "H Jiang",
+                "JW Hu",
+                "HQ Liu",
+                "B Zhang",
+                "L Wang"
+            ],
+            "abstract": "\u2026 of DBR pairs on the ER, we simulated structures with DBR pair \u2026 For a micro-LED with a mesa size of 10 \u00b5m, the initial full \u2026 4 (c), by tuning the structural parameters, the phase shift \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Applied Optics",
+            "id": "uRXcFO3LCgQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-64-35-10539",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-35-10539&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:uRXcFO3LCgQJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "C Wan, H Jiang, JW Hu, HQ Liu, B Zhang, L Wang\u00a0- Applied Optics, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-35-10539&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=291269345036473785&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "291269345036473785"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:uRXcFO3LCgQJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=291269345036473785&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Development of Long-Cavity III-Nitride Vertical-Cavity Surface-Emitting Lasers",
+            "authors": [
+                "NC Palmquist"
+            ],
+            "abstract": "\u2026 have utilized both LED and microLED devices and arrays, \u2026 DBR, and the NP DBR is a relatively recent GaN DBR option, \u2026 impedance values below 1000 K/W, many of these designs \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "9BD5uwXcHiwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://search.proquest.com/openview/274a6fdddda89e7cf9e7a0aeab577931/1?pq-origsite=gscholar&cbl=18750&diss=y",
+            "pdf_url": "https://search.proquest.com/openview/274a6fdddda89e7cf9e7a0aeab577931/1.pdf?pq-origsite=gscholar&cbl=18750&diss=y",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:9BD5uwXcHiwJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "NC Palmquist - 2024 - search.proquest.com",
+            "resources": [
+                {
+                    "title": "proquest.com",
+                    "type": "PDF",
+                    "link": "https://search.proquest.com/openview/274a6fdddda89e7cf9e7a0aeab577931/1.pdf?pq-origsite=gscholar&cbl=18750&diss=y"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3179220304156758260&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "3179220304156758260"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:9BD5uwXcHiwJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=3179220304156758260&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced emission efficiency and directionality in InGaN/GaN microLEDs laterally enclosed by distributed Bragg reflectors",
+            "authors": [
+                "R Chao",
+                "S Gee",
+                "AM Quevedo",
+                "WK Mills",
+                "T Tak\u2026"
+            ],
+            "abstract": "\u2026 We compare DBR AM\u00b5LEDs to reference designs enclosed \u2026 1); all DBR devices exhibit enhanced EL, with values ranging \u2026 (a) Electroluminescence (EL) spectra for different size DBR \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "wUfAvf6r8YUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-2-2037",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-2-2037&seq=0",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9651684587025221569&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "R Chao, S Gee, AM Quevedo, WK Mills, T Tak\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-2-2037&seq=0"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=9651684587025221569&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=ILuWuGwAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Full-color micro-LED displays based on quantum dot color converters",
+            "authors": [
+                "Y Zeng",
+                "W Qian",
+                "R Long",
+                "X Zhang",
+                "F Ma",
+                "J Luo\u2026"
+            ],
+            "abstract": "\u2026 design of the LED unit allows micro-LED to be flexible in size, \u2026 In 2023, our group developed a strategy to fabricate high-\u2026 of DBR resulted in a 194% increase in visible light OD values \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nano \u2026",
+            "id": "Egb8jo3ynDkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciopen.com/article/10.26599/NR.2025.94907390",
+            "pdf_url": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2025.94907390.pdf",
+            "categories": [],
+            "cited_by_count": 7,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4151459646331946514&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "Y Zeng, W Qian, R Long, X Zhang, F Ma, J Luo\u2026\u00a0- Nano\u00a0\u2026, 2024 - sciopen.com",
+            "resources": [
+                {
+                    "title": "sciopen.com",
+                    "type": "PDF",
+                    "link": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2025.94907390.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4151459646331946514&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "4151459646331946514"
+                },
+                "cited_by": {
+                    "total": "Cited by 7",
+                    "link": "https://scholar.google.com/scholar?cites=4151459646331946514&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Egb8jo3ynDkJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Suppression of angular color shift in AlGaInP-based red resonant cavity light-emitting diodes via structural optimization",
+            "authors": [
+                "T Sutheebanjerd",
+                "N Prechatavanich\u2026"
+            ],
+            "abstract": "\u2026 Aside from the top DBR, detuning the cavity resonance \u2026 directions in micro-LED technology is the resonant cavity light-\u2026 parameters are reasonable and agree well with the values \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Journal of Physics D \u2026",
+            "id": "xhM7VAakLgIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:xhM7VAakLgIJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "T Sutheebanjerd, N Prechatavanich\u2026\u00a0- Journal of Physics D\u00a0\u2026, 2025 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.org",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=157243384094462918&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "157243384094462918"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:xhM7VAakLgIJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=157243384094462918&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Impact of ion implantation on \u03bc-RCLEDs performance for visible-light communication",
+            "authors": [
+                "WH Chiang",
+                "JW Chen",
+                "PA Yang",
+                "SJ Lo",
+                "YC Hsu\u2026"
+            ],
+            "abstract": "\u2026 2 distributed Bragg reflectors (DBRs), we achieve simultaneous \u2026 that DBR assisted cavity resonance significantly improves \u2026 photon extraction and reinforced cavity resonance. The light \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Materials Today \u2026",
+            "id": "bXRNepBiC6UJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S259004982600007X",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:bXRNepBiC6UJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1",
+            "displayed_link": "WH Chiang, JW Chen, PA Yang, SJ Lo, YC Hsu\u2026\u00a0- Materials Today\u00a0\u2026, 2026 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S259004982600007X"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11892707613668635757&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "11892707613668635757"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:bXRNepBiC6UJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=11892707613668635757&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Photonic crystal-based emissive microstructures in III-V semiconductor thin films: light extraction and directivity control applied to micro-LED color conversion",
+            "authors": [
+                "A Ndiaye"
+            ],
+            "abstract": "\u2026 The aim of this thesis is the design, integration & fabrication \u2026 several round trips in the cavity before being extracted. This \u2026 be larger than the extraction lengths, we will investigate the \u2026",
+            "publication_year": "2023",
+            "publication_journal": "book",
+            "id": "d1QikQsxp3oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://theses.hal.science/tel-04473707/",
+            "pdf_url": "https://theses.hal.science/tel-04473707/document",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8838086719487235191&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "A Ndiaye - 2023 - theses.hal.science",
+            "resources": [
+                {
+                    "title": "hal.science",
+                    "type": "PDF",
+                    "link": "https://theses.hal.science/tel-04473707/document"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8838086719487235191&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8838086719487235191"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=8838086719487235191&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:d1QikQsxp3oJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced Light Extraction and Beam Focusing in GaN LEDs Using Hybrid Metasurface-Distributed Bragg Reflector Structures",
+            "authors": [
+                "H Xu",
+                "X Liu",
+                "L Wang"
+            ],
+            "abstract": "\u2026 By elucidating the interplay between metasurface parameters, DBR \u2026 layer (n = 1) is optimal for integration into high-performance micro-LED \u2026 and He, JH, 2024. InGan-based blue \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Journal of Nanoelectronics and \u2026",
+            "id": "zlGiGh8tLVMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.ingentaconnect.com/contentone/asp/jno/2025/00000020/00000004/art00007",
+            "pdf_url": "https://www.ingentaconnect.com/contentone/asp/jno/2025/00000020/00000004/art00007?crawler=true&mimetype=application/pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5993496290714079694&as_sdt=5,33&sciodt=0,33&hl=en&num=15",
+            "displayed_link": "H Xu, X Liu, L Wang\u00a0- Journal of Nanoelectronics and\u00a0\u2026, 2025 - ingentaconnect.com",
+            "resources": [
+                {
+                    "title": "ingentaconnect.com",
+                    "type": "PDF",
+                    "link": "https://www.ingentaconnect.com/contentone/asp/jno/2025/00000020/00000004/art00007?crawler=true&mimetype=application/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5993496290714079694&hl=en&num=15&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5993496290714079694"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=5993496290714079694&as_sdt=5,33&sciodt=0,33&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:zlGiGh8tLVMJ:scholar.google.com/&scioq=resonant+cavity+microLED+design+cavity+length+DBR+parameters+2022+2023+2024&hl=en&num=15&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+# tool_name: browser_use
+# created_at: 2026-03-22T18:44:04.793308
+# ---
+{
+  "ok": true,
+  "snapshot": "- document:\n  - link [ref=e1]:\n    - /url: https://www.researchgate.net\n    - img\n  - img\n  - heading \"Access denied\" [ref=e2] [level=1]\n  - paragraph: You do not have access to www.researchgate.net.\n  - paragraph: The site owner may have set restrictions that prevent you from accessing the site.\n  - list:\n    - listitem: \"Ray ID: 9e04990a696d1c41\"\n    - listitem: \"Timestamp: 2026-03-22 10:43:52 UTC\"\n    - listitem: \"Your IP address: 202.119.26.90\"\n    - listitem: \"Requested URL: www.researchgate.net/\"\n    - listitem: \"Error reference number: 1020\"\n    - listitem: \"Server ID: FL_1176F71\"\n    - listitem: \"User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36\"\n  - paragraph: \"Ray ID: 9e04990a696d1c41\"\n  - paragraph: \"Client IP: 202.119.26.90\"\n  - paragraph: © 2008-2026 ResearchGate GmbH. All rights reserved.",
+  "refs": [
+    "e1",
+    "e2"
+  ],
+  "url": "https://www.researchgate.net/"
+}

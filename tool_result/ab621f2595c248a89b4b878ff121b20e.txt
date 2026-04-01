@@ -1,0 +1,885 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:41:58.126077
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "spatial light modulator holographic display phase amplitude requirements",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Real-time phase-only spatial light modulators for 2D holographic display",
+            "authors": [
+                "N Collings",
+                "JL Christmas",
+                "D Masiyano\u2026"
+            ],
+            "abstract": "\u2026 can modulate the amplitude/phase of an incident light beam. \u2026 phase-only mode, which has the advantage that no polarizing elements are required between the spatial light modulator \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Journal of Display \u2026",
+            "id": "K6_g6vxuYDUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/6994822/",
+            "pdf_url": "https://www.academia.edu/download/91065803/JDT.2014.238491320220915-1-1rdg57v.pdf",
+            "categories": [],
+            "cited_by_count": 27,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3846196114325810987&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "N Collings, JL Christmas, D Masiyano\u2026\u00a0- Journal of Display\u00a0\u2026, 2014 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/91065803/JDT.2014.238491320220915-1-1rdg57v.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3846196114325810987&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3846196114325810987"
+                },
+                "cited_by": {
+                    "total": "Cited by 27",
+                    "link": "https://scholar.google.com/scholar?cites=3846196114325810987&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:K6_g6vxuYDUJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holographic display with tilted spatial light modulator",
+            "authors": [
+                "T Kozacki"
+            ],
+            "abstract": "\u2026 amplitude distributions are imposed. We assume that SLM is phase-only; this is represented with the amplitude \u2026 For FoV extension criteria, the image part at the border of the EFoV shall \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Applied optics",
+            "id": "Z7CkVte-cm4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-50-20-3579",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-50-20-3579&seq=0",
+            "categories": [],
+            "cited_by_count": 67,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7958633323597967463&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Kozacki\u00a0- Applied optics, 2011 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-50-20-3579&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7958633323597967463&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7958633323597967463"
+                },
+                "cited_by": {
+                    "total": "Cited by 67",
+                    "link": "https://scholar.google.com/scholar?cites=7958633323597967463&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Z7CkVte-cm4J:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optimally tuned spatial light modulators for digital holography",
+            "authors": [
+                "C Kohler",
+                "X Schwab",
+                "W Osten"
+            ],
+            "abstract": "\u2026 Then, for settings with the required phase shift of 2 \u03c0 , we determined the corresponding \u2026 Therefore we present the optical reconstruction of amplitude and phase holograms with the \u2026",
+            "publication_year": "2006",
+            "publication_journal": "Applied optics",
+            "id": "y1e_K6srUbwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-45-5-960",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-45-5-960&seq=0",
+            "categories": [],
+            "cited_by_count": 125,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13569675166417377227&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Kohler, X Schwab, W Osten\u00a0- Applied optics, 2006 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-45-5-960&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13569675166417377227&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13569675166417377227"
+                },
+                "cited_by": {
+                    "total": "Cited by 125",
+                    "link": "https://scholar.google.com/scholar?cites=13569675166417377227&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:y1e_K6srUbwJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "3D electronic holography display system using a 100 mega-pixel spatial light modulator",
+            "authors": [
+                "M Stanley",
+                "MAG Smith",
+                "AP Smith\u2026"
+            ],
+            "abstract": "\u2026 Hologram (CGH) with high pixel count. Giga-pixel scale displays or spatial light modulators are required in \u2026 The loss of multiple amplitude or phase levels in the CGH reduces diffraction \u2026",
+            "publication_year": "2004",
+            "publication_journal": "Optical Design and \u2026",
+            "id": "PR904jkfAHAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/5249/0000/3D-electronic-holography-display-system-using-a-100-mega-pixel/10.1117/12.516540.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 116,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8070484865720786749&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Stanley, MAG Smith, AP Smith\u2026\u00a0- Optical Design and\u00a0\u2026, 2004 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8070484865720786749&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8070484865720786749"
+                },
+                "cited_by": {
+                    "total": "Cited by 116",
+                    "link": "https://scholar.google.com/scholar?cites=8070484865720786749&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:PR904jkfAHAJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Holography, and the future of 3D display",
+            "authors": [
+                "PA Blanche"
+            ],
+            "abstract": "\u2026 faster spatial light modulators (SLMs), holographic projection \u2026 Complex-amplitude holographic projection with a digital \u2026 for a holographic display can satisfy the minimum requirements of \u2026",
+            "publication_year": "2021",
+            "publication_journal": "Light: Advanced Manufacturing",
+            "id": "vUAcgwbRSOQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.light-am.com/en/article/doi/10.37188/lam.2021.028",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 189,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16449627464870412477&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "PA Blanche\u00a0- Light: Advanced Manufacturing, 2021 - light-am.com",
+            "resources": [
+                {
+                    "title": "light-am.com",
+                    "type": "HTML",
+                    "link": "https://www.light-am.com/en/article/doi/10.37188/lam.2021.028"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16449627464870412477&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16449627464870412477"
+                },
+                "cited_by": {
+                    "total": "Cited by 189",
+                    "link": "https://scholar.google.com/scholar?cites=16449627464870412477&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:vUAcgwbRSOQJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Evaluation and application of spatial light modulators for optical metrology",
+            "authors": [
+                "W Osten",
+                "C Kohler",
+                "J Liesener"
+            ],
+            "abstract": "\u2026 reconstruction of the digital hologram of the master object is \u2026 of phase holograms is much higher than those of amplitude \u2026 the sample with the dent in case of conventional holographic \u2026",
+            "publication_year": "2005",
+            "publication_journal": "Opt. Pura Apl",
+            "id": "lpebXNEZsC4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Christian-Kohler/publication/267939159_Evaluation_and_application_of_spatial_light_modulators_for_optical_metrology/links/55c3adbf08aebc967df1b4c8/Evaluation-and-application-of-spatial-light-modulators-for-optical-metrology.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Christian-Kohler/publication/267939159_Evaluation_and_application_of_spatial_light_modulators_for_optical_metrology/links/55c3adbf08aebc967df1b4c8/Evaluation-and-application-of-spatial-light-modulators-for-optical-metrology.pdf",
+            "categories": [],
+            "cited_by_count": 100,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3364217308638320534&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "W Osten, C Kohler, J Liesener\u00a0- Opt. Pura Apl, 2005 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Christian-Kohler/publication/267939159_Evaluation_and_application_of_spatial_light_modulators_for_optical_metrology/links/55c3adbf08aebc967df1b4c8/Evaluation-and-application-of-spatial-light-modulators-for-optical-metrology.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3364217308638320534&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3364217308638320534"
+                },
+                "cited_by": {
+                    "total": "Cited by 100",
+                    "link": "https://scholar.google.com/scholar?cites=3364217308638320534&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lpebXNEZsC4J:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Liquid crystal display as spatial light modulator for diffractive optical elements and the reconstruction of digital holograms",
+            "authors": [
+                "GKG Wernicke",
+                "S Kr\u00fcger",
+                "H Gruber\u2026"
+            ],
+            "abstract": "\u2026 visual media, the next sample in Figure 6 show a possible way of \u2026 amplitude to a phase hologram. Theoretical considerations give evidence that diffraction efficiency of phase holograms \u2026",
+            "publication_year": "2001",
+            "publication_journal": "\u2026 and Applications II",
+            "id": "ZkMaAvEn1pgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4596/0000/Liquid-crystal-display-as-spatial-light-modulator-for-diffractive-optical/10.1117/12.447341.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 33,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11013033854857003878&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "GKG Wernicke, S Kr\u00fcger, H Gruber\u2026\u00a0- \u2026\u00a0and Applications II, 2001 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11013033854857003878&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11013033854857003878"
+                },
+                "cited_by": {
+                    "total": "Cited by 33",
+                    "link": "https://scholar.google.com/scholar?cites=11013033854857003878&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:ZkMaAvEn1pgJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "LCOS spatial light modulators: trends and applications",
+            "authors": [
+                "G Lazarev",
+                "A Hermerschmidt",
+                "S Kr\u00fcger\u2026"
+            ],
+            "abstract": "\u2026 amplitude, phase, or polarization of light waves in space and \u2026 for the creation of the phase-only hologram is required. Such \u2026 it was made in the projection holographic display of SeeReal \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Optical Imaging and \u2026",
+            "id": "faxVrPFKmnEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "pdf_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "categories": [],
+            "cited_by_count": 252,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Lazarev, A Hermerschmidt, S Kr\u00fcger\u2026\u00a0- Optical Imaging and\u00a0\u2026, 2012 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/77390891/3527410643_c01.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8185937674538167421&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8185937674538167421"
+                },
+                "cited_by": {
+                    "total": "Cited by 252",
+                    "link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:faxVrPFKmnEJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tilt-effect of holograms and images displayed on a spatial light modulator",
+            "authors": [
+                "W Harm",
+                "C Roider",
+                "S Bernet",
+                "M Ritsch-Marte"
+            ],
+            "abstract": "\u2026 be used to display amplitude images, or phase holograms, \u2026 For hologram projection one can use the fact that the phase of \u2026 , n y ) containing the required ideal relative phase shifts in the \u2026",
+            "publication_year": "2015",
+            "publication_journal": "Optics Express",
+            "id": "NaCVMC6qOv4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-23-23-30497",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-23-23-30497&seq=0",
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=18319141549643243573&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "W Harm, C Roider, S Bernet, M Ritsch-Marte\u00a0- Optics Express, 2015 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-23-23-30497&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=18319141549643243573&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "18319141549643243573"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=18319141549643243573&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:NaCVMC6qOv4J:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Metasurface-empowered spectral and spatial light modulation for disruptive holographic displays",
+            "authors": [
+                "G Kim",
+                "S Kim",
+                "H Kim",
+                "J Lee",
+                "T Badloe",
+                "J Rho"
+            ],
+            "abstract": "\u2026 elements required for future 3D display platforms in augmented/virtual reality (AR/VR) \u2026 a complex amplitude, current holographic devices can only modulate either amplitude or phase, \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Nanoscale",
+            "id": "YrLf-FplGQEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.rsc.org/en/content/articlehtml/2022/nr/d1nr07909c",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 63,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=79205909852566114&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Kim, S Kim, H Kim, J Lee, T Badloe, J Rho\u00a0- Nanoscale, 2022 - pubs.rsc.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=79205909852566114&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "79205909852566114"
+                },
+                "cited_by": {
+                    "total": "Cited by 63",
+                    "link": "https://scholar.google.com/scholar?cites=79205909852566114&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=5tiFUfIAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Full-range, complex spatial light modulator<? A3B2 show [pmg: line-break justify=\" yes\"/]?> for real-time holography",
+            "authors": [
+                "S Reichelt",
+                "R H\u00e4ussler",
+                "G F\u00fctterer",
+                "N Leister",
+                "H Kato\u2026"
+            ],
+            "abstract": "\u2026 3D) holographic displays, a full-complex modulation is highly \u2026 , one for phase and another for amplitude modulation [11], \u2026 the voltage range required for a 2 \u03c0 phase modulation at 532 \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Optics letters",
+            "id": "IeJ63BlPRqYJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-37-11-1955",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-37-11-1955",
+            "categories": [],
+            "cited_by_count": 156,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11981350831157600801&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Reichelt, R H\u00e4ussler, G F\u00fctterer, N Leister, H Kato\u2026\u00a0- Optics letters, 2012 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=ol-37-11-1955"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11981350831157600801&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11981350831157600801"
+                },
+                "cited_by": {
+                    "total": "Cited by 156",
+                    "link": "https://scholar.google.com/scholar?cites=11981350831157600801&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:IeJ63BlPRqYJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-quality holographic 3D display system based on virtual splicing of spatial light modulator",
+            "authors": [
+                "D Wang",
+                "ZS Li",
+                "YW Zheng",
+                "NN Li",
+                "YL Li\u2026"
+            ],
+            "abstract": "\u2026 i (x, y) is the complex amplitude distribution of the hologram \u2026 image, which has a high requirement for SLM refresh rate. In the \u2026 viewing angle of the holographic display in this paper. To \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Acs Photonics",
+            "id": "Gsz49H4-CngJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.2c01514",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 50,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8649794749315206170&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "D Wang, ZS Li, YW Zheng, NN Li, YL Li\u2026\u00a0- Acs Photonics, 2022 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8649794749315206170&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8649794749315206170"
+                },
+                "cited_by": {
+                    "total": "Cited by 50",
+                    "link": "https://scholar.google.com/scholar?cites=8649794749315206170&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Gsz49H4-CngJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spatial phase modulation of wavefronts in spatial filtering and holography",
+            "authors": [
+                "WT Cathey Jr"
+            ],
+            "abstract": "\u2026 Phase holograms satisfy this requirement and, with care, so do \u2026 a generalized phase grating just as the SAM hologram has been considered by some as a generalized amplitude grating \u2026",
+            "publication_year": "1966",
+            "publication_journal": "Journal of the Optical Society of America",
+            "id": "RZ3xy0Dl9y8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=josa-56-9-1167",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=josa-56-9-1167",
+            "categories": [],
+            "cited_by_count": 36,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3456483305492421957&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "WT Cathey Jr\u00a0- Journal of the Optical Society of America, 1966 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=josa-56-9-1167"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3456483305492421957&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3456483305492421957"
+                },
+                "cited_by": {
+                    "total": "Cited by 36",
+                    "link": "https://scholar.google.com/scholar?cites=3456483305492421957&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RZ3xy0Dl9y8J:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "What spatial light modulators can do for optical microscopy",
+            "authors": [
+                "C Maurer",
+                "A Jesacher",
+                "S Bernet\u2026"
+            ],
+            "abstract": "\u2026 a phase sample, one can ignore the amplitude \u2026 holographic optical tweezers, phase contrast microscopy, and CARS microscopy. Her lab has suggested using spatial light modulators to \u2026",
+            "publication_year": "2011",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "49MZY00mYqAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.200900047",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 689,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "C Maurer, A Jesacher, S Bernet\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2011 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11556841707603088355&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11556841707603088355"
+                },
+                "cited_by": {
+                    "total": "Cited by 689",
+                    "link": "https://scholar.google.com/scholar?cites=11556841707603088355&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:49MZY00mYqAJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Wide viewing angle holographic display with a multi-spatial light modulator array",
+            "authors": [
+                "G Finke",
+                "T Kozacki\u2026"
+            ],
+            "abstract": "\u2026 amplitude and phase. Having this information it is possible to reconstruct the optical wave field in another place and another time [3], using spatial light modulators (\u2026 to our requirements (\u2026",
+            "publication_year": "2010",
+            "publication_journal": "Optics, Photonics, and \u2026",
+            "id": "t0WpDYz_GLgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7723/77230A/Wide-viewing-angle-holographic-display-with-a-multi-spatial-light/10.1117/12.855778.short",
+            "pdf_url": "https://www.academia.edu/download/43805032/Wide_viewing_angle_holographic_display_w20160316-4813-l1tv6p.pdf",
+            "categories": [],
+            "cited_by_count": 19,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13265633679409497527&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Finke, T Kozacki\u2026\u00a0- Optics, Photonics, and\u00a0\u2026, 2010 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/43805032/Wide_viewing_angle_holographic_display_w20160316-4813-l1tv6p.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13265633679409497527&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13265633679409497527"
+                },
+                "cited_by": {
+                    "total": "Cited by 19",
+                    "link": "https://scholar.google.com/scholar?cites=13265633679409497527&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:t0WpDYz_GLgJ:scholar.google.com/&scioq=spatial+light+modulator+holographic+display+phase+amplitude+requirements&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

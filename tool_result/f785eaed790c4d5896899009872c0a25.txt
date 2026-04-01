@@ -1,0 +1,310 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:56.479546
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "RCLED chip-to-chip optical interconnect Si-photonics",
+    "results": {
+        "total": 5,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Photonic integrated circuits: research advances and challenges in interconnection and packaging technologies",
+            "authors": [
+                "W Tian",
+                "Y Wang",
+                "H Dang",
+                "H Hou",
+                "Y Xi"
+            ],
+            "abstract": "\u2026 This review focuses specifically on the optical interconnection and packaging technologies \u2026 This issue is prompting a growing consensus in the field of Si photonics: establishing \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "W-QlJvVWer8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/8/821",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13797436019309929563&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "W Tian, Y Wang, H Dang, H Hou, Y Xi\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/8/821"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13797436019309929563&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13797436019309929563"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=13797436019309929563&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:W-QlJvVWer8J:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "III\u2010V/silicon photonics for on\u2010chip and intra\u2010chip optical interconnects",
+            "authors": [
+                "G Roelkens",
+                "L Liu",
+                "D Liang",
+                "R Jones\u2026"
+            ],
+            "abstract": "\u2026 in intra-chip and chip-to-chip optical interconnect applications. On the intra-\u2026 optical output powers in the range of tens of micro-watts. For \u2026 His research interests include Si photonics, III-V \u2026",
+            "publication_year": "2010",
+            "publication_journal": "Laser & Photonics \u2026",
+            "id": "wQbICUjE9hgJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.200900033",
+            "pdf_url": "https://drive.google.com/file/d/1kIDnSmIOEg_br8LZQi1mmu5CSbs43hr0/view",
+            "categories": [],
+            "cited_by_count": 728,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1798840914861885121&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "G Roelkens, L Liu, D Liang, R Jones\u2026\u00a0- Laser & Photonics\u00a0\u2026, 2010 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "google.com",
+                    "type": "PDF",
+                    "link": "https://drive.google.com/file/d/1kIDnSmIOEg_br8LZQi1mmu5CSbs43hr0/view"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1798840914861885121&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1798840914861885121"
+                },
+                "cited_by": {
+                    "total": "Cited by 728",
+                    "link": "https://scholar.google.com/scholar?cites=1798840914861885121&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:wQbICUjE9hgJ:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Silicon photonics for routing and transceiver systems in WDM chip-to-chip optical interconnects",
+            "authors": [
+                "S Pitris"
+            ],
+            "abstract": "\u2026 Si-photonic interconnects bear also the promise of \u2026 Si-photonics-related benefits, such as CMOS-compatibility, high-yield and cost-effective manufacturing, to enable powerful optically-\u2026",
+            "publication_year": "2020",
+            "publication_journal": "book",
+            "id": "scowqncKEZoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://scholar.archive.org/work/nxcwu44njne3vjot3xpkqvr4le/access/wayback/https://ikee.lib.auth.gr/record/319862/files/GRI-2020-27630.pdf",
+            "pdf_url": "https://scholar.archive.org/work/nxcwu44njne3vjot3xpkqvr4le/access/wayback/https://ikee.lib.auth.gr/record/319862/files/GRI-2020-27630.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:scowqncKEZoJ:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "S Pitris - 2020 - scholar.archive.org",
+            "resources": [
+                {
+                    "title": "archive.org",
+                    "type": "PDF",
+                    "link": "https://scholar.archive.org/work/nxcwu44njne3vjot3xpkqvr4le/access/wayback/https://ikee.lib.auth.gr/record/319862/files/GRI-2020-27630.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11101666065517693617&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11101666065517693617"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:scowqncKEZoJ:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=11101666065517693617&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "From chip to cloud: Optical interconnects in engineered systems",
+            "authors": [
+                "AV Krishnamoorthy",
+                "HD Thacker\u2026"
+            ],
+            "abstract": "\u2026 For even tighter co-integration of optical interconnects with switch and processor ASICs, we \u2026 /ch optical interconnection between SERDES devices over distances from chip-to-chip to \u2026",
+            "publication_year": "2017",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "uGL3h0-8Re8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-35-15-3103",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 113,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17241393798227387064&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "AV Krishnamoorthy, HD Thacker\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2017 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17241393798227387064&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17241393798227387064"
+                },
+                "cited_by": {
+                    "total": "Cited by 113",
+                    "link": "https://scholar.google.com/scholar?cites=17241393798227387064&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:uGL3h0-8Re8J:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Group IV light sources to enable the convergence of photonics and electronics",
+            "authors": [
+                "S Saito",
+                "FY Gardes",
+                "AZ Al-Attili",
+                "K Tani",
+                "K Oda\u2026"
+            ],
+            "abstract": "\u2026 Group IV lasers are expected to revolutionize chip-to-chip optical communications in terms \u2026 generation of optical interconnections. The critical missing component for Si photonics is a \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Frontiers in \u2026",
+            "id": "YDip_nCEJ24J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2014.00015/full",
+            "pdf_url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2014.00015/pdf",
+            "categories": [],
+            "cited_by_count": 57,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7937458489107495008&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Saito, FY Gardes, AZ Al-Attili, K Tani, K Oda\u2026\u00a0- Frontiers in\u00a0\u2026, 2014 - frontiersin.org",
+            "resources": [
+                {
+                    "title": "frontiersin.org",
+                    "type": "PDF",
+                    "link": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2014.00015/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7937458489107495008&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7937458489107495008"
+                },
+                "cited_by": {
+                    "total": "Cited by 57",
+                    "link": "https://scholar.google.com/scholar?cites=7937458489107495008&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YDip_nCEJ24J:scholar.google.com/&scioq=RCLED+chip-to-chip+optical+interconnect+Si-photonics&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

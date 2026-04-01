@@ -1,0 +1,8 @@
+{
+  "name": "qinyan-research-gap",
+  "version": "1.0.0",
+  "description": "沁言学术研究空白发现 - 通过沁言学术OpenAPI系统检索大量文献，结合Python分析，自动识别特定领域中的研究空白和薄弱环节，为科研选题和基金申请提供创新方向建议。触发词：研究空白、research gap、研究不足、创新点发现、gap analysis、研究机会、find gap、领域空白",
+  "author": "",
+  "type": "prompt",
+  "update_url": "https://skill.qinyanai.com/api/v1/skills/qinyan-research-gap/version"
+}

@@ -1,0 +1,727 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:34:13.411889
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED optical fiber coupling efficiency lens integration 2022 2023 2024",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Theoretical analysis of fiber coupling and image transmission for flexible micro-LED near-eye displays",
+            "authors": [
+                "H Chen",
+                "Y Xue",
+                "J Xie",
+                "J Wu",
+                "Y Ye",
+                "S Xu",
+                "T Guo\u2026"
+            ],
+            "abstract": "\u2026 an imaging lens group in \u2026 integrates micro-LED emission profiles with fiber acceptance cones, employing multiple integrals and radiative transfer theory to analyze the coupling efficiency\u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "nP4TaAQDoW0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-5-7555",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "H Chen, Y Xue, J Xie, J Wu, Y Ye, S Xu, T Guo\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-34-5-7555&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7899598538845453980"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:nP4TaAQDoW0J:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=7899598538845453980&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Recent developments of micro-scaled LED-based technologies and mechanisms in the fields of healthcare",
+            "authors": [
+                "H Huang",
+                "L He",
+                "S Cai",
+                "Y Liu",
+                "X He\u2026"
+            ],
+            "abstract": "\u2026 -scaled LED-integrated contact lenses provide noninvasive, \u2026 and without optical stimulation from the embedded micro-LED \u2026 Integrated into brain\u2013computer interfaces, micro-LED arrays \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Advanced \u2026",
+            "id": "2GXfbgT_VO8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-4/issue-5/054001/Recent-developments-of-micro-scaled-LED-based-technologies-and-mechanisms/10.1117/1.APN.4.5.054001.short",
+            "pdf_url": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-4/issue-05/054001/Recent-developments-of-micro-scaled-LED-based-technologies-and-mechanisms/10.1117/1.APN.4.5.054001.pdf",
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=17245689267613558232&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "H Huang, L He, S Cai, Y Liu, X He\u2026\u00a0- Advanced\u00a0\u2026, 2025 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "spiedigitallibrary.org",
+                    "type": "PDF",
+                    "link": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-4/issue-05/054001/Recent-developments-of-micro-scaled-LED-based-technologies-and-mechanisms/10.1117/1.APN.4.5.054001.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17245689267613558232&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17245689267613558232"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=17245689267613558232&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2GXfbgT_VO8J:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical wireless communication\u2013recent progresses and future perspectives",
+            "authors": [
+                "CW Chow"
+            ],
+            "abstract": "\u2026 signal is confined in optical fibers, OWC allows laser beams \u2026 bandwidth, micro-LED can be integrated with display and \u2026 to orient different beams in the desired directions with a lens. \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave Technology",
+            "id": "jq7SEYROgrMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-44-3-806",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "CW Chow\u00a0- Journal of Lightwave Technology, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12934987408903155342&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12934987408903155342"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jq7SEYROgrMJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Development of High-Performance Micro-LEDs from Epitaxial Growth to Advanced Integration",
+            "authors": [
+                "\ubc15\uc18c\ud604"
+            ],
+            "abstract": "\u2026 A thorough analysis of current developments in micro-LED \u2026 using quantum dots and printing-based integration are explored \u2026 attempted to improve the performance of micro-LED \u2026",
+            "publication_year": "2025",
+            "publication_journal": "book",
+            "id": "8uei93tigIAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://s-space.snu.ac.kr/handle/10371/228608",
+            "pdf_url": "https://s-space.snu.ac.kr/bitstream/10371/228608/1/000000191759.pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:8uei93tigIAJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "\ubc15\uc18c\ud604 - 2025 - s-space.snu.ac.kr",
+            "resources": [
+                {
+                    "title": "snu.ac.kr",
+                    "type": "PDF",
+                    "link": "https://s-space.snu.ac.kr/bitstream/10371/228608/1/000000191759.pdf"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:8uei93tigIAJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED Devices and Systems",
+            "authors": [
+                "K Ahmed"
+            ],
+            "abstract": "\u2026 (PIUMA) technology, we integrated optical I/O with compute \u2026 , to a lightbulb with a focusing lens, to fabricating devices that \u2026 , and coupling efficiency from microLEDs to optical fiber in an \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "UtjTgTRm5AsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=BBpGEQAAQBAJ&oi=fnd&pg=PR7&dq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&ots=kLSCyF-MXh&sig=_lMDE83pNl61Olscg9Zga4S7QXM",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=856922204809713746&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "K Ahmed - 2024 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=856922204809713746&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UtjTgTRm5AsJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Waveguide coupled full-color quantum dot light-emitting diodes modulated by microcavities",
+            "authors": [
+                "Y Zhang",
+                "W Wang",
+                "F Zheng",
+                "J Zhu",
+                "G Mei",
+                "Y Ye",
+                "J Tan\u2026"
+            ],
+            "abstract": "\u2026 integrated with QLEDs to narrow the full-width at half-maximum (FWHM) bandwidth and improve the output efficiency \u2026 the output efficiency, with the optimal coupling efficiency reaching \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "YNaytGOzdT0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/5/427",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 2,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "Y Zhang, W Wang, F Zheng, J Zhu, G Mei, Y Ye, J Tan\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/5/427"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4428643049403504224&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4428643049403504224"
+                },
+                "cited_by": {
+                    "total": "Cited by 2",
+                    "link": "https://scholar.google.com/scholar?cites=4428643049403504224&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YNaytGOzdT0J:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Recent progress in GaN-based high-bandwidth micro-LEDs and photodetectors for high-speed visible light communication",
+            "authors": [
+                "H Xu",
+                "J Ai",
+                "T Deng",
+                "Y Ruan",
+                "D Sun",
+                "Y Liao",
+                "X Cui\u2026"
+            ],
+            "abstract": "\u2026 and optical fiber coupling offers advantages such as high \u2026 light spots through a lens from the micro-LED array, and after \u2026 that GaN micro-LED-based PDs have integrated functions in \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "AgQLAVJH040J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/7/730",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "H Xu, J Ai, T Deng, Y Ruan, D Sun, Y Liao, X Cui\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/7/730"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10219590396964176898&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "10219590396964176898"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AgQLAVJH040J:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-speed micro-LEDs based on nano-engineered InGaN active region towards chip-to-chip interconnections",
+            "authors": [
+                "Z Li",
+                "L Yu",
+                "B Liu",
+                "X Zhang",
+                "Z Xu",
+                "X Lin\u2026"
+            ],
+            "abstract": "\u2026 The modulated optical signal emitted by the micro-LED is \u2026 , and the beam is shaped by lenses. Since the larger bandwidth \u2026 Thus, the receiver used is an integrated package consisting of \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Journal of Lightwave \u2026",
+            "id": "c-ZM5lLjCzQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10637686/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3750341059906692723&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "Z Li, L Yu, B Liu, X Zhang, Z Xu, X Lin\u2026\u00a0- Journal of Lightwave\u00a0\u2026, 2024 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3750341059906692723&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3750341059906692723"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=3750341059906692723&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:c-ZM5lLjCzQJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Synchronous Microlens Transfer-Printing Packaging for High-Efficiency Micro-LED Arrays",
+            "authors": [
+                "TH Su",
+                "MY Lou",
+                "WD Xie",
+                "TH Liu\u2026"
+            ],
+            "abstract": "\u2026 -efficiency, high-integration micro-LED systems. An ideal package must not only protect the chip but also shape the optical \u2026 that commonly arises when lens formation and lens-to-pixel \u2026",
+            "publication_year": "2026",
+            "publication_journal": "ACS Applied Optical \u2026",
+            "id": "Q5pAzdsBRQEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsaom.5c00641",
+            "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acsaom.5c00641",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:Q5pAzdsBRQEJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "TH Su, MY Lou, WD Xie, TH Liu\u2026\u00a0- ACS Applied Optical\u00a0\u2026, 2026 - ACS Publications",
+            "resources": [
+                {
+                    "title": "acs.org",
+                    "type": "PDF",
+                    "link": "https://pubs.acs.org/doi/pdf/10.1021/acsaom.5c00641"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:Q5pAzdsBRQEJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "On\u2010Chip Silicon\u2010Based Micro\u2010Reflector Pixelated with Micro\u2010Light\u2010Emitting Diodes for Augmented Reality Projection Displays",
+            "authors": [
+                "W Lai",
+                "J Cai",
+                "Z Fan",
+                "Y Chen",
+                "Z Yao",
+                "S Yan\u2026"
+            ],
+            "abstract": "\u2026 integrating the \u00b5LED/SMRD device with a projection lens, \u2026 beam collimation and optical coupling efficiency. Through systematic \u2026 The calculated results were imported into Origin 2022 to \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Advanced \u2026",
+            "id": "VnYZ2UOO8tIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202523254",
+            "pdf_url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.202523254",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:VnYZ2UOO8tIJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "W Lai, J Cai, Z Fan, Y Chen, Z Yao, S Yan\u2026\u00a0- Advanced\u00a0\u2026, 2026 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.comFull View",
+                    "type": "PDF",
+                    "link": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.202523254"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15200368114385122902&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15200368114385122902"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:VnYZ2UOO8tIJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=15200368114385122902&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and Simulation of a Parabolic-reflector Micro-LED Array for Efficiency and Optical Crosstalk Analysis",
+            "authors": [
+                "B Choi",
+                "SH Ha",
+                "K Kim",
+                "HS Kim\u2026"
+            ],
+            "abstract": "\u2026 lens) on top. Furthermore, the mesa diameter of the micro-LED is optimized to minimize optical \u2026 a research grant from Kwangwoon University in 2024. This research was supported by \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Current Optics and \u2026",
+            "id": "2DBT3zpoCKkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=copp-10-1-68",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=copp-10-1-68&seq=0",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:2DBT3zpoCKkJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1",
+            "displayed_link": "B Choi, SH Ha, K Kim, HS Kim\u2026\u00a0- Current Optics and\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=copp-10-1-68&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12180099794287669464&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12180099794287669464"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:2DBT3zpoCKkJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=12180099794287669464&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing the micro-LED display uniformity and eliminating dark zones using pixel-coupled micro-lens arrays",
+            "authors": [
+                "G Du",
+                "T Dong",
+                "A Luo",
+                "Z Hong",
+                "Y Dong",
+                "C Qin",
+                "G Sun\u2026"
+            ],
+            "abstract": "\u2026 Optimized beam-shaping lens architecture and performance evaluation. (a) Packaging schematic of the optimized beam-shaping lens unit integrated with micro-LED pixels. (b) \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Applied Optics",
+            "id": "L3GLLL0rI8oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ao-64-23-6786",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-23-6786&seq=0",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14565533711342465327&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "G Du, T Dong, A Luo, Z Hong, Y Dong, C Qin, G Sun\u2026\u00a0- Applied Optics, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-23-6786&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14565533711342465327&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14565533711342465327"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=14565533711342465327&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:L3GLLL0rI8oJ:scholar.google.com/&scioq=microLED+optical+fiber+coupling+efficiency+lens+integration+2022+2023+2024&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

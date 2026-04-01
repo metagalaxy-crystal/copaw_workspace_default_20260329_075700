@@ -1,0 +1,8 @@
+{
+  "name": "qinyan-research-trend",
+  "version": "1.0.0",
+  "description": "沁言学术研究趋势分析 - 通过沁言学术OpenAPI大量检索文献，结合Python数据分析，生成某领域的研究热点演变、发文量趋势、核心作者/机构分布等量化分析报告。触发词：研究趋势、趋势分析、热点分析、research trend、热点追踪、领域分析、学术热点、bibliometric",
+  "author": "",
+  "type": "prompt",
+  "update_url": "https://skill.qinyanai.com/api/v1/skills/qinyan-research-trend/version"
+}

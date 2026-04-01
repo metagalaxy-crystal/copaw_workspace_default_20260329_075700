@@ -1,0 +1,8 @@
+{
+  "name": "qinyan-paper-comparison",
+  "version": "1.0.0",
+  "description": "沁言学术论文对比分析 - 通过沁言学术OpenAPI检索并分析多篇论文，从研究目标、方法论、实验设计、核心结果等维度进行系统化对比，生成结构化对比分析表格和报告。触发词：论文对比、对比分析、paper comparison、对比论文、方法对比、compare papers、论文比较",
+  "author": "",
+  "type": "prompt",
+  "update_url": "https://skill.qinyanai.com/api/v1/skills/qinyan-paper-comparison/version"
+}

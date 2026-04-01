@@ -1,0 +1,600 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:45:55.399460
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"cavity mode\" \"quantum well\" extraction efficiency light emitting diode calculation",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Analysis of light extraction efficiency enhancement for thin-film-flip-chip InGaN quantum wells light-emitting diodes with GaN micro-domes",
+            "authors": [
+                "P Zhao",
+                "H Zhao"
+            ],
+            "abstract": "\u2026 of TFFC InGaN QWs LEDs with GaN micro-domes were calculated \u2026 was used to calculate the light extraction efficiency for the \u2026 Theoretical analysis on the optical cavity effects provides a \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Optics express",
+            "id": "3PQAorV2EjMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-20-S5-A765",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-20-105-A765&seq=0",
+            "categories": [],
+            "cited_by_count": 137,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3680134367994246364&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "P Zhao, H Zhao\u00a0- Optics express, 2012 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.orgFull View",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-20-105-A765&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3680134367994246364&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3680134367994246364"
+                },
+                "cited_by": {
+                    "total": "Cited by 137",
+                    "link": "https://scholar.google.com/scholar?cites=3680134367994246364&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:3PQAorV2EjMJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Light extraction and optical loss mechanisms in organic light-emitting diodes: Influence of the emitter quantum efficiency",
+            "authors": [
+                "S Nowy",
+                "BC Krummacher",
+                "J Frischeisen\u2026"
+            ],
+            "abstract": "\u2026 Thus the determination of the remaining extraction efficiency \u03b7 \u2026 we have calculated the power dissipation spectra of the well-\u2026 To demonstrate the effect of the cavity on q eff \u2060, we have \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Journal of Applied \u2026",
+            "id": "mz79Tnq0L6MJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article/104/12/123109/557904",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 340,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11758815589491883675&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "S Nowy, BC Krummacher, J Frischeisen\u2026\u00a0- Journal of Applied\u00a0\u2026, 2008 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/jap/article/104/12/123109/557904"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11758815589491883675&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11758815589491883675"
+                },
+                "cited_by": {
+                    "total": "Cited by 340",
+                    "link": "https://scholar.google.com/scholar?cites=11758815589491883675&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mz79Tnq0L6MJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical cavity effects in InGaN/GaN quantum-well-heterostructure flip-chip light-emitting diodes",
+            "authors": [
+                "YC Shen",
+                "JJ Wierer",
+                "MR Krames",
+                "MJ Ludowise\u2026"
+            ],
+            "abstract": "\u2026 extraction efficiency as a function of QW placement from the Ag-based mirror. The calculated extraction efficiency, which includes light \u2026 , because the number of modes increases as d \u2026",
+            "publication_year": "2003",
+            "publication_journal": "Applied Physics \u2026",
+            "id": "FTc6Vy_idcMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/82/14/2221/115077",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/82/14/2221/18577050/2221_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 192,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14084412102625867541&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "YC Shen, JJ Wierer, MR Krames, MJ Ludowise\u2026\u00a0- Applied Physics\u00a0\u2026, 2003 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/82/14/2221/18577050/2221_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14084412102625867541&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "14084412102625867541"
+                },
+                "cited_by": {
+                    "total": "Cited by 192",
+                    "link": "https://scholar.google.com/scholar?cites=14084412102625867541&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FTc6Vy_idcMJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Cavity effects on light extraction in organic light emitting devices",
+            "authors": [
+                "J Lee",
+                "N Chopra",
+                "F So"
+            ],
+            "abstract": "\u2026 of the extracted mode to the substrate-guided mode varies \u2026 This classical calculation has been used for the estimation of \u2026 due to cavity effects, the substrate extraction efficiency \u03b7 sub \u2026",
+            "publication_year": "2008",
+            "publication_journal": "Applied Physics Letters",
+            "id": "FhU0BED1phcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article/92/3/033303/118404",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 100,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1704319164303545622&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "J Lee, N Chopra, F So\u00a0- Applied Physics Letters, 2008 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "HTML",
+                    "link": "https://pubs.aip.org/aip/apl/article/92/3/033303/118404"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1704319164303545622&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "1704319164303545622"
+                },
+                "cited_by": {
+                    "total": "Cited by 100",
+                    "link": "https://scholar.google.com/scholar?cites=1704319164303545622&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FhU0BED1phcJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analytical calculation of the extraction efficiency of microcavity light-emitting diodes for display and fiber coupling applications",
+            "authors": [
+                "P Royo",
+                "RP Stanley",
+                "A Ilegems"
+            ],
+            "abstract": "\u2026 microcavity light-emitting diodes (MCLEDs) (also called resonant cavity \u2026 like bulk material, quantum wells (QWs), quantum wires, or quantum dots) \u2026 , the leaky and the guided modes. The \u2026",
+            "publication_year": "2002",
+            "publication_journal": "\u2026 of selected topics in quantum \u2026",
+            "id": "GgvH-_Iw7tIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/999173/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 28,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=15199139612586347290&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "P Royo, RP Stanley, A Ilegems\u00a0- \u2026\u00a0of selected topics in quantum\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=15199139612586347290&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "15199139612586347290"
+                },
+                "cited_by": {
+                    "total": "Cited by 28",
+                    "link": "https://scholar.google.com/scholar?cites=15199139612586347290&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:GgvH-_Iw7tIJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Light emitting devices based on quantum well-dots",
+            "authors": [
+                "MV Maximov",
+                "AM Nadtochiy",
+                "SA Mintairov\u2026"
+            ],
+            "abstract": "\u2026 was calculated to be 150 cm \u22121 as limited by the minimal cavity \u2026 should be emitted via lasing whispering gallery modes (\u2026 , super-luminescent light-emitting diodes. Small carrier diffusion \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Applied Sciences",
+            "id": "cylzZkQM2i0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/10/3/1038",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 92,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3303966764545812851&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "MV Maximov, AM Nadtochiy, SA Mintairov\u2026\u00a0- Applied Sciences, 2020 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/10/3/1038"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3303966764545812851&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "3303966764545812851"
+                },
+                "cited_by": {
+                    "total": "Cited by 92",
+                    "link": "https://scholar.google.com/scholar?cites=3303966764545812851&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:cylzZkQM2i0J:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Analysis on the light extraction efficiency of GaN-based nanowires light-emitting diodes",
+            "authors": [
+                "Q Yue",
+                "K Li",
+                "F Kong",
+                "J Zhao",
+                "W Li"
+            ],
+            "abstract": "\u2026 , nanowire structures, with embedded quantum wells, present \u2026 We focused on calculating the excitation efficiency of guided modes \u2026 This can be explained by the Fabry-Perot resonator. \u2026",
+            "publication_year": "2013",
+            "publication_journal": "IEEE Journal of Quantum \u2026",
+            "id": "_cEJLZk6WVkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/6522856/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 33,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6438241571862856189&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "Q Yue, K Li, F Kong, J Zhao, W Li\u00a0- IEEE Journal of Quantum\u00a0\u2026, 2013 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6438241571862856189&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6438241571862856189"
+                },
+                "cited_by": {
+                    "total": "Cited by 33",
+                    "link": "https://scholar.google.com/scholar?cites=6438241571862856189&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:_cEJLZk6WVkJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Light extraction efficiency enhancement of InGaN quantum wells light-emitting diodes with polydimethylsiloxane concave microstructures",
+            "authors": [
+                "YK Ee",
+                "P Kumnorkaew",
+                "RA Arif",
+                "H Tong",
+                "JF Gilchrist\u2026"
+            ],
+            "abstract": "\u2026 used to calculate the light extraction efficiency by treating the entire LED device structure as a physical optics problem, and tracking the rays emanating from the quantum wells active \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Optics \u2026",
+            "id": "YU84i7g8SkUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-17-16-13747",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-17-16-13747",
+            "categories": [],
+            "cited_by_count": 158,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4992869900200988513&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "YK Ee, P Kumnorkaew, RA Arif, H Tong, JF Gilchrist\u2026\u00a0- Optics\u00a0\u2026, 2009 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-17-16-13747"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4992869900200988513&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "4992869900200988513"
+                },
+                "cited_by": {
+                    "total": "Cited by 158",
+                    "link": "https://scholar.google.com/scholar?cites=4992869900200988513&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:YU84i7g8SkUJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "III-nitride photonic-crystal light-emitting diodes with high extraction efficiency",
+            "authors": [
+                "JJ Wierer Jr",
+                "A David",
+                "MM Megens"
+            ],
+            "abstract": "\u2026 light extraction efficiency of a resonant-cavity LED. According to one-dimensional calculations 21 , extraction efficiency \u2026 and the intrinsic emission lineshape of the InGaN quantum wells, \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Nature Photonics",
+            "id": "qDDRAzZBVq4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/nphoton.2009.21",
+            "pdf_url": "https://www.researchgate.net/profile/Jonathan-Wierer/publication/228337100_III-nitride_photonic-crystal_light-emitting_diodes_with_high_extraction_efficiency/links/0046352bc78cd262cf000000/III-nitride-photonic-crystal-light-emitting-diodes-with-high-extraction-efficiency.pdf",
+            "categories": [],
+            "cited_by_count": 862,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12562299910844657832&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "JJ Wierer Jr, A David, MM Megens\u00a0- Nature Photonics, 2009 - nature.com",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Jonathan-Wierer/publication/228337100_III-nitride_photonic-crystal_light-emitting_diodes_with_high_extraction_efficiency/links/0046352bc78cd262cf000000/III-nitride-photonic-crystal-light-emitting-diodes-with-high-extraction-efficiency.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12562299910844657832&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12562299910844657832"
+                },
+                "cited_by": {
+                    "total": "Cited by 862",
+                    "link": "https://scholar.google.com/scholar?cites=12562299910844657832&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:qDDRAzZBVq4J:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Enhancing LED light extraction by optimizing cavity and waveguide modes in grating structures",
+            "authors": [
+                "WL Yeh",
+                "CM Fang",
+                "YP Chiou"
+            ],
+            "abstract": "\u2026 tion in the quantum-confined structure of a quantum well (QW), \u2026 the extraction efficiency of GaN-based lightemitting diodes via \u2026 of light extraction efficiency of InGaN quantum wells light \u2026",
+            "publication_year": "2013",
+            "publication_journal": "Journal of Display Technology",
+            "id": "NpcbFIMUjVwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jdt-9-5-359",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 30,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6669009176416196406&as_sdt=2005&sciodt=0,5&hl=en",
+            "displayed_link": "WL Yeh, CM Fang, YP Chiou\u00a0- Journal of Display Technology, 2013 - opg.optica.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6669009176416196406&hl=en&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6669009176416196406"
+                },
+                "cited_by": {
+                    "total": "Cited by 30",
+                    "link": "https://scholar.google.com/scholar?cites=6669009176416196406&as_sdt=2005&sciodt=0,5&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:NpcbFIMUjVwJ:scholar.google.com/&scioq=cavity+mode+quantum+well+extraction+efficiency+light+emitting+diode+calculation&hl=en&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

@@ -1,0 +1,611 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-29T15:44:30.771400
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "liquid crystal on silicon LCOS spatial light modulator phase modulation amplitude modulation characteristics",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "LCOS spatial light modulators: trends and applications",
+            "authors": [
+                "G Lazarev",
+                "A Hermerschmidt",
+                "S Kr\u00fcger\u2026"
+            ],
+            "abstract": "\u2026 focus on liquid crystal on silicon (LCOS) technology. Most developments of liquid crystal (LC) \u2026 , at least if we are interested in creating pure phase modulation or polarization modulation. \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Optical Imaging and \u2026",
+            "id": "faxVrPFKmnEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "pdf_url": "https://www.academia.edu/download/77390891/3527410643_c01.pdf",
+            "categories": [],
+            "cited_by_count": 252,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "G Lazarev, A Hermerschmidt, S Kr\u00fcger\u2026\u00a0- Optical Imaging and\u00a0\u2026, 2012 - academia.edu",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/77390891/3527410643_c01.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8185937674538167421&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8185937674538167421"
+                },
+                "cited_by": {
+                    "total": "Cited by 252",
+                    "link": "https://scholar.google.com/scholar?cites=8185937674538167421&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:faxVrPFKmnEJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Advances in liquid crystal on silicon (LCOS) spatial light modulator technology",
+            "authors": [
+                "WP Bleha Jr",
+                "LA Lei"
+            ],
+            "abstract": "\u2026 In this paper reflective 2D array LCOS technology will be \u2026 of LCOS spatial light modulators and applications was published in 2012[1]. LCOS combines the advantages of a silicon IC \u2026",
+            "publication_year": "2013",
+            "publication_journal": "\u2026 for Defense, Security, and Avionics VII",
+            "id": "m0HiObRL3TcJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8736/87360A/Advances-in-Liquid-Crystal-on-Silicon-LCOS-spatial-light-modulator/10.1117/12.2015973.short",
+            "pdf_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8736/87360A/Advances-in-Liquid-Crystal-on-Silicon-LCOS-spatial-light-modulator/10.1117/12.2015973.pdf",
+            "categories": [],
+            "cited_by_count": 97,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=4025456879376417179&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "WP Bleha Jr, LA Lei\u00a0- \u2026\u00a0for Defense, Security, and Avionics VII, 2013 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "spiedigitallibrary.org",
+                    "type": "PDF",
+                    "link": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8736/87360A/Advances-in-Liquid-Crystal-on-Silicon-LCOS-spatial-light-modulator/10.1117/12.2015973.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=4025456879376417179&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "4025456879376417179"
+                },
+                "cited_by": {
+                    "total": "Cited by 97",
+                    "link": "https://scholar.google.com/scholar?cites=4025456879376417179&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:m0HiObRL3TcJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Special issue on liquid crystal on silicon devices: modeling and advanced spatial light modulation applications",
+            "authors": [
+                "A M\u00e1rquez",
+                "\u00c1 Lizana"
+            ],
+            "abstract": "\u2026 LCoS technologies are used as displays as well as polarization, amplitude, and phase-only spatial light modulators, where they achieve full phase modulation. Due to their excellent \u2026",
+            "publication_year": "2019",
+            "publication_journal": "Applied Sciences",
+            "id": "25svWBNsKBAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/9/15/3049",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1164299334014966747&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "A M\u00e1rquez, \u00c1 Lizana\u00a0- Applied Sciences, 2019 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/9/15/3049"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1164299334014966747&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1164299334014966747"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=1164299334014966747&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:25svWBNsKBAJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Wave-aberration control with a liquid crystal on silicon (LCOS) spatial phase modulator",
+            "authors": [
+                "EJ Fern\u00e1ndez",
+                "PM Prieto",
+                "P Artal"
+            ],
+            "abstract": "\u2026 of liquid crystal for phase modulation reported in the last years has been the introduction of the on-Silicon technology [38\u201341]. Essentially, in the new devices the liquid crystal molecules \u2026",
+            "publication_year": "2009",
+            "publication_journal": "Optics express",
+            "id": "8o8kURlikIMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-17-13-11013",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=oe-17-13-11013&seq=0",
+            "categories": [],
+            "cited_by_count": 77,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9480185076489949170&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "EJ Fern\u00e1ndez, PM Prieto, P Artal\u00a0- Optics express, 2009 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=oe-17-13-11013&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 11 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9480185076489949170&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "9480185076489949170"
+                },
+                "cited_by": {
+                    "total": "Cited by 77",
+                    "link": "https://scholar.google.com/scholar?cites=9480185076489949170&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:8o8kURlikIMJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Phase compensation of the non-uniformity of the liquid crystal on silicon spatial light modulator at pixel level",
+            "authors": [
+                "Z Zeng",
+                "Z Li",
+                "F Fang",
+                "X Zhang"
+            ],
+            "abstract": "\u2026 mainly caused by the phase modulation non-linearity and \u2026 phase modulation characteristic calibration and compensation method for liquid crystal on silicon spatial light modulator (LCoS\u2026",
+            "publication_year": "2021",
+            "publication_journal": "Sensors",
+            "id": "jhu-jvLzzUoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/1424-8220/21/3/967",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 26,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5390232552134810510&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Z Zeng, Z Li, F Fang, X Zhang\u00a0- Sensors, 2021 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/1424-8220/21/3/967"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5390232552134810510&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "5390232552134810510"
+                },
+                "cited_by": {
+                    "total": "Cited by 26",
+                    "link": "https://scholar.google.com/scholar?cites=5390232552134810510&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jhu-jvLzzUoJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Fundamentals of phase-only liquid crystal on silicon (LCOS) devices",
+            "authors": [
+                "Z Zhang",
+                "Z You",
+                "D Chu"
+            ],
+            "abstract": "\u2026 However, this work provided the good idea that the LC spatial light modulator might be \u2026 Time fluctuations of the phase modulation in a liquid crystal on silicon display: characterization \u2026",
+            "publication_year": "2014",
+            "publication_journal": "Light: Science & Applications",
+            "id": "jx81o4mjXxEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/lsa201494",
+            "pdf_url": "https://www.nature.com/articles/lsa201494.pdf",
+            "categories": [],
+            "cited_by_count": 717,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1251899032976301967&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Z Zhang, Z You, D Chu\u00a0- Light: Science & Applications, 2014 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/lsa201494.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1251899032976301967&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1251899032976301967"
+                },
+                "cited_by": {
+                    "total": "Cited by 717",
+                    "link": "https://scholar.google.com/scholar?cites=1251899032976301967&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jx81o4mjXxEJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "LCOS spatial light modulator controlled by 12-bit signals for optical phase-only modulation",
+            "authors": [
+                "T Inoue",
+                "H Tanaka",
+                "N Fukuchi\u2026"
+            ],
+            "abstract": "\u2026 based on liquid-crystal-on-silicon (LCOS) \u2026 liquid crystal spatial light modulators have high optical performance in terms of their flatness and spatial uniformity of the phase modulation, \u2026",
+            "publication_year": "2007",
+            "publication_journal": "\u2026 Liquid Crystal \u2026",
+            "id": "Tw4FaLKtFhQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6487/64870Y/LCOS-spatial-light-modulator-controlled-by-12-bit-signals-for/10.1117/12.699821.short",
+            "pdf_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6487/64870Y/LCOS-spatial-light-modulator-controlled-by-12-bit-signals-for/10.1117/12.699821.pdf",
+            "categories": [],
+            "cited_by_count": 133,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1447535312007138895&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "T Inoue, H Tanaka, N Fukuchi\u2026\u00a0- \u2026\u00a0Liquid Crystal\u00a0\u2026, 2007 - spiedigitallibrary.org",
+            "resources": [
+                {
+                    "title": "spiedigitallibrary.org",
+                    "type": "PDF",
+                    "link": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6487/64870Y/LCOS-spatial-light-modulator-controlled-by-12-bit-signals-for/10.1117/12.699821.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1447535312007138895&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1447535312007138895"
+                },
+                "cited_by": {
+                    "total": "Cited by 133",
+                    "link": "https://scholar.google.com/scholar?cites=1447535312007138895&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Tw4FaLKtFhQJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Pursuing high quality phase-only liquid crystal on silicon (LCoS) devices",
+            "authors": [
+                "HMP Chen",
+                "JP Yang",
+                "HT Yen",
+                "ZN Hsu",
+                "Y Huang\u2026"
+            ],
+            "abstract": "\u2026 A phase-only spatial light modulator can be used as a key optical element for displays, \u2026 LCoS-SLM panels in Figure 3. The high-resolution panel is a trend for future phase modulation\u2026",
+            "publication_year": "2018",
+            "publication_journal": "Applied Sciences",
+            "id": "FdrS66ll4mQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2076-3417/8/11/2323",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 103,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7269484529009744405&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "HMP Chen, JP Yang, HT Yen, ZN Hsu, Y Huang\u2026\u00a0- Applied Sciences, 2018 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2076-3417/8/11/2323"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7269484529009744405&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "7269484529009744405"
+                },
+                "cited_by": {
+                    "total": "Cited by 103",
+                    "link": "https://scholar.google.com/scholar?cites=7269484529009744405&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FdrS66ll4mQJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "LCoS spatial light modulators as active phase elements of full-field measurement systems and sensors",
+            "authors": [
+                "M Kujawi\u0144ska",
+                "R Porras-Aguilar\u2026"
+            ],
+            "abstract": "\u2026 of phase SLMs based on liquid crystal on silicon (LCoS) technology. LCoS technology was \u2026 \u2019s nature itself and the fabrication process introduce an uncertainty in the phase modulation. \u2026",
+            "publication_year": "2012",
+            "publication_journal": "Metrology and \u2026",
+            "id": "iLBdkdPzKLUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://journals.pan.pl/Content/89945/PDF/Journal10178-VolumeXIXIssue3_02.pdf",
+            "pdf_url": "https://journals.pan.pl/Content/89945/PDF/Journal10178-VolumeXIXIssue3_02.pdf",
+            "categories": [],
+            "cited_by_count": 21,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13053951609935868040&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "M Kujawi\u0144ska, R Porras-Aguilar\u2026\u00a0- Metrology and\u00a0\u2026, 2012 - journals.pan.pl",
+            "resources": [
+                {
+                    "title": "pan.pl",
+                    "type": "PDF",
+                    "link": "https://journals.pan.pl/Content/89945/PDF/Journal10178-VolumeXIXIssue3_02.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 14 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13053951609935868040&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "13053951609935868040"
+                },
+                "cited_by": {
+                    "total": "Cited by 21",
+                    "link": "https://scholar.google.com/scholar?cites=13053951609935868040&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:iLBdkdPzKLUJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantitative characterization of holographic displays based on liquid-crystal-on-silicon spatial light modulator",
+            "authors": [
+                "HJ Song",
+                "J Lee",
+                "CJ Han",
+                "K Park",
+                "YH Lee",
+                "NC Song\u2026"
+            ],
+            "abstract": "This report discusses the effect of speckle size on the quality of holographic images based on a liquid-crystal-on-silicon (LCoS) spatial light modulator (SLM). Further, it proposes \u2026",
+            "publication_year": "2020",
+            "publication_journal": "Current Applied \u2026",
+            "id": "g0vZqZkOtlwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S1567173920301644",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6680543150393084803&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "HJ Song, J Lee, CJ Han, K Park, YH Lee, NC Song\u2026\u00a0- Current Applied\u00a0\u2026, 2020 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6680543150393084803&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "6680543150393084803"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=6680543150393084803&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:g0vZqZkOtlwJ:scholar.google.com/&scioq=liquid+crystal+on+silicon+LCOS+spatial+light+modulator+phase+modulation+amplitude+modulation+characteristics&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

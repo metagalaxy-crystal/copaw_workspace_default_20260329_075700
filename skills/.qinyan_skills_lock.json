@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "qinyan-topic-analysis": {
+      "name": "qinyan-topic-analysis",
+      "zip_url": "https://skill.qinyanai.com/api/v1/download?slug=qinyan-topic-analysis",
+      "source": "qinyan",
+      "version": "1.0.1"
+    }
+  }
+}

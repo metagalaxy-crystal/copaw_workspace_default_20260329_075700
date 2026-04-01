@@ -1,0 +1,106 @@
+# tool_name: read_file
+# created_at: 2026-03-27T15:27:42.746683
+# ---
+/home/junsheng/.copaw/workspaces/default/tool_result/bffd2a90e11945b295f94f34b48b61de.txt  (lines 1-100 of 709)
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:56.479782
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "microLED quantum well position cavity mode resonance",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 /GaN multiple quantum wells (MQWs) \u2026 a resonant cavity. A passivation layer using atomic layer deposition (ALD) is adopted to reduce the leakage current from sidewall defects as well. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&num=12&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=microLED+quantum+well+position+cavity+mode+resonance&hl=en&num=12&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optoelectronic simulations of InGaN-based green micro-resonant cavity light-emitting diodes with staggered multiple quantum wells",
+            "authors": [
+                "TH Hsieh",
+                "WT Huang",
+                "KB Hong",
+                "TY Lee",
+                "YH Bai\u2026"
+            ],
+            "abstract": "\u2026 In a typical staggered quantum well structure, the InGaN quantum wells are positioned in a \u201cstaggered\u201d arrangement, which reduces the overall piezoelectric field in the quantum well \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Crystals",
+            "id": "X92ebO72L1sJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2073-4352/13/4/572",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 18,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6570741885241843039&as_sdt=2005&sciodt=0,5&hl=en&num=12",
+            "displayed_link": "TH Hsieh, WT Huang, KB Hong, TY Lee, YH Bai\u2026\u00a0- Crystals, 2023 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+
+[609 more lines. Use start_line=101 to continue.]

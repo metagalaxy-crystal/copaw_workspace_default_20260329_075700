@@ -1,0 +1,912 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T20:48:06.801310
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "\"multiple quantum wells\" \"resonant cavity\" LED extraction efficiency position optimization 2021 2022 2023",
+    "results": {
+        "total": 15,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Enhanced performance of quantum cascade lasers through active region optimization and large optical cavity engineering",
+            "authors": [
+                "K Pier\u015bci\u0144ski",
+                "D Pier\u015bci\u0144ska",
+                "K Pieniak",
+                "D Niewczas\u2026"
+            ],
+            "abstract": "\u2026 These features position QCLs at the forefront of advanced \u2026 a four-quantum-well, double phonon resonance design that \u2026 Si-doped layers led to increased overall cavity height, aiming to \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optics \u2026",
+            "id": "GoMQHSwtD-8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=oe-34-5-9221",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-34-5-9221",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:GoMQHSwtD-8J:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "K Pier\u015bci\u0144ski, D Pier\u015bci\u0144ska, K Pieniak, D Niewczas\u2026\u00a0- Optics\u00a0\u2026, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?seq=0&uri=oe-34-5-9221"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=17226036767204868890&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "17226036767204868890"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:GoMQHSwtD-8J:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=17226036767204868890&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "InGaN-based blue resonant cavity micro-LEDs with staggered multiple quantum wells enabling full-color and low-crosstalk micro-LED displays",
+            "authors": [
+                "WT Huang",
+                "TY Lee",
+                "YH Bai",
+                "HC Wang",
+                "YY Hung\u2026"
+            ],
+            "abstract": "\u2026 /GaN multiple quantum wells (MQWs) \u2026 a resonant cavity. A passivation layer using atomic layer deposition (ALD) is adopted to reduce the leakage current from sidewall defects as well. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Next \u2026",
+            "id": "DmX2hXybP3gJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S2949829524000093",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "WT Huang, TY Lee, YH Bai, HC Wang, YY Hung\u2026\u00a0- Next\u00a0\u2026, 2024 - Elsevier",
+            "resources": [
+                {
+                    "title": "sciencedirect.com",
+                    "type": "HTML",
+                    "link": "https://www.sciencedirect.com/science/article/pii/S2949829524000093"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8664815167209891086&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "8664815167209891086"
+                },
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=8664815167209891086&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:DmX2hXybP3gJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "GeSn/Ge multiquantum-well vertical-cavity surface-emitting pin structures and diode emitters on a 200 mm Ge-on-insulator platform",
+            "authors": [
+                "Q Chen",
+                "Y Jung",
+                "H Zhou",
+                "S Wu",
+                "X Gong\u2026"
+            ],
+            "abstract": "\u2026 When the width of the GeSn quantum well decreases from \u2026 (b) Extracted peak positions of the spontaneous emission \u2026 recombination, optimizing the cavity to reduce the cavity loss, or \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Acs \u2026",
+            "id": "d2AOuH5-y5wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.2c01934",
+            "pdf_url": "https://dr.ntu.edu.sg/bitstreams/571f75ea-c833-4a0b-9cda-47ac1815c424/download",
+            "categories": [],
+            "cited_by_count": 16,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11298263172907950199&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "Q Chen, Y Jung, H Zhou, S Wu, X Gong\u2026\u00a0- Acs\u00a0\u2026, 2023 - ACS Publications",
+            "resources": [
+                {
+                    "title": "ntu.edu.sg",
+                    "type": "PDF",
+                    "link": "https://dr.ntu.edu.sg/bitstreams/571f75ea-c833-4a0b-9cda-47ac1815c424/download"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11298263172907950199&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11298263172907950199"
+                },
+                "cited_by": {
+                    "total": "Cited by 16",
+                    "link": "https://scholar.google.com/scholar?cites=11298263172907950199&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:d2AOuH5-y5wJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "EXPLORING QUANTUM WELLS IN OLED TECHNOLOGIES: A COMPREHENSIVE REVIEW OF APPLICATIONS AND ADVANCEMENTS.",
+            "authors": [
+                "L Deva",
+                "P Stakhira",
+                "V Fitio\u2026"
+            ],
+            "abstract": "\u2026 Thus, OLEDs occupy a crucial position in modern display and \u2026 Two resonant energy levels were obtained for such data: E0=\u2026 in the optimized device with two quantum wells, where the \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Ukrainian Journal of \u2026",
+            "id": "SBNjHuhVFlwJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.researchgate.net/profile/Liliia-Deva/publication/389408389_EXPLORING_QUANTUM_WELLS_IN_OLED_TECHNOLOGIES_A_COMPREHENSIVE_REVIEW_OF_APPLICATIONS_AND_ADVANCEMENTS/links/67c477f2207c0c20fa9ec516/EXPLORING-QUANTUM-WELLS-IN-OLED-TECHNOLOGIES-A-COMPREHENSIVE-REVIEW-OF-APPLICATIONS-AND-ADVANCEMENTS.pdf",
+            "pdf_url": "https://www.researchgate.net/profile/Liliia-Deva/publication/389408389_EXPLORING_QUANTUM_WELLS_IN_OLED_TECHNOLOGIES_A_COMPREHENSIVE_REVIEW_OF_APPLICATIONS_AND_ADVANCEMENTS/links/67c477f2207c0c20fa9ec516/EXPLORING-QUANTUM-WELLS-IN-OLED-TECHNOLOGIES-A-COMPREHENSIVE-REVIEW-OF-APPLICATIONS-AND-ADVANCEMENTS.pdf",
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6635585556407587656&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Deva, P Stakhira, V Fitio\u2026\u00a0- Ukrainian Journal of\u00a0\u2026, 2025 - researchgate.net",
+            "resources": [
+                {
+                    "title": "researchgate.net",
+                    "type": "PDF",
+                    "link": "https://www.researchgate.net/profile/Liliia-Deva/publication/389408389_EXPLORING_QUANTUM_WELLS_IN_OLED_TECHNOLOGIES_A_COMPREHENSIVE_REVIEW_OF_APPLICATIONS_AND_ADVANCEMENTS/links/67c477f2207c0c20fa9ec516/EXPLORING-QUANTUM-WELLS-IN-OLED-TECHNOLOGIES-A-COMPREHENSIVE-REVIEW-OF-APPLICATIONS-AND-ADVANCEMENTS.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6635585556407587656&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6635585556407587656"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=6635585556407587656&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:SBNjHuhVFlwJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Intelligent Inverse Design of Multi-Layer Metasurface Cavities for Dual Resonance Enhancement of Nanodiamond Single Photon Emitters",
+            "authors": [
+                "OAM Abdelraouf"
+            ],
+            "abstract": "\u2026 rates and collection efficiency position our platform as a \u2026 for optimal excitation, and a second resonance aligned with the \u2026 they directly lead to a amplified pump coupled to cavity, shorter \u2026",
+            "publication_year": "2025",
+            "publication_journal": "arXiv preprint arXiv:2511.15170",
+            "id": "UqIHnMYwDCEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://arxiv.org/abs/2511.15170",
+            "pdf_url": "https://arxiv.org/pdf/2511.15170",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=2381331932551553618&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "OAM Abdelraouf\u00a0- arXiv preprint arXiv:2511.15170, 2025 - arxiv.org",
+            "resources": [
+                {
+                    "title": "arxiv.org",
+                    "type": "PDF",
+                    "link": "https://arxiv.org/pdf/2511.15170"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=2381331932551553618&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "2381331932551553618"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=2381331932551553618&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UqIHnMYwDCEJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Advancing quantum-dot optoelectronics: Simulation and machine learning for performance optimization",
+            "authors": [
+                "T Lee",
+                "M Song",
+                "J Baek",
+                "YN Jung",
+                "G Choi"
+            ],
+            "abstract": "\u2026 to provide insights into efficiency and stability improvements. \u2026 large datasets to efficiently predict and optimize QD structures, \u2026 and data-driven optimization is expected to enhance the \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Chemical Physics Reviews",
+            "id": "6uIF08CAA6kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/cpr/article/7/1/011301/3376015",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12178719383002407658&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Lee, M Song, J Baek, YN Jung, G Choi\u00a0- Chemical Physics Reviews, 2026 - pubs.aip.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12178719383002407658&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "12178719383002407658"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=12178719383002407658&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:6uIF08CAA6kJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Microcavity-assisted multi-resonant metasurfaces enabling versatile wavefront engineering",
+            "authors": [
+                "SH Huang",
+                "HP Su",
+                "CY Chen",
+                "YC Lin",
+                "Z Yang\u2026"
+            ],
+            "abstract": "\u2026 lead to the hybridization of lattice resonance 21 , generating \u2026 The optimization process continues until we achieve the \u2026 Finally, the spectral positions of resonant peaks can be shifted by \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Nature \u2026",
+            "id": "MPnHa_zZ-YUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41467-024-54057-9",
+            "pdf_url": "https://www.nature.com/articles/s41467-024-54057-9.pdf",
+            "categories": [],
+            "cited_by_count": 50,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9653986954408622384&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "SH Huang, HP Su, CY Chen, YC Lin, Z Yang\u2026\u00a0- Nature\u00a0\u2026, 2024 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41467-024-54057-9.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 13 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9653986954408622384&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "9653986954408622384"
+                },
+                "cited_by": {
+                    "total": "Cited by 50",
+                    "link": "https://scholar.google.com/scholar?cites=9653986954408622384&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:MPnHa_zZ-YUJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tunable multiresonant microcavity exciton-polaritons in colloidal quantum wells",
+            "authors": [
+                "N Vu Cam",
+                "MA Rahman",
+                "S Akhil",
+                "EG Durmusoglu\u2026"
+            ],
+            "abstract": "\u2026 BLR fabrication method allows multiple resonant states to be \u2026 to ensure optimal coupling to the cavity mode (Figure 3a). \u2026 As previously mentioned, the UP-peak positions could not be \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Nano Letters",
+            "id": "5w0NjArDxJ4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5c00015",
+            "pdf_url": "https://ds.bilkent.edu.tr/wp-content/uploads/2025/06/NanoLett1_2025_HVD.pdf",
+            "categories": [],
+            "cited_by_count": 8,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11440483403494657511&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "N Vu Cam, MA Rahman, S Akhil, EG Durmusoglu\u2026\u00a0- Nano Letters, 2025 - ACS Publications",
+            "resources": [
+                {
+                    "title": "bilkent.edu.tr",
+                    "type": "PDF",
+                    "link": "https://ds.bilkent.edu.tr/wp-content/uploads/2025/06/NanoLett1_2025_HVD.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11440483403494657511&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "11440483403494657511"
+                },
+                "cited_by": {
+                    "total": "Cited by 8",
+                    "link": "https://scholar.google.com/scholar?cites=11440483403494657511&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:5w0NjArDxJ4J:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Top\u2010Emitting Quantum Dot Light\u2010Emitting Diodes: Theory, Optimization, and Application",
+            "authors": [
+                "T Lee",
+                "M Lee",
+                "H Seo",
+                "M Kim",
+                "B Chun",
+                "J Kwak"
+            ],
+            "abstract": "\u2026 Such difference position of transparent electrodes results in \u2026 Comprehensively, optimized microcavity resonance in TQLEDs \u2026 layer, which can improve the color purity and light extraction. \u2026",
+            "publication_year": "2024",
+            "publication_journal": "Small Methods",
+            "id": "JuxkjztCduQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/smtd.202300266",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 20,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16462418311475686438&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "T Lee, M Lee, H Seo, M Kim, B Chun, J Kwak\u00a0- Small Methods, 2024 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16462418311475686438&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16462418311475686438"
+                },
+                "cited_by": {
+                    "total": "Cited by 20",
+                    "link": "https://scholar.google.com/scholar?cites=16462418311475686438&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=mu9vYUEAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High-power, high-wall-plug-efficiency quantum cascade lasers with high-brightness in continuous wave operation at 3\u2013300\u03bcm",
+            "authors": [
+                "M Razeghi",
+                "Y Bai",
+                "F Wang"
+            ],
+            "abstract": "\u2026 of semiconductor multiple quantum well heterostructures as \u2026 s Group systematically optimized the two-quantum well active \u2026 coupled cavity resonator that acted as an \u2018off resonance\u2019 Gires\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Light: Science & Applications",
+            "id": "AaG3dRwfgG0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.nature.com/articles/s41377-025-01935-6",
+            "pdf_url": "https://www.nature.com/articles/s41377-025-01935-6.pdf",
+            "categories": [],
+            "cited_by_count": 14,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "M Razeghi, Y Bai, F Wang\u00a0- Light: Science & Applications, 2025 - nature.com",
+            "resources": [
+                {
+                    "title": "nature.com",
+                    "type": "PDF",
+                    "link": "https://www.nature.com/articles/s41377-025-01935-6.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7890340754247622913&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "7890340754247622913"
+                },
+                "cited_by": {
+                    "total": "Cited by 14",
+                    "link": "https://scholar.google.com/scholar?cites=7890340754247622913&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AaG3dRwfgG0J:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Frontiers in Quantum Antennas: Theoretical Foundations, Practical Applications, and Future Outlook",
+            "authors": [
+                "A Abohmra",
+                "M Zubair",
+                "MU Rehman\u2026"
+            ],
+            "abstract": "\u2026 Understanding these quantum effects enables the optimization of \u2026 The minimal uncertainty in position and momentum \u2026 of quantum wells where electrons undergo multiple transitions, \u2026",
+            "publication_year": "2025",
+            "publication_journal": "IEEE Open Journal \u2026",
+            "id": "7EOGNICdJ7kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/10902445/",
+            "pdf_url": "https://ieeexplore.ieee.org/iel8/8566058/8911222/10902445.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13341805595070972908&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "A Abohmra, M Zubair, MU Rehman\u2026\u00a0- IEEE Open Journal\u00a0\u2026, 2025 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "ieee.org",
+                    "type": "PDF",
+                    "link": "https://ieeexplore.ieee.org/iel8/8566058/8911222/10902445.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13341805595070972908&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "13341805595070972908"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=13341805595070972908&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:7EOGNICdJ7kJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Numerical analysis of light extraction efficiency of a core-shell nanorod light-emitting diode",
+            "authors": [
+                "K Kim",
+                "G Ju",
+                "Y Kim"
+            ],
+            "abstract": "\u2026 guidelines for the optimized LEE of core-shell nanorod LEDs. \u2026 and source position is closely related to the resonant optical \u2026 GaN multiple-quantum wells on the efficiency of blue light\u2026",
+            "publication_year": "2023",
+            "publication_journal": "Current Optics and Photonics",
+            "id": "RXWRKoKqV1wJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=copp-7-5-496",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=copp-7-5-496&seq=0",
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6653974450499843397&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "K Kim, G Ju, Y Kim\u00a0- Current Optics and Photonics, 2023 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=copp-7-5-496&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 5 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6653974450499843397&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "6653974450499843397"
+                },
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=6653974450499843397&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:RXWRKoKqV1wJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Light\u2010emitting diodes enabled by two\u2010dimensional semiconductors: Architectures, optimization, and functional advances",
+            "authors": [
+                "L Feng",
+                "S Yang",
+                "C Zha",
+                "Y Yin",
+                "L Wang"
+            ],
+            "abstract": "\u2026 Key configurations, such as p\u2013n junctions, Schottky contacts, and quantum well het\u2026 such as emitter position, dipole orientation, and waveguide geometry. Unlike resonant cavities, which \u2026",
+            "publication_year": "2025",
+            "publication_journal": "FlexMat",
+            "id": "Aulwa0S9YlAJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/flm2.70000",
+            "pdf_url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/flm2.70000",
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5792400172309866754&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "L Feng, S Yang, C Zha, Y Yin, L Wang\u00a0- FlexMat, 2025 - Wiley Online Library",
+            "resources": [
+                {
+                    "title": "wiley.comFull View",
+                    "type": "PDF",
+                    "link": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/flm2.70000"
+                }
+            ],
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=5792400172309866754&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Aulwa0S9YlAJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Suppression of angular color shift in AlGaInP-based red resonant cavity light-emitting diodes via structural optimization",
+            "authors": [
+                "T Sutheebanjerd",
+                "N Prechatavanich\u2026"
+            ],
+            "abstract": "\u2026 cavity resonance wavelength from the multiple quantum well \u2026 in micro-LED technology is the resonant cavity light-emitting \u2026 dip indicates the \u03bb cm position. The capping layer and ITO \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Journal of Physics D \u2026",
+            "id": "xhM7VAakLgIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/meta",
+            "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/pdf",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:xhM7VAakLgIJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1",
+            "displayed_link": "T Sutheebanjerd, N Prechatavanich\u2026\u00a0- Journal of Physics D\u00a0\u2026, 2025 - iopscience.iop.org",
+            "resources": [
+                {
+                    "title": "iop.org",
+                    "type": "PDF",
+                    "link": "https://iopscience.iop.org/article/10.1088/1361-6463/ae16b8/pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=157243384094462918&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "157243384094462918"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:xhM7VAakLgIJ:scholar.google.com/&scioq=multiple+quantum+wells+resonant+cavity+LED+extraction+efficiency+position+optimization+2021+2022+2023&hl=en&num=15&as_sdt=0,5&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=157243384094462918&hl=en&num=15&as_sdt=0,5&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Ge0.92Sn0.08/Ge multi-quantum-well LEDs operated at 2-\u03bcm-wavelength on a 12-inch Si substrate",
+            "authors": [
+                "S Wu",
+                "L Zhang",
+                "R Wan",
+                "H Zhou",
+                "KH Lee",
+                "Q Chen\u2026"
+            ],
+            "abstract": "\u2026 For quantum well structure LEDs, the injection current \u2026 The low radiation recombination efficiency of the Ge LED will \u2026 The position and intensity of the peaks were extracted and are \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Photonics \u2026",
+            "id": "Q6ru6wvMZOIJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=prj-11-10-1606",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=prj-11-10-1606&seq=0",
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16313388101817772611&as_sdt=2005&sciodt=0,5&hl=en&num=15",
+            "displayed_link": "S Wu, L Zhang, R Wan, H Zhou, KH Lee, Q Chen\u2026\u00a0- Photonics\u00a0\u2026, 2023 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=prj-11-10-1606&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=16313388101817772611&hl=en&num=15&as_sdt=0,5&as_vis=1",
+                    "cluster_id": "16313388101817772611"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=16313388101817772611&as_sdt=2005&sciodt=0,5&hl=en&num=15"
+                },
+                "related_pages_link": "https://scholar.google.com/citations?user=LY6RcNAAAAAJ&hl=en&num=15&oi=sra"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}

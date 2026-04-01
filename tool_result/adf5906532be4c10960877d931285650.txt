@@ -1,0 +1,642 @@
+# tool_name: read_file
+# created_at: 2026-03-27T15:27:14.695297
+# ---
+# tool_name: execute_shell_command
+# created_at: 2026-03-27T15:24:56.479958
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "resonant cavity LED narrow spectral linewidth fiber optic communication",
+    "results": {
+        "total": 12,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Increased fiber communications bandwidth from a resonant cavity light emitting diode emitting at \u03bb= 940 nm",
+            "authors": [
+                "NEJ Hunt",
+                "EF Schubert",
+                "RF Kopf",
+                "DL Sivco\u2026"
+            ],
+            "abstract": "\u2026 reference LED. We show that the narrow spectrum drastically reduces the effects of chromatic dispersion within a 3.37 km length of 62.5 pm core graded index multimode fiber. The \u2026",
+            "publication_year": "1993",
+            "publication_journal": "Applied physics \u2026",
+            "id": "NrO_UoDdB1IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-abstract/63/19/2600/61857",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/63/19/2600/18499311/2600_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 128,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=5910936579160912694&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "NEJ Hunt, EF Schubert, RF Kopf, DL Sivco\u2026\u00a0- Applied physics\u00a0\u2026, 1993 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/63/19/2600/18499311/2600_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=5910936579160912694&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "5910936579160912694"
+                },
+                "cited_by": {
+                    "total": "Cited by 128",
+                    "link": "https://scholar.google.com/scholar?cites=5910936579160912694&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:NrO_UoDdB1IJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "High efficiency, narrow spectrum resonant cavity light emitting diodes",
+            "authors": [
+                "NEJ Hunt",
+                "EF Schubert",
+                "DL Sivco",
+                "AY Cho\u2026"
+            ],
+            "abstract": "\u2026 Light emitting sources for fiber optical communication mainly \u2026 resonant cavity LED where the normal-direction resonance \u2026 structure, and a linewidth 20-times narrower. The integrated \u2026",
+            "publication_year": "1995",
+            "publication_journal": "Confined Electrons and \u2026",
+            "id": "vp2XBLPJcawJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://link.springer.com/chapter/10.1007/978-1-4615-1963-8_23",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 15,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12425934617605283262&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "NEJ Hunt, EF Schubert, DL Sivco, AY Cho\u2026\u00a0- Confined Electrons and\u00a0\u2026, 1995 - Springer",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 15",
+                    "link": "https://scholar.google.com/scholar?cites=12425934617605283262&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:vp2XBLPJcawJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Narrow spectral linewidth silicon photonic wavelength tunable laser diode for digital coherent communication system",
+            "authors": [
+                "T Kita",
+                "R Tang",
+                "H Yamada"
+            ],
+            "abstract": "\u2026 capacity has led to revive a coherent optical communication with \u2026 ring resonator to maintain the wavelength tuning range at 70 nm, as required for use in L-band optical communication \u2026",
+            "publication_year": "2016",
+            "publication_journal": "IEEE Journal of Selected Topics in \u2026",
+            "id": "FFDxlOZpIs8J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/7460878/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 83,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=14925608554121482260&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "T Kita, R Tang, H Yamada\u00a0- IEEE Journal of Selected Topics in\u00a0\u2026, 2016 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 9 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=14925608554121482260&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "14925608554121482260"
+                },
+                "cited_by": {
+                    "total": "Cited by 83",
+                    "link": "https://scholar.google.com/scholar?cites=14925608554121482260&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FFDxlOZpIs8J:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Spectral linewidth of an external\u2010cavity laser diode stabilized by a fiber\u2010optic ring resonator",
+            "authors": [
+                "S Tai",
+                "K Kyuma",
+                "T Nakayama"
+            ],
+            "abstract": "\u2026 performance of optical heterodyne communication systems \u2026 the narrow spectral linewidth, an external-cavity LD,2 a long \u2026 on current rise time and must lead to efficiency improvements. \u2026",
+            "publication_year": "1985",
+            "publication_journal": "Applied physics letters",
+            "id": "sPZNqUzBm5YJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/apl/article-pdf/47/5/439/18454984/439_1_online.pdf",
+            "pdf_url": "https://pubs.aip.org/aip/apl/article-pdf/47/5/439/18454984/439_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 22,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10852480262081476272&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "S Tai, K Kyuma, T Nakayama\u00a0- Applied physics letters, 1985 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/apl/article-pdf/47/5/439/18454984/439_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 6 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10852480262081476272&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "10852480262081476272"
+                },
+                "cited_by": {
+                    "total": "Cited by 22",
+                    "link": "https://scholar.google.com/scholar?cites=10852480262081476272&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:sPZNqUzBm5YJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Visible-light multi-Gb/s transmission based on resonant cavity LED with optical energy feed",
+            "authors": [
+                "B Schrenk",
+                "M Hofer",
+                "F Laudenbach\u2026"
+            ],
+            "abstract": "\u2026 the resonant-cavity LED (\u2026 resonator structure while keeping the reflectivity small enough not to cause operation as laser, both a narrow spectrum and spatial directionality offering a small \u2026",
+            "publication_year": "2017",
+            "publication_journal": "\u2026 in Communications",
+            "id": "FFKr9l4OV3IJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/8118089/",
+            "pdf_url": "http://thomaszemen.org/papers/Schrenk18-IEEEJSAC-paper.pdf",
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8239069844325749268&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "B Schrenk, M Hofer, F Laudenbach\u2026\u00a0- \u2026\u00a0in Communications, 2017 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "thomaszemen.org",
+                    "type": "PDF",
+                    "link": "http://thomaszemen.org/papers/Schrenk18-IEEEJSAC-paper.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8239069844325749268&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "8239069844325749268"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=8239069844325749268&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:FFKr9l4OV3IJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tunable ultra-narrow linewidth linear-cavity fiber lasers assisted by distributed external feedback",
+            "authors": [
+                "L Dang",
+                "B Zheng",
+                "Y Cao",
+                "C Zhang",
+                "L Huang\u2026"
+            ],
+            "abstract": "\u2026 , such as high-speed optical communication, high-precision \u2026 that finds applications in fine spectral measurements. The laser \u2026 due to the limiting characteristics of an all-fiber resonant \u2026",
+            "publication_year": "2023",
+            "publication_journal": "Optics & Laser \u2026",
+            "id": "2wb3nK7wyl0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S003039922300422X",
+            "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4167294",
+            "categories": [],
+            "cited_by_count": 17,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=6758478823571261147&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "L Dang, B Zheng, Y Cao, C Zhang, L Huang\u2026\u00a0- Optics & Laser\u00a0\u2026, 2023 - Elsevier",
+            "resources": [
+                {
+                    "title": "ssrn.com",
+                    "type": "PDF",
+                    "link": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4167294"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=6758478823571261147&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "6758478823571261147"
+                },
+                "cited_by": {
+                    "total": "Cited by 17",
+                    "link": "https://scholar.google.com/scholar?cites=6758478823571261147&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:2wb3nK7wyl0J:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Wavelength and linewidth switchable narrow-linewidth mode-locked fiber laser with dual resonances",
+            "authors": [
+                "Z Yang",
+                "W Hao",
+                "M Mao",
+                "Y Tang",
+                "Y Tang"
+            ],
+            "abstract": "\u2026 However, despite large wavelength-tuning range (over 10 nm) of the above mentioned fiber lasers, their spectral linewidths could not be suppressed to less than 1-GHz. \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Communications",
+            "id": "IeOpcMFdFYUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S0030401825011642",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=9589674066955592481&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "Z Yang, W Hao, M Mao, Y Tang, Y Tang\u00a0- Optics Communications, 2025 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=9589674066955592481&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "9589674066955592481"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=9589674066955592481&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:IeOpcMFdFYUJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Tunable narrow linewidth linear cavity fiber laser based on a one-way round-trip structure",
+            "authors": [
+                "J Shang",
+                "Z Wang",
+                "S Li",
+                "E Zhu",
+                "S Yu",
+                "Y Qiao"
+            ],
+            "abstract": "\u2026 in optical metrology, optical communication, high-resolution \u2026 resonator, which is formed by composing of only two optical \u2026 the spectrum analyzer, detection optical power of spectrum \u2026",
+            "publication_year": "2022",
+            "publication_journal": "Optical Fiber Technology",
+            "id": "mzTcMr5qIuQJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.sciencedirect.com/science/article/pii/S1068520021003308",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 13,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=16438818954985354395&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "J Shang, Z Wang, S Li, E Zhu, S Yu, Y Qiao\u00a0- Optical Fiber Technology, 2022 - Elsevier",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 13",
+                    "link": "https://scholar.google.com/scholar?cites=16438818954985354395&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:mzTcMr5qIuQJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Line-of-sight visible light communications with InGaN-based resonant cavity LEDs",
+            "authors": [
+                "CL Tsai",
+                "ZF Xu"
+            ],
+            "abstract": "\u2026 a metallic Ag layer were deposited on the top/bottom of conventional LEDs to form an optical cavity [9]. Figure 1(b) shows the reflectivity spectrum of a 2-pair Ta2O5/SiO2 DBR, with the \u2026",
+            "publication_year": "2013",
+            "publication_journal": "IEEE photonics technology letters",
+            "id": "lhbZS7YMO7kJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/6576883/",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 58,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=13347275897738696342&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "CL Tsai, ZF Xu\u00a0- IEEE photonics technology letters, 2013 - ieeexplore.ieee.org",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 7 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=13347275897738696342&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "13347275897738696342"
+                },
+                "cited_by": {
+                    "total": "Cited by 58",
+                    "link": "https://scholar.google.com/scholar?cites=13347275897738696342&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:lhbZS7YMO7kJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Quantum cascade lasers: ultrahigh-speed operation, optical wireless communication, narrow linewidth, and far-infrared emission",
+            "authors": [
+                "F Capasso",
+                "R Paiella",
+                "R Martini\u2026"
+            ],
+            "abstract": "\u2026 -structure engineering advances that have led to laser action over \u2026 10(b), where we show several optical spectra of the laser \u2026 cavity, we are susceptible to any mechanical resonances \u2026",
+            "publication_year": "2002",
+            "publication_journal": "IEEE Journal of \u2026",
+            "id": "OFZB0jkfG5oJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://ieeexplore.ieee.org/abstract/document/1005403/",
+            "pdf_url": "https://www.academia.edu/download/46347215/Quantum_cascade_lasers_ultrahigh-speed_o20160608-2776-1to4mh5.pdf",
+            "categories": [],
+            "cited_by_count": 438,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=11104503639413184056&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "F Capasso, R Paiella, R Martini\u2026\u00a0- IEEE Journal of\u00a0\u2026, 2002 - ieeexplore.ieee.org",
+            "resources": [
+                {
+                    "title": "academia.edu",
+                    "type": "PDF",
+                    "link": "https://www.academia.edu/download/46347215/Quantum_cascade_lasers_ultrahigh-speed_o20160608-2776-1to4mh5.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 12 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=11104503639413184056&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "11104503639413184056"
+                },
+                "cited_by": {
+                    "total": "Cited by 438",
+                    "link": "https://scholar.google.com/scholar?cites=11104503639413184056&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:OFZB0jkfG5oJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Resonant cavity enhanced photonic devices",
+            "authors": [
+                "MS \u00dcnl\u00fc",
+                "S Strite"
+            ],
+            "abstract": "\u2026 The narrow spectral range of RCE devices can be viewed as a \u2026 While conventional LEDs have their spectral linewidths \u2026 , making them applicable to fiber optic systems. The good lattice \u2026",
+            "publication_year": "1995",
+            "publication_journal": "Journal of Applied Physics",
+            "id": "VyJksTq0hisJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.aip.org/aip/jap/article-abstract/78/2/607/491124",
+            "pdf_url": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf",
+            "categories": [],
+            "cited_by_count": 976,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=5,39&sciodt=0,39&hl=en&num=12",
+            "displayed_link": "MS \u00dcnl\u00fc, S Strite\u00a0- Journal of Applied Physics, 1995 - pubs.aip.org",
+            "resources": [
+                {
+                    "title": "aip.org",
+                    "type": "PDF",
+                    "link": "https://pubs.aip.org/aip/jap/article-pdf/78/2/607/18677025/607_1_online.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 10 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3136392354687361623&hl=en&num=12&as_sdt=0,39&as_vis=1",
+                    "cluster_id": "3136392354687361623"
+                },
+                "cited_by": {
+                    "total": "Cited by 976",
+                    "link": "https://scholar.google.com/scholar?cites=3136392354687361623&as_sdt=5,39&sciodt=0,39&hl=en&num=12"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:VyJksTq0hisJ:scholar.google.com/&scioq=resonant+cavity+LED+narrow+spectral+linewidth+fiber+optic+communication&hl=en&num=12&as_sdt=0,39&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+
+[Output truncated: showing lines 1-637 of 697 (30KB limit). Use start_line=638 to continue.]

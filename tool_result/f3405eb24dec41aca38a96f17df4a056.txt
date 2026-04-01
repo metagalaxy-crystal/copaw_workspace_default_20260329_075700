@@ -1,0 +1,589 @@
+# tool_name: execute_shell_command
+# created_at: 2026-03-28T19:27:14.973163
+# ---
+{
+    "success": true,
+    "message": "Google Scholar search completed successfully",
+    "query": "Y Song microLED fiber coupling optical interconnect 2024 2025 2026",
+    "results": {
+        "total": 10,
+        "source": "Google Scholar"
+    },
+    "data": [
+        {
+            "source": "Google Scholar",
+            "title": "Analysis and optimization of chip-to-fiber coupling interfaces for micro-LED-based optical communications",
+            "authors": [
+                "Y Song",
+                "Y Gong",
+                "Z Ge",
+                "X Zeng",
+                "Z Zhu\u2026"
+            ],
+            "abstract": "\u2026 micro-LED\u2013to\u2013fiber interface is therefore critical for translating the intrinsic benefits of micro-LED transmitters into practical optical interconnect \u2026 the micro-LED mesa as the origin (x = 0, y \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Optical Interconnects \u2026",
+            "id": "B0_BWmxhigkJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13903/139030T/Analysis-and-optimization-of-chip-to-fiber-coupling-interfaces-for/10.1117/12.3079631.short",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:B0_BWmxhigkJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "Y Song, Y Gong, Z Ge, X Zeng, Z Zhu\u2026\u00a0- Optical Interconnects\u00a0\u2026, 2026 - spiedigitallibrary.org",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:B0_BWmxhigkJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "AlGaN-based deep-ultraviolet self-monitoring micro-LED arrays",
+            "authors": [
+                "Y Song",
+                "Y Wang",
+                "R He",
+                "J Yang",
+                "Q Hu",
+                "X Wei",
+                "J Wang\u2026"
+            ],
+            "abstract": "\u2026 deployed in on-chip optical interconnects and sensing applications [\u2026 Optical characterization of DUV LEDs is conducted using a spectrometer (OceanOptics) via backside fiber coupling\u2026",
+            "publication_year": "2025",
+            "publication_journal": "Optics Letters",
+            "id": "iykXk91ZLnoJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=ol-50-17-5514",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-17-5514&seq=0",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=8804073129746311563&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "Y Song, Y Wang, R He, J Yang, Q Hu, X Wei, J Wang\u2026\u00a0- Optics Letters, 2025 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=ol-50-17-5514&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=8804073129746311563&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "8804073129746311563"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=8804073129746311563&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:iykXk91ZLnoJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Recent progress in GaN-based high-bandwidth micro-LEDs and photodetectors for high-speed visible light communication",
+            "authors": [
+                "H Xu",
+                "J Ai",
+                "T Deng",
+                "Y Ruan",
+                "D Sun",
+                "Y Liao",
+                "X Cui\u2026"
+            ],
+            "abstract": "\u2026 The use of In x Ga 1\u2212x N/In y Ga 1\u2212y N MQWs is also an effective way to suppress the \u2026 The optical interconnect technology based on micro-LED and optical fiber coupling offers \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Photonics",
+            "id": "AgQLAVJH040J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.mdpi.com/2304-6732/12/7/730",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 6,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "H Xu, J Ai, T Deng, Y Ruan, D Sun, Y Liao, X Cui\u2026\u00a0- Photonics, 2025 - mdpi.com",
+            "resources": [
+                {
+                    "title": "mdpi.com",
+                    "type": "HTML",
+                    "link": "https://www.mdpi.com/2304-6732/12/7/730"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 4 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=10219590396964176898&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "10219590396964176898"
+                },
+                "cited_by": {
+                    "total": "Cited by 6",
+                    "link": "https://scholar.google.com/scholar?cites=10219590396964176898&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:AgQLAVJH040J:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "MicroLED Devices and Systems",
+            "authors": [
+                "K Ahmed"
+            ],
+            "abstract": "\u2026 displays, and (3) parallel optical interconnect (data communication) in data \u2026 microLEDs, modulation frequency of a microLED, and coupling efficiency from microLEDs to optical fiber \u2026",
+            "publication_year": "2024",
+            "publication_journal": "book",
+            "id": "UtjTgTRm5AsJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://books.google.com/books?hl=en&lr=&id=BBpGEQAAQBAJ&oi=fnd&pg=PR7&dq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&ots=kLSCzF-QUi&sig=D2sUOg56VwphRdDxnNbZNt__KeQ",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 4,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=856922204809713746&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "K Ahmed - 2024 - books.google.com",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Cited by 4",
+                    "link": "https://scholar.google.com/scholar?cites=856922204809713746&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:UtjTgTRm5AsJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Optical wireless communication\u2013recent progresses and future perspectives",
+            "authors": [
+                "CW Chow"
+            ],
+            "abstract": "\u2026 use this micro-LED based optical engine for co-packaged optics (\u2026 in the Universal Chiplet Interconnect Express (UCIe). \u2026 coupler (FM-GC) for linear-polarized LP 01 and LP 11 fiber \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of Lightwave Technology",
+            "id": "jq7SEYROgrMJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://opg.optica.org/abstract.cfm?uri=jlt-44-3-806",
+            "pdf_url": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0",
+            "categories": [],
+            "cited_by_count": 5,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "CW Chow\u00a0- Journal of Lightwave Technology, 2026 - opg.optica.org",
+            "resources": [
+                {
+                    "title": "optica.org",
+                    "type": "PDF",
+                    "link": "https://opg.optica.org/viewmedia.cfm?uri=jlt-44-3-806&seq=0"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12934987408903155342&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "12934987408903155342"
+                },
+                "cited_by": {
+                    "total": "Cited by 5",
+                    "link": "https://scholar.google.com/scholar?cites=12934987408903155342&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:jq7SEYROgrMJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Review on Fan-Out Packaging of Light-Emitting Diodes: Process Route, Manufacturing Reliability, and Performance Optimization",
+            "authors": [
+                "ZT Li",
+                "HL Sun",
+                "J Tan",
+                "BH Yu\u2026"
+            ],
+            "abstract": "\u2026 interconnection performance than traditional packaging, FOP has broad application prospects in LED miniaturization and is a potential solution for mini/micro-LED \u2026 and mini/micro-LED \u2026",
+            "publication_year": "2026",
+            "publication_journal": "Journal of \u2026",
+            "id": "IK5boCwwHxUJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://asmedigitalcollection.asme.org/electronicpackaging/article/148/1/010802/1222037",
+            "pdf_url": "https://asmedigitalcollection.asme.org/electronicpackaging/article-pdf/148/1/010802/7536161/ep-25-1066.pdf",
+            "categories": [],
+            "cited_by_count": 1,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=1521988167301574176&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "ZT Li, HL Sun, J Tan, BH Yu\u2026\u00a0- Journal of\u00a0\u2026, 2026 - asmedigitalcollection.asme.org",
+            "resources": [
+                {
+                    "title": "asme.org",
+                    "type": "PDF",
+                    "link": "https://asmedigitalcollection.asme.org/electronicpackaging/article-pdf/148/1/010802/7536161/ep-25-1066.pdf"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=1521988167301574176&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "1521988167301574176"
+                },
+                "cited_by": {
+                    "total": "Cited by 1",
+                    "link": "https://scholar.google.com/scholar?cites=1521988167301574176&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:IK5boCwwHxUJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Design and Optimization of Epitaxial and Chip Structures in AlGaN-Based Deep-Ultraviolet LEDs: Toward Enhanced Efficiency and Reliability",
+            "authors": [
+                "Y Chen",
+                "Q Lv",
+                "T Yang",
+                "T Mi",
+                "X Wang",
+                "J Liu"
+            ],
+            "abstract": "\u2026 (215) This architecture effectively suppressed the TIR at the sapphire/air interface by coupling the otherwise trapped high-order optical modes into radiative channels, thereby \u2026",
+            "publication_year": "2026",
+            "publication_journal": "ACS Photonics",
+            "id": "JkuYESXJJT0J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://pubs.acs.org/doi/abs/10.1021/acsphotonics.5c02187",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:JkuYESXJJT0J:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "Y Chen, Q Lv, T Yang, T Mi, X Wang, J Liu\u00a0- ACS Photonics, 2026 - ACS Publications",
+            "resources": null,
+            "inline_links": {
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:JkuYESXJJT0J:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.comjavascript:void(0)"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Emerging perovskite color converter for next-generation wireless communications",
+            "authors": [
+                "\u2026",
+                "J Zheng",
+                "S Wang",
+                "Y Lin",
+                "Y Su",
+                "X Liao",
+                "Y Lu\u2026"
+            ],
+            "abstract": "Color converters are indispensable components in photoluminescence white-light devices. As optical wireless communication (OWC) systems leveraging solid-state lighting (SSL) \u2026",
+            "publication_year": "2025",
+            "publication_journal": "\u2026",
+            "id": "Ti89LJSuLmEJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://www.oaepublish.com/articles/microstructures.2024.142",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 3,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=7002726422028300110&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "\u2026, J Zheng, S Wang, Y Lin, Y Su, X Liao, Y Lu\u2026\u00a0- \u2026, 2025 - oaepublish.com",
+            "resources": [
+                {
+                    "title": "oaepublish.com",
+                    "type": "HTML",
+                    "link": "https://www.oaepublish.com/articles/microstructures.2024.142"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 3 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=7002726422028300110&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "7002726422028300110"
+                },
+                "cited_by": {
+                    "total": "Cited by 3",
+                    "link": "https://scholar.google.com/scholar?cites=7002726422028300110&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:Ti89LJSuLmEJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Deeply Implantable, Shape\u2010Morphing, 3D MicroLEDs for Pancreatic Cancer Therapy",
+            "authors": [
+                "JH Lee",
+                "CG Lee",
+                "MS Kim",
+                "S Kim",
+                "M Song\u2026"
+            ],
+            "abstract": "\u2026 Figure 1B is an optical image of the WPT-integrated mPDT system, exhibiting wireless operation of SMLED through inductive coupling of a pair coil. An oscillating electromagnetic field \u2026",
+            "publication_year": "2025",
+            "publication_journal": "Advanced \u2026",
+            "id": "OzPe8J6197EJ",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.202411494",
+            "pdf_url": null,
+            "categories": [],
+            "cited_by_count": 12,
+            "cited_by_link": "https://scholar.google.com/scholar?cites=12823918158211330875&as_sdt=5,33&sciodt=0,33&hl=en",
+            "displayed_link": "JH Lee, CG Lee, MS Kim, S Kim, M Song\u2026\u00a0- Advanced\u00a0\u2026, 2025 - Wiley Online Library",
+            "resources": null,
+            "inline_links": {
+                "versions": {
+                    "total": "All 8 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=12823918158211330875&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "12823918158211330875"
+                },
+                "cited_by": {
+                    "total": "Cited by 12",
+                    "link": "https://scholar.google.com/scholar?cites=12823918158211330875&as_sdt=5,33&sciodt=0,33&hl=en"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?q=related:OzPe8J6197EJ:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        },
+        {
+            "source": "Google Scholar",
+            "title": "Broadband planar waveguide to vertical mode couplers",
+            "authors": [
+                "R Cassells"
+            ],
+            "abstract": "\u2026 The work presented in this thesis is primarily motivated by applications in short-reach optical interconnects and chip-level light emission, where compact, alignment-tolerant interfaces \u2026",
+            "publication_year": "2026",
+            "publication_journal": "book",
+            "id": "7EZTR78WxC4J",
+            "doi": null,
+            "mesh_terms": [],
+            "source_url": "https://stax.strath.ac.uk/concern/theses/n870zr433",
+            "pdf_url": "http://stax.strath.ac.uk/downloads/nk322d97b",
+            "categories": [],
+            "cited_by_count": null,
+            "cited_by_link": "https://scholar.google.com/scholar?q=related:7EZTR78WxC4J:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1",
+            "displayed_link": "R Cassells - 2026 - stax.strath.ac.uk",
+            "resources": [
+                {
+                    "title": "strath.ac.uk",
+                    "type": "PDF",
+                    "link": "http://stax.strath.ac.uk/downloads/nk322d97b"
+                }
+            ],
+            "inline_links": {
+                "versions": {
+                    "total": "All 2 versions",
+                    "link": "https://scholar.google.com/scholar?cluster=3369843431971178220&hl=en&as_sdt=0,33&as_vis=1",
+                    "cluster_id": "3369843431971178220"
+                },
+                "cited_by": {
+                    "total": "Related articles",
+                    "link": "https://scholar.google.com/scholar?q=related:7EZTR78WxC4J:scholar.google.com/&scioq=Y+Song+microLED+fiber+coupling+optical+interconnect+2024+2025+2026&hl=en&as_sdt=0,33&as_vis=1"
+                },
+                "related_pages_link": "https://scholar.google.com/scholar?cluster=3369843431971178220&hl=en&as_sdt=0,33&as_vis=1"
+            },
+            "primary_category": null,
+            "published_date": null,
+            "updated_date": null,
+            "comment": null,
+            "journal_ref": null,
+            "arxiv_full_id": null,
+            "pmc_id": null,
+            "publication_date": null,
+            "epub_date": null,
+            "e_collection_date": null,
+            "publication_types": [],
+            "keywords": [],
+            "volume": null,
+            "issue": null,
+            "pages": null,
+            "journal_issn": null,
+            "journal_abbrev": null,
+            "page_no": null,
+            "source_db": null,
+            "fulltext_path": null
+        }
+    ]
+}
